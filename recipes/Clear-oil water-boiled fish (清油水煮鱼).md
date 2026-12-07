@@ -4,7 +4,7 @@ Serves 2. About 45 minutes.
 
 The broth on the Mosaic at 375°F. The pour oil in a small skillet. The Mosaic is at 1500 watts.
 
-Marinate the fish. While it sits, cut the chilies and the aromatics. When the fish timer rings, finish the step you are in, then keep going. When the broth reaches a shiver, cook the sprouts, then start the pour oil. Poach the fish when that oil is ready.
+Marinate the fish. While it sits, cut the chilies and the aromatics. When the fish timer rings, finish the step you are in, then keep going. When the broth boils, cook the sprouts, then start the pour oil. Poach the fish when that oil is ready.
 
 Measure each ingredient once. A later list is that same amount again.
 
@@ -132,9 +132,9 @@ Do this while the fish marinates. Use whole dried erjingtiao marked 二荆条.
 
 - 3/4 cup peanut oil, for the pour
 
-1. Seat the wok. Press start. Turn the left dial to 375°F. Turn the right dial to 40 minutes. Add the **ginger**, the **scallion whites**, the **unsalted chicken stock**, the **kosher salt for the broth**, the **ground white pepper for the broth**, and the **Shaoxing wine for the broth** together. Stay with it. When it boils, turn the left dial to 250°F. The surface should shiver. If the center boils hard, press pause/clear once until the surface settles, turn the left dial down 10°F, and press start. If the surface goes still, turn the left dial up 10°F. Taste. If it is flat, stir in one more pinch of the kosher salt. If you want it, stir in one pinch of MSG (味精).
+1. Seat the wok. Press start. Turn the left dial to 375°F. Turn the right dial to 40 minutes. Add the **ginger**, the **scallion whites**, the **unsalted chicken stock**, the **kosher salt for the broth**, the **ground white pepper for the broth**, and the **Shaoxing wine for the broth** together. Stay with it. When it boils, taste. If it is flat, stir in one more pinch of the kosher salt. If you want it, stir in one pinch of MSG (味精).
 2. Add the **soybean sprouts**. Cook until they soften but still snap, about 1 minute. Lift them into the heatproof bowl with the wok ladle.
-3. Put the **peanut oil for the pour** in a small skillet. Set the skillet fully on a coil turned to medium. Keep the broth at a shiver. If the center boils hard, press pause/clear once until the surface settles, turn the left dial down 10°F, and press start. If the surface goes still, turn the left dial up 10°F. When a dry cooking chopstick in the pour oil makes small bubbles and the oil has not smoked, about 4 minutes from when the skillet went on, slide the skillet fully off the coil and turn that coil off. If the oil is smoking, slide the skillet fully off and turn that coil off. Wait until the smoke stops. Leave the skillet off the coil.
+3. Put the **peanut oil for the pour** in a small skillet. Set the skillet fully on a coil turned to medium. When a dry cooking chopstick in the pour oil makes small bubbles and the oil has not smoked, about 4 minutes from when the skillet went on, slide the skillet fully off the coil and turn that coil off. If the oil is smoking, slide the skillet fully off and turn that coil off. Wait until the smoke stops. Leave the skillet off the coil.
 
 ## Pour
 
@@ -155,7 +155,7 @@ These amounts were measured above.
 
 - 3/4 cup peanut oil, for the pour
 
-1. If the fish timer has not rung, wait until it has. Slide in half of the **snakehead fillet**, a few slices at a time. Do not stir. If the surface goes still, turn the left dial up 10°F. Skim off any foam with the wok ladle. When the slices are white and the edges have curled, about 30 seconds, lift them onto the sprouts with the wok ladle. If a slice is still translucent, leave it 15 seconds more. Cook the remaining half the same way.
+1. If the fish timer has not rung, wait until it has. Slide in half of the **snakehead fillet**, a few slices at a time. Do not stir. Skim off any foam with the wok ladle. When the slices are white and the edges have curled, about 30 seconds, lift them onto the sprouts with the wok ladle. If a slice is still translucent, leave it 15 seconds more. Cook the remaining half the same way.
 2. Ladle the broth over the sprouts and the fish with the wok ladle. The fish should sit in the broth. Take the ginger and the scallion whites with it. Press pause/clear once.
 3. Scatter the **scallion greens**, the **garlic**, the **dried erjingtiao**, and the **green Sichuan peppercorns** over the fish until they cover the top.
 4. Pour the **peanut oil for the pour** over those aromatics. It should crackle as it lands.

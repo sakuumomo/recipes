@@ -135,7 +135,7 @@ Do this while the fish marinates.
 
 - 8.8 oz snakehead fillet (黑鱼), skinless and boneless, cut into 3/4 in pieces, marinated
 
-1. Seat the wok. Press start. Turn the left dial to 350°F. Turn the right dial to 40 minutes. Add the **peanut oil for frying**. Stay with the thermometer, the probe in the oil and off the steel, until the oil reads 350°F. If the oil stalls short of 350°F, turn the left dial up 10°F. If it is still short, turn the left dial up another 10°F. If the oil smokes or climbs past 350°F, press pause/clear once and leave the wok seated. When the oil returns to 350°F, press start.
+1. Seat the wok. Press start. Turn the left dial to 350°F. Turn the right dial to 40 minutes. Add the **peanut oil for frying**. Stay with the thermometer, the probe in the oil and off the steel, until the oil reads 350°F.
 2. If the fish has not finished its 15 minutes, wait until it has.
 3. Pat the **marinated snakehead fillet** dry.
 4. Toss it with the **potato starch for the dust** until the surface looks tacky.
@@ -143,7 +143,7 @@ Do this while the fish marinates.
 6. Add that half in one layer in the bottom so the oil covers every piece. Leave the pieces still until the crust has set and turned faintly yellow, about 2 minutes.
 7. Turn any pale side with cooking chopsticks. Fry until the crust is pale gold and the center is just opaque, about 1 minute more. Break one piece open. If the center is still translucent, fry 30 seconds more. Lift them out with a slotted spoon.
 8. Bring the oil back to 350°F. Coat and fry the remaining **marinated snakehead fillet** the same way. Lift them out with a slotted spoon.
-9. Turn the left dial to 375°F. Stay with the thermometer until it reads 375°F. If the oil stalls short of 375°F, turn the left dial up 10°F. If it is still short, turn the left dial up another 10°F. If the oil smokes or climbs past 375°F, press pause/clear once and leave the wok seated. When it returns to 375°F, press start.
+9. Turn the left dial to 375°F. Stay with the thermometer until it reads 375°F.
 10. Return the first half of the **marinated snakehead fillet** to the bottom so the oil covers every piece. Fry until the crust is deep gold and crisp, about 30 seconds. Lift them out with a slotted spoon.
 11. Bring the oil back to 375°F. Fry the remaining **marinated snakehead fillet** in the bottom until the crust is deep gold and crisp, about 30 seconds. Lift them out with a slotted spoon.
 12. Ladle the spare **peanut oil for frying** into a heatproof bowl with the wok ladle until 2 tbsp remains. Leave the wok seated.
@@ -181,7 +181,11 @@ These amounts were measured above. The wok is still seated.
 - 8.8 oz snakehead fillet (黑鱼), skinless and boneless, cut into 3/4 in pieces, fried
 
 1. Turn the left dial to 300°F. When the **peanut oil for frying** shimmers and has stopped smoking, go on.
-2. Add the **Sichuan peppercorns** and the **dried erjingtiao** together. Stir until the chilies smell toasty and turn one shade darker, still red, about 30 seconds. If they blacken, press pause/clear once and stir until they cool. Press start.
-3. Add the **garlic** and the **ginger** together. Stir until fragrant, about 15 seconds. If they color, press pause/clear once and stir until they cool. Press start.
+2. Add the **Sichuan peppercorns** and the **dried erjingtiao** together. Stir until the chilies smell toasty and turn one shade darker, still red, about 30 seconds.
+3. Add the **garlic** and the **ginger** together. Stir until fragrant, about 15 seconds.
 4. Add the **fried snakehead fillet**, the **sugar**, the **Shaoxing wine for the toss**, the **whites of 2 scallions**, the **greens of 2 scallions**, the **ground cumin**, the **Sichuan chili flakes**, and the **white sesame seeds** together. Stir until the wine cooks off and the crust is still crisp, about 20 seconds. Press on/off.
 5. Scoop the fish, the scallion whites, the scallion greens, the chilies, and the peppercorns onto a plate. Set the wok on its stand. Eat the fish, the scallion whites, and the scallion greens. The chilies and the peppercorns stay on the plate for their aroma.
+
+When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.
+
+If the fry oil stalls short of the temperature, turn the left dial up 10°F, and another 10°F if it is still short. If it smokes or climbs past, press pause/clear once and leave the wok seated. Press start when it returns.

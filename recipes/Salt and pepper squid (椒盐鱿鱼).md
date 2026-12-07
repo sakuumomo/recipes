@@ -121,7 +121,7 @@ Use cleaned squid tubes, and salted Shaoxing.
 
 - 10 oz squid tubes, drained
 
-1. Seat the wok. Press start. Turn the left dial to 350°F. Turn the right dial to 40 minutes. Add the **peanut oil for frying**. Stay with the thermometer. Keep the probe in the oil and off the steel. Heat until the oil reads 350°F. If the oil stalls short, turn the left dial up 10°F. If it is still short, another 10°F. If the oil smokes or climbs past 350°F, press pause/clear once and leave the wok seated. When it returns, press start.
+1. Seat the wok. Press start. Turn the left dial to 350°F. Turn the right dial to 40 minutes. Add the **peanut oil for frying**. Stay with the thermometer. Keep the probe in the oil and off the steel. Heat until the oil reads 350°F.
 2. When the squid has finished its 10 minutes, stir the **all-purpose flour**, the **potato starch**, the **baking powder**, and the **kosher salt for the batter** together until the powder looks even.
 3. Add the **water** and the **peanut oil for the batter**. Stir until the batter is a thick cream and a ribbon falls slowly.
 4. Toss the **drained squid tubes** in the batter until each ring is coated.
@@ -167,8 +167,12 @@ These amounts were measured above.
 - 10 oz squid tubes, fried
 
 1. Ladle the spare **peanut oil for frying** into a heatproof bowl with the wok ladle until a thin film is left. Leave the wok seated.
-2. Turn the left dial to 300°F. Add the **peanut oil for the toss**. When it shimmers and has stopped smoking, add the **garlic**, the **ginger**, and the **red chili** together. Stir until the garlic is pale gold, about 40 seconds. If the garlic darkens, press pause/clear once and stir until it stops darkening. Press start.
+2. Turn the left dial to 300°F. Add the **peanut oil for the toss**. When it shimmers and has stopped smoking, add the **garlic**, the **ginger**, and the **red chili** together. Stir until the garlic is pale gold, about 40 seconds.
 3. Add the **fried squid tubes**, the **white of 1 scallion**, the **green of 1 scallion**, the **toasted and crushed Sichuan peppercorns**, the **kosher salt**, and the **ground white pepper** together. Stir until every ring is seasoned and the coating is still crisp, about 20 seconds. Press on/off. Eat it hot, while the coating is still crisp.
+
+When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.
+
+If the fry oil stalls short of the temperature, turn the left dial up 10°F, and another 10°F if it is still short. If it smokes or climbs past, press pause/clear once and leave the wok seated. Press start when it returns.
 
 ---
 

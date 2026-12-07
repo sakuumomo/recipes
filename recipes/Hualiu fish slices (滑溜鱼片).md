@@ -138,7 +138,7 @@ Do this while the fish marinates. When the wood ear timer rings, drain and tear 
 
 - 8.8 oz snakehead fillet (黑鱼), skinless and boneless, sliced 1/8 in thick, marinated
 
-1. Seat the wok. Press start. Turn the left dial to 275°F. Turn the right dial to 40 minutes. Pour in the **peanut oil for slipping**. Stay with the thermometer. Keep the probe in the oil and off the steel. Heat until the oil reads 275°F and the fish has finished its 15 minutes. If the oil stalls short of 275°F, turn the left dial up 10°F. If it is still short, turn the left dial up another 10°F. If the oil smokes or climbs past 275°F, press pause/clear once and leave the wok seated. When the oil returns to 275°F, press start.
+1. Seat the wok. Press start. Turn the left dial to 275°F. Turn the right dial to 40 minutes. Pour in the **peanut oil for slipping**. Stay with the thermometer. Keep the probe in the oil and off the steel. Heat until the oil reads 275°F and the fish has finished its 15 minutes.
 2. Slide in half of the **marinated snakehead fillet**. Keep the slices in the bottom, where the oil covers them. Nudge them apart. When they are white and still soft, with no browning, about 30 seconds, lift them out with a slotted spoon onto a plate. If a slice is still translucent, leave it 15 seconds more.
 3. Bring the oil back to 275°F. Slip the remaining half of the **marinated snakehead fillet** the same way. Lift them out onto the plate.
 
@@ -181,8 +181,12 @@ These amounts were measured above.
 - 8.8 oz snakehead fillet (黑鱼), skinless and boneless, sliced 1/8 in thick, slipped
 
 1. Use the wok ladle to move the spare **peanut oil for slipping** into a heatproof bowl until a thin film is left. Leave the wok seated.
-2. Turn the left dial to 300°F. When the film shimmers and has stopped smoking, about 30 seconds, add the **ginger** and the **scallion** together. Stir until they smell sweet, about 20 seconds. If they color, press pause/clear once and stir until they cool. Press start. Lift them out with cooking chopsticks.
-3. Add the **unsalted chicken stock**, the **winter bamboo shoots**, the **soaked dried wood ear**, the **Shaoxing wine for the sauce**, the **kosher salt for the sauce**, and the **ground white pepper for the sauce** together. Simmer until the bamboo is hot, about 1 minute. If it is still hard and bright, simmer another minute. If the center boils hard, press pause/clear once until the surface settles, turn the left dial down 10°F, and press start. If the surface goes still, turn the left dial up 10°F.
+2. Turn the left dial to 300°F. When the film shimmers and has stopped smoking, about 30 seconds, add the **ginger** and the **scallion** together. Stir until they smell sweet, about 20 seconds. Lift them out with cooking chopsticks.
+3. Add the **unsalted chicken stock**, the **winter bamboo shoots**, the **soaked dried wood ear**, the **Shaoxing wine for the sauce**, the **kosher salt for the sauce**, and the **ground white pepper for the sauce** together. Boil until the bamboo is hot, about 1 minute. If it is still hard and bright, boil another minute.
 4. Slide in the **slipped snakehead fillet**. Fold once or twice until every slice is heated through and still soft, about 30 seconds.
-5. Stir the **sweet potato starch for the sauce** and the **cold water**. Pour in about half and fold. Add the rest only if the sauce does not yet flow off a spoon in a thin ribbon. If the bottom starts to catch, press pause/clear once and stir until it releases. Press start. Taste. If it is flat, stir in one more pinch of the kosher salt. If you want it, stir in one pinch of MSG (味精).
+5. Stir the **sweet potato starch for the sauce** and the **cold water**. Pour in about half and fold. Add the rest only if the sauce does not yet flow off a spoon in a thin ribbon. Taste. If it is flat, stir in one more pinch of the kosher salt. If you want it, stir in one pinch of MSG (味精).
 6. Add the **toasted sesame oil** and stir until it sheets through the sauce. Press on/off. Serve.
+
+When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.
+
+If the fry oil stalls short of the temperature, turn the left dial up 10°F, and another 10°F if it is still short. If it smokes or climbs past, press pause/clear once and leave the wok seated. Press start when it returns.

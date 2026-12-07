@@ -114,10 +114,12 @@ These amounts were measured above.
 - 1 scallion, minced
 - 1 tsp toasted sesame oil (香油)
 
-1. Seat the wok. Press start. Turn the left dial to 375°F. Add the **enoki mushrooms**. Stir until they wilt, about 2 minutes, then push them up the sides until the liquid in the bottom cooks away, about 2 minutes more. If the bottom starts to catch, press pause/clear once and stir until it releases. Press start. Scoop them into a bowl.
-2. Turn the left dial to 300°F. Add the **peanut oil**. When it shimmers and has stopped smoking, add the **garlic** and the **ginger** together. Stir until they smell sweet, about 30 seconds. If they color, press pause/clear once and stir until they cool. Press start.
-3. Add half of the **hot-pot beef slices** in one layer in the bottom. Stir until the pink is gone and the slices are still tender, about 45 seconds. If they brown hard, press pause/clear once and stir until they stop browning. Press start. Push that half up the sides.
+1. Seat the wok. Press start. Turn the left dial to 375°F. Add the **enoki mushrooms**. Stir until they wilt, about 2 minutes, then push them up the sides until the liquid in the bottom cooks away, about 2 minutes more. Scoop them into a bowl.
+2. Turn the left dial to 300°F. Add the **peanut oil**. When it shimmers and has stopped smoking, add the **garlic** and the **ginger** together. Stir until they smell sweet, about 30 seconds.
+3. Add half of the **hot-pot beef slices** in one layer in the bottom. Stir until the pink is gone and the slices are still tender, about 45 seconds. Push that half up the sides.
 4. Add the remaining **hot-pot beef slices** in one layer in the bottom. Stir until the pink is gone and the slices are still tender, about 45 seconds. Fold the first half down.
-5. Add the **enoki mushrooms** from the bowl, the **oyster sauce**, the **light soy sauce**, the **sugar**, the **ground white pepper**, and the **kosher salt** together. Stir until the sauce clings and the mushrooms look glossy, about 45 seconds. If liquid is still pooling, push the beef up the sides until the bottom reduces, then fold it back down. If the bottom starts to catch, press pause/clear once and stir until it releases. Press start.
+5. Add the **enoki mushrooms** from the bowl, the **oyster sauce**, the **light soy sauce**, the **sugar**, the **ground white pepper**, and the **kosher salt** together. Stir until the sauce clings and the mushrooms look glossy, about 45 seconds. If liquid is still pooling, push the beef up the sides until the bottom reduces, then fold it back down.
 6. Add the **scallion** and the **toasted sesame oil** together. Stir until the scallion smells sweet, about 15 seconds. Press on/off. Taste. If it is flat, stir in one more pinch of the kosher salt. If you want it, stir in one pinch of MSG (味精).
 7. Spoon it onto a plate.
+
+When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.

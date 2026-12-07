@@ -105,8 +105,8 @@ Flat green beans and common green beans both blister in this fry.
 - 2 tbsp peanut oil
 
 1. Snap the ends off the **green beans** and pull off any strings. Break them into 2 in lengths. Pat them dry until the towel comes away dry. Put the beans in a pile and the **peanut oil** in a cup.
-2. Seat the wok. Press start. Turn the left dial to 375°F. Turn the right dial to 40 minutes. Add the **peanut oil**. When it shimmers, add half of the **green beans** and keep them in the bottom. Stir until the skins wrinkle and blister, a few spots are brown, and a broken bean is tender, about 8 minutes. If they are still smooth and bright, keep cooking until the skins wrinkle. If the oil smokes, press pause/clear once and stir until the smoke stops. Press start. If the bottom starts to catch, press pause/clear once and stir until it releases. Press start. If the display reads E7, press pause/clear twice and wait until the fan stops. Set the same temperature, and press start. Lift the beans out with a slotted spoon so the oil stays in the wok.
-3. Add the remaining half of the **green beans** and keep them in the bottom. Stir until the skins wrinkle and blister, a few spots are brown, and a broken bean is tender, about 8 minutes. If they are still smooth and bright, keep cooking until the skins wrinkle. If the oil smokes, press pause/clear once and stir until the smoke stops. Press start. If the bottom starts to catch, press pause/clear once and stir until it releases. Press start. If the display reads E7, press pause/clear twice and wait until the fan stops. Set the same temperature, and press start. Lift them out with the slotted spoon and leave the oil in the wok.
+2. Seat the wok. Press start. Turn the left dial to 375°F. Turn the right dial to 40 minutes. Add the **peanut oil**. When it shimmers, add half of the **green beans** and keep them in the bottom. Stir until the skins wrinkle and blister, a few spots are brown, and a broken bean is tender, about 8 minutes. If they are still smooth and bright, keep cooking until the skins wrinkle. Lift the beans out with a slotted spoon so the oil stays in the wok.
+3. Add the remaining half of the **green beans** and keep them in the bottom. Stir until the skins wrinkle and blister, a few spots are brown, and a broken bean is tender, about 8 minutes. If they are still smooth and bright, keep cooking until the skins wrinkle. Lift them out with the slotted spoon and leave the oil in the wok.
 
 ## Toss
 
@@ -150,10 +150,14 @@ These amounts were measured above. The wok is still seated.
 
 - 3 handfuls green beans (四季豆), fried
 
-1. Add the **ground pork** and keep it in the bottom. Stir, breaking it into small bits, until the pink is gone and the bits look dry and crumbly, about 3 minutes. If the bits are still pink, cook until the pink is gone. If the oil smokes, press pause/clear once and stir until the smoke stops. Press start. If the bottom starts to catch, press pause/clear once and stir until it releases. Press start.
+1. Add the **ground pork** and keep it in the bottom. Stir, breaking it into small bits, until the pink is gone and the bits look dry and crumbly, about 3 minutes. If the bits are still pink, cook until the pink is gone.
 2. Add the **Shaoxing wine**. Stir until it cooks off, about 15 seconds.
-3. Turn the left dial to 300°F. Add the **Sichuan peppercorns** and the **dried erjingtiao** together. Stir until the peppercorns smell citrusy and the chilies turn one shade darker, still red, about 20 seconds. If the chilies blacken, press pause/clear once and stir until they stop darkening. Press start.
-4. Add the **garlic** and the **ginger** together. Stir until they smell sweet, about 20 seconds. If they color, press pause/clear once and stir until they cool. Press start.
+3. Turn the left dial to 300°F. Add the **Sichuan peppercorns** and the **dried erjingtiao** together. Stir until the peppercorns smell citrusy and the chilies turn one shade darker, still red, about 20 seconds.
+4. Add the **garlic** and the **ginger** together. Stir until they smell sweet, about 20 seconds.
 5. Add the **rinsed, squeezed, and chopped Yibin suimi yacai**. Stir until it smells savory, about 30 seconds.
 6. Add the **fried green beans**, the **light soy sauce**, the **kosher salt**, and the **sugar** together. Stir until the beans are coated and the wok looks dry, about 1 minute. If liquid pools, keep the beans up the sides and let the bottom cook until it looks dry.
 7. Add the **white of 1 scallion**, the **green of 1 scallion**, and the **toasted sesame oil**. Stir until the green turns bright and the white smells sweet, about 15 seconds. Press on/off. Eat the beans hot. The chilies and the peppercorns stay on the plate for their aroma. Set the wok on its stand.
+
+When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.
+
+If the display reads E7, press pause/clear twice and wait until the fan stops. Set the same temperature, and press start.

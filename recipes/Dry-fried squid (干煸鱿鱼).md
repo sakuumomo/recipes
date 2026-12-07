@@ -113,11 +113,11 @@ Do this before the oil is hot. Use whole dried erjingtiao marked 二荆条.
 
 - 10 oz squid tubes, blanched
 
-1. Seat the wok. Press start. Turn the left dial to 350°F. Turn the right dial to 30 minutes. Add the **peanut oil for frying**. Stay with the thermometer. Keep the probe in the oil and off the steel. Heat until the oil reads 350°F. If the oil stalls short of 350°F, turn the left dial up 10°F. If it is still short, turn the left dial up another 10°F. If the oil smokes or climbs past 350°F, press pause/clear once and leave the wok seated. When the oil returns to 350°F, press start.
+1. Seat the wok. Press start. Turn the left dial to 350°F. Turn the right dial to 30 minutes. Add the **peanut oil for frying**. Stay with the thermometer. Keep the probe in the oil and off the steel. Heat until the oil reads 350°F.
 2. Toss the **blanched squid tubes** with the **potato starch** until each strip has a thin coat. Shake off the extra starch.
 3. Slide in half of the **blanched squid tubes**, a few strips at a time, in the bottom, so they stay separate and the oil still covers them. Leave them still until the coat sets, then stir until the strips have curled, about 30 seconds. Lift them out with a slotted spoon.
 4. Bring the oil back to 350°F. Fry the remaining half the same way. Lift them out with a slotted spoon.
-5. Turn the left dial to 375°F. Stay with the thermometer until the oil reads 375°F. If the oil stalls short of 375°F, turn the left dial up 10°F. If it is still short, turn the left dial up another 10°F. If the oil smokes or climbs past 375°F, press pause/clear once and leave the wok seated. When the oil returns to 375°F, press start.
+5. Turn the left dial to 375°F. Stay with the thermometer until the oil reads 375°F.
 6. Slide half of the **blanched squid tubes** back in, in the bottom, so the oil still covers them. Fry until the coat is pale gold and crisp, about 15 seconds. Lift them out with a slotted spoon.
 7. Bring the oil back to 375°F. Fry the remaining half the same way. Lift them out with a slotted spoon.
 8. With the wok ladle, take the spare **peanut oil for frying** out into a bowl until a thin film is left on the bottom. Leave the wok seated.
@@ -157,9 +157,13 @@ These amounts were measured above.
 
 - 10 oz squid tubes, fried
 
-1. Turn the left dial to 300°F. Add the **peanut oil for the toss**. When it shimmers and has stopped smoking, about 30 seconds, go on. If the oil smokes, press pause/clear once and stir until the smoke stops. Press start.
-2. Add the **dried erjingtiao** and the **Sichuan peppercorns** together. Stir until the peppercorns smell citrusy and the chilies are one shade darker, still red, about 20 seconds. If they blacken, press pause/clear once and stir until they cool. Press start.
-3. Add the **garlic** and the **ginger** together. Stir until they smell sweet, about 15 seconds. If they color, press pause/clear once and stir until they cool. Press start.
-4. Add the **Chinese celery** and the **onion**. Keep them in the bottom. Stir until the celery is bright and still has bite, about 1 minute. If the bottom starts to catch, press pause/clear once and stir until it releases. Press start.
+1. Turn the left dial to 300°F. Add the **peanut oil for the toss**. When it shimmers and has stopped smoking, about 30 seconds, go on.
+2. Add the **dried erjingtiao** and the **Sichuan peppercorns** together. Stir until the peppercorns smell citrusy and the chilies are one shade darker, still red, about 20 seconds.
+3. Add the **garlic** and the **ginger** together. Stir until they smell sweet, about 15 seconds.
+4. Add the **Chinese celery** and the **onion**. Keep them in the bottom. Stir until the celery is bright and still has bite, about 1 minute.
 5. Add the **fried squid tubes**, the **kosher salt**, the **sugar**, and the **light soy sauce** together. Stir until the squid looks dry and the coating is still crisp, about 20 seconds. Press on/off.
 6. Eat the squid, the celery, and the onion hot. The chilies and the peppercorns stay on the plate for their aroma.
+
+When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.
+
+If the fry oil stalls short of the temperature, turn the left dial up 10°F, and another 10°F if it is still short. If it smokes or climbs past, press pause/clear once and leave the wok seated. Press start when it returns.

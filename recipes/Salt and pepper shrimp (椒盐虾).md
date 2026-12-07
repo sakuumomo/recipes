@@ -102,7 +102,7 @@ Use large peeled shrimp with the tails off, and salted Shaoxing.
 
 - 10 oz large shrimp, peeled and deveined, seasoned
 
-1. Seat the wok. Press start. Turn the left dial to 350°F. Turn the right dial to 30 minutes. Add the **peanut oil for frying**. Stay with the thermometer, the probe in the oil and off the steel, until the oil reads 350°F. If the oil stalls short of 350°F, turn the left dial up 10°F. If it is still short, turn the left dial up another 10°F. If the oil smokes or climbs past 350°F, press pause/clear once and leave the wok seated. When the oil returns to 350°F, press start.
+1. Seat the wok. Press start. Turn the left dial to 350°F. Turn the right dial to 30 minutes. Add the **peanut oil for frying**. Stay with the thermometer, the probe in the oil and off the steel, until the oil reads 350°F.
 2. When the shrimp have finished their 10 minutes, pat them dry. Toss the **seasoned large shrimp** with the **potato starch** until each shrimp has a thin coat. Shake off the extra starch.
 3. Slide in half of the **seasoned large shrimp** in one layer so the oil covers them. Leave the shrimp still until the coating sets, about 20 seconds, then turn them. Fry until they are pale gold, curled in a loose C, and the center is just opaque, about 40 seconds more. If they curl into a tight ring, lift them out. Lift the shrimp out with a slotted spoon.
 4. Bring the oil back to 350°F. Fry the remaining **seasoned large shrimp** the same way. Lift them out.
@@ -141,9 +141,13 @@ These amounts were measured above.
 
 - 10 oz large shrimp, peeled and deveined, fried
 
-1. Turn the left dial to 300°F. Add the **peanut oil for the toss**. When it shimmers and has stopped smoking, about 30 seconds, add the **garlic** and the **red chili** together. Stir until the garlic is pale gold, about 40 seconds. If the garlic darkens, press pause/clear once and stir until it stops darkening. Press start.
+1. Turn the left dial to 300°F. Add the **peanut oil for the toss**. When it shimmers and has stopped smoking, about 30 seconds, add the **garlic** and the **red chili** together. Stir until the garlic is pale gold, about 40 seconds.
 2. Add the **fried large shrimp**, the **white of 1 scallion**, the **green of 1 scallion**, the **toasted and crushed Sichuan peppercorns**, the **kosher salt**, and the **ground white pepper** together. Stir until every shrimp is seasoned and the coating is still crisp, about 20 seconds.
 3. Press on/off. Scrape the shrimp onto a plate. Set the wok on its stand. Eat them hot, while the coating is still crisp.
+
+When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.
+
+If the fry oil stalls short of the temperature, turn the left dial up 10°F, and another 10°F if it is still short. If it smokes or climbs past, press pause/clear once and leave the wok seated. Press start when it returns.
 
 ---
 

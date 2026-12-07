@@ -97,11 +97,11 @@ Do this while the chicken marinates. Use whole dried erjingtiao marked 二荆条
 
 - 16 oz boneless skinless chicken thighs, cut into 3/4 in pieces, marinated
 
-1. Seat the wok. Press start. Turn the left dial to 350°F. Turn the right dial to 40 minutes. Put the **peanut oil** in the wok. Set the thermometer so the probe is in the oil and off the steel. Stay with the thermometer until it reads 350°F. If the oil stalls short, turn the left dial up 10°F. If it is still short, another 10°F. If the oil smokes or climbs past 350°F, press pause/clear once and leave the wok seated. When it returns to 350°F, press start.
+1. Seat the wok. Press start. Turn the left dial to 350°F. Turn the right dial to 40 minutes. Put the **peanut oil** in the wok. Set the thermometer so the probe is in the oil and off the steel. Stay with the thermometer until it reads 350°F.
 2. If the chicken has not finished its 15 minutes, wait. Toss the **marinated chicken thighs** with the **potato starch** until each piece has a thin, even coat.
 3. Add 8 oz of the **marinated chicken thighs** in one layer in the bottom so the oil covers every piece. Leave them still for 1 minute so the coating sets, then turn any pale side with cooking chopsticks. Fry until the coating is set, the chicken is cooked through, and the pieces are pale gold, about 4 minutes. Lift them out with a slotted spoon.
 4. Bring the oil back to 350°F. Fry the remaining **marinated chicken thighs** the same way. Lift them out with a slotted spoon.
-5. Turn the left dial to 375°F. Stay with the thermometer until it reads 375°F. If the oil stalls short, turn the left dial up 10°F. If it is still short, another 10°F. If the oil smokes or climbs past 375°F, press pause/clear once and leave the wok seated. When it returns to 375°F, press start.
+5. Turn the left dial to 375°F. Stay with the thermometer until it reads 375°F.
 6. Return 8 oz of the **marinated chicken thighs** to the bottom so the oil covers every piece. Fry until deep golden and crisp, about 1 minute. Lift them out with a slotted spoon.
 7. Bring the oil back to 375°F. Fry the remaining **marinated chicken thighs** in the bottom until deep golden and crisp, about 1 minute. Lift them out with a slotted spoon.
 8. Ladle the spare **peanut oil** into a heatproof bowl with the wok ladle until 2 tbsp remains. Leave the wok seated.
@@ -136,10 +136,14 @@ These amounts were measured above. The wok is still seated.
 - 16 oz boneless skinless chicken thighs, cut into 3/4 in pieces, fried
 
 1. Turn the left dial to 300°F. When the remaining **peanut oil** shimmers and has stopped smoking, go on.
-2. Add the **garlic** and the **ginger** together. Stir until fragrant, about 15 seconds. If they color, press pause/clear once and stir until they cool. Press start.
-3. Add the **Sichuan peppercorns** and the **dried erjingtiao** together. Stir until the chilies smell toasty and turn one shade darker, still red, about 30 seconds. If they blacken, press pause/clear once and stir until they cool. Press start.
+2. Add the **garlic** and the **ginger** together. Stir until fragrant, about 15 seconds.
+3. Add the **Sichuan peppercorns** and the **dried erjingtiao** together. Stir until the chilies smell toasty and turn one shade darker, still red, about 30 seconds.
 4. Add the **fried chicken thighs**, the **sugar**, the **Shaoxing wine for the toss**, the **whites of 3 scallions**, and the **greens of 3 scallions** together. Stir until the chicken is coated and the wine has cooked off, about 1 minute. Press on/off.
 5. Scoop the chicken, the scallion whites, the scallion greens, the chilies, and the peppercorns onto a plate. Set the wok on its stand. Eat the chicken, the scallion whites, and the scallion greens. The chilies and the peppercorns stay on the plate for their aroma.
+
+When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.
+
+If the fry oil stalls short of the temperature, turn the left dial up 10°F, and another 10°F if it is still short. If it smokes or climbs past, press pause/clear once and leave the wok seated. Press start when it returns.
 
 ---
 

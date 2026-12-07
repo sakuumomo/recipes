@@ -117,7 +117,7 @@ Do this while the fish marinates. Use tomato ketchup, and plain rice vinegar.
 
 - 8.8 oz snakehead fillet (黑鱼), skinless and boneless, sliced 1/4 in thick, marinated
 
-1. Seat the wok. Press start. Turn the left dial to 350°F. Turn the right dial to 40 minutes. Pour in the **peanut oil for frying**. Stay with the thermometer. Keep the probe in the oil and off the steel. Heat until the oil reads 350°F and the fish has finished its 15 minutes. If the oil stalls short of 350°F, turn the left dial up 10°F. If it is still short, turn the left dial up another 10°F. If the oil smokes or climbs past 350°F, press pause/clear once and leave the wok seated. When the oil returns to 350°F, press start.
+1. Seat the wok. Press start. Turn the left dial to 350°F. Turn the right dial to 40 minutes. Pour in the **peanut oil for frying**. Stay with the thermometer. Keep the probe in the oil and off the steel. Heat until the oil reads 350°F and the fish has finished its 15 minutes.
 2. Toss the **marinated snakehead fillet** with the **potato starch for the coating** until each slice has a thin, even coat. Shake off the extra starch.
 3. Slide in half of the **marinated snakehead fillet** in one layer so the oil covers them. Leave the slices still until the coating sets, about 30 seconds, then turn any pale side with cooking chopsticks. Fry until the coating is pale gold, about 45 seconds more. Break one slice open. The center is just opaque. If the center is still translucent, fry 20 seconds more. Lift the slices out with a slotted spoon onto a plate.
 4. Bring the oil back to 350°F. Fry the remaining half of the **marinated snakehead fillet** the same way. Lift them out onto the plate.
@@ -166,12 +166,16 @@ These amounts were measured above.
 - 8.8 oz snakehead fillet (黑鱼), skinless and boneless, sliced 1/4 in thick, fried
 
 1. With the wok ladle, take the spare **peanut oil for frying** out into a heatproof bowl until about 1 tbsp remains. Leave the wok seated. If the wok is dry, pour back about 1 tbsp of that oil.
-2. Turn the left dial to 300°F. When the film shimmers and has stopped smoking, about 30 seconds, add the **ginger** and the **garlic** together. Stir until they smell sweet, about 15 seconds. If the oil smokes, press pause/clear once and stir until the smoke stops. Press start.
-3. Add the **tomato ketchup**, the **sugar**, the **light soy sauce**, the **kosher salt for the sauce**, and the **water for the sauce** together. Stir until the sauce bubbles and smells sweet, about 30 seconds. If it has not bubbled, turn the left dial up 10°F. If it smells sharp, press pause/clear once and stir until the smell sweetens. Press start.
-4. Stir the **potato starch for the sauce** and the **cold water for the slurry** again. Pour them in. Stir until the sauce is glossy and a spoon dragged through it leaves a clear trail, about 30 seconds. If the center boils hard, press pause/clear once until the surface settles. Press start.
+2. Turn the left dial to 300°F. When the film shimmers and has stopped smoking, about 30 seconds, add the **ginger** and the **garlic** together. Stir until they smell sweet, about 15 seconds.
+3. Add the **tomato ketchup**, the **sugar**, the **light soy sauce**, the **kosher salt for the sauce**, and the **water for the sauce** together. Stir until the sauce boils and smells sweet, about 30 seconds. If it has not boiled, turn the left dial up 10°F.
+4. Stir the **potato starch for the sauce** and the **cold water for the slurry** again. Pour them in. Stir until the sauce is glossy and a spoon dragged through it leaves a clear trail, about 30 seconds.
 5. Add the **fried snakehead fillet**, the **white of 1 scallion**, and the **green of 1 scallion** together. Fold until every slice is coated and the sauce clings, about 20 seconds.
 6. Press on/off. Add the **rice vinegar**. Stir until the sauce smells sharp, about 5 seconds. Taste. If it is flat, stir in one more pinch of the kosher salt.
 7. Scrape the fish onto a plate. Set the wok on its stand. Eat it hot, while the coating is still crisp.
+
+When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.
+
+If the fry oil stalls short of the temperature, turn the left dial up 10°F, and another 10°F if it is still short. If it smokes or climbs past, press pause/clear once and leave the wok seated. Press start when it returns.
 
 ---
 
