@@ -191,7 +191,7 @@ These amounts were measured above.
 7. Stir the **potato starch** and the **cold water** again. Pour in about a third and fold the tofu through the sauce. Add the rest in one or two more pours, and stop when the sauce is glossy and coats the back of a spoon.
 8. Add the **whites of 3 scallions** and the **greens of 3 scallions**. Stir until the greens turn bright and the whites smell sweet, about 15 seconds. Press on/off.
 9. Add the **toasted and crushed Sichuan peppercorns**. Stir until the powder is mixed through the sauce. Taste. If it is flat, stir in one more pinch of the kosher salt. If you want it, stir in one pinch of MSG (味精).
-10. Spoon it into a bowl and serve.
+10. Spoon it into a bowl and serve. Set the wok on its stand.
 
 When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.
 

@@ -185,7 +185,7 @@ These amounts were measured above.
 3. Add the **unsalted chicken stock**, the **winter bamboo shoots**, the **soaked dried wood ear**, the **Shaoxing wine for the sauce**, the **kosher salt for the sauce**, and the **ground white pepper for the sauce** together. Boil until the bamboo is hot, about 1 minute. If it is still hard and bright, boil another minute.
 4. Slide in the **slipped snakehead fillet**. Fold once or twice until every slice is heated through and still soft, about 30 seconds.
 5. Stir the **sweet potato starch for the sauce** and the **cold water**. Pour in about half and fold. Add the rest only if the sauce does not yet flow off a spoon in a thin ribbon. Taste. If it is flat, stir in one more pinch of the kosher salt. If you want it, stir in one pinch of MSG (味精).
-6. Add the **toasted sesame oil** and stir until it sheets through the sauce. Press on/off. Serve.
+6. Add the **toasted sesame oil** and stir until it sheets through the sauce. Press on/off. Spoon it onto a plate. Set the wok on its stand.
 
 When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.
 

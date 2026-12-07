@@ -131,6 +131,6 @@ Do this before the wok is hot. Use whole dried erjingtiao marked 二荆条, and 
 7. Add the **red onion**. Stir until the edges soften and the pieces still have bite, about 1 minute.
 8. Add the **cumin seeds** and the **dried erjingtiao** together. Stir until the seeds smell toasty and the pods turn one shade darker, still red, about 20 seconds.
 9. Add the **marinated flank steak**, the **ground cumin**, the **Sichuan chili flakes**, the **sugar**, and the **toasted and crushed Sichuan peppercorns** together. Stir until the spices cling and the beef smells toasty, about 30 seconds.
-10. Press on/off. Add the **cilantro**. Stir until it wilts, about 15 seconds. Eat it hot.
+10. Press on/off. Add the **cilantro**. Stir until it wilts, about 15 seconds. Eat it hot. Set the wok on its stand.
 
 When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.

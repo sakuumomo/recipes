@@ -162,7 +162,7 @@ These amounts were measured above.
 3. Add the **garlic** and the **ginger** together. Stir until they smell sweet, about 15 seconds.
 4. Add the **Chinese celery** and the **onion**. Keep them in the bottom. Stir until the celery is bright and still has bite, about 1 minute.
 5. Add the **fried squid tubes**, the **kosher salt**, the **sugar**, and the **light soy sauce** together. Stir until the squid looks dry and the coating is still crisp, about 20 seconds. Press on/off.
-6. Eat the squid, the celery, and the onion hot. The chilies and the peppercorns stay on the plate for their aroma.
+6. Eat the squid, the celery, and the onion hot. The chilies and the peppercorns stay on the plate for their aroma. Set the wok on its stand.
 
 When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.
 

@@ -4,7 +4,7 @@ Serves 2. About 45 minutes.
 
 The potatoes soak in a bowl. The shrimp and the potatoes fry on the Mosaic at 350°F, then the toss stays in that wok at 300°F. The Mosaic is at 1500 watts.
 
-Soak the potatoes. Season the shrimp and cut the aromatics while they soak. When the timer rings, drain the potatoes and pat them dry, then keep going. Fry the shrimp, then the potatoes. Ladle the spare oil out and toss as soon as the potatoes come out.
+Soak the potatoes. Season the shrimp and cut the aromatics while they soak. When the timer rings, drain the potatoes and pat them dry, then keep going. Fry the shrimp, then the potatoes. Ladle the spare oil out and stir as soon as the potatoes come out.
 
 Measure each ingredient once. A later list is that same amount again.
 

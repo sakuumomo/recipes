@@ -159,5 +159,6 @@ These amounts were measured above. Start when the eggplant is starched.
 8. Turn the left dial to 300°F. Add the **long Chinese eggplants** back. Stir until the pieces are coated and soft, about 1 minute. If a center is still firm, cook 1 minute more.
 9. Stir the **potato starch for the sauce** and the **cold water for the sauce** again. Pour them in. Stir until the sauce looks glossy and clings to the pieces, about 20 seconds.
 10. Press on/off. Add the **Zhenjiang vinegar**, the **white of 1 scallion**, and the **green of 1 scallion** together. Stir until the vinegar smells sharp and the green turns bright, about 10 seconds. Taste. If it is flat, stir in one more pinch of the kosher salt. If you want it, stir in one pinch of MSG (味精).
+11. Spoon it onto a plate. Set the wok on its stand.
 
 When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.

@@ -145,6 +145,6 @@ These amounts were measured above.
 5. Add the **garlic** and the **black pepper** together. Stir until the pepper smells fragrant, about 20 seconds.
 6. Add the **onion** and the **red bell pepper** together. Stir until the onion is translucent and the pepper is still crisp, about 1 minute.
 7. Add the **marinated flank steak**. Stir the sauce again and pour in the **oyster sauce**, the **light soy sauce for the sauce**, the **kosher salt**, the **sugar**, the **potato starch for the sauce**, the **water for the sauce**, and the **toasted sesame oil** together. Stir until the sauce clings and the beef is glossy, about 30 seconds. If the sauce is still thin, turn the left dial up 10°F.
-8. Press on/off. Taste. If it is flat, stir in one more pinch of the kosher salt. If you want it, stir in one pinch of MSG (味精). Eat it hot.
+8. Press on/off. Taste. If it is flat, stir in one more pinch of the kosher salt. If you want it, stir in one pinch of MSG (味精). Eat it hot. Set the wok on its stand.
 
 When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.

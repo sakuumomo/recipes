@@ -4,7 +4,7 @@ Serves 2. About 30 minutes.
 
 Peppercorns in a small skillet. Fry on the Mosaic at 350°F, then toss in that wok at 300°F. The Mosaic is at 1500 watts.
 
-Season the shrimp. Toast the peppercorns and cut the toss while they sit. When the timer rings, leave the shrimp and keep going. Heat the oil and stay with the thermometer. When the oil is ready and the shrimp have finished their 10 minutes, pat them dry, coat them, and fry them. Toss them as soon as they come out.
+Season the shrimp. Toast the peppercorns and cut the toss while they sit. When the timer rings, leave the shrimp and keep going. Heat the oil and stay with the thermometer. When the oil is ready and the shrimp have finished their 10 minutes, pat them dry, coat them, and fry them. Stir them as soon as they come out.
 
 Measure each ingredient once. A later list is that same amount again.
 

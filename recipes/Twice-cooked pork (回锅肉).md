@@ -154,7 +154,7 @@ These amounts were measured above.
 6. Add the **garlic** and the **ginger** together. Stir until they smell sweet, about 20 seconds.
 7. Add the **light soy sauce** and the **sugar** together. Fold the pork on the sides down into the sauce, and add the pork from the plate. Stir until the slices look glossy, about 30 seconds.
 8. Add the **garlic sprouts**. Stir until they turn bright green and wilt but still have a bite, about 1 minute. If they are still raw and sharp, cook until they wilt, about 1 minute more.
-9. Press on/off. Taste. If it is flat, add a few drops of the light soy sauce. If you want it, stir in one pinch of MSG (味精). Eat it hot. The sprouts soften as it sits.
+9. Press on/off. Taste. If it is flat, add a few drops of the light soy sauce. If you want it, stir in one pinch of MSG (味精). Eat it hot. The sprouts soften as it sits. Set the wok on its stand.
 
 When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.
 

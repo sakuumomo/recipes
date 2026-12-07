@@ -138,7 +138,7 @@ These amounts were measured above.
 4. Turn the left dial to 300°F. Add the **peanut oil for the scallions**. When it shimmers and has stopped smoking, about 30 seconds, go on.
 5. Add the **ginger**, the **garlic**, and the **Chinese scallion whites** together. Stir until they smell sweet, about 30 seconds.
 6. Add the **Chinese scallion greens**. Stir until they turn bright green and still have bite, about 30 seconds.
-7. Add the **marinated flank steak**, the **light soy sauce for the stir-fry**, the **Shaoxing wine for the stir-fry**, and the **sugar** together. Stir until the beef is glossy and the scallions still have bite, about 30 seconds. Press on/off. Taste. If it is flat, add a few drops of the light soy sauce for the stir-fry. If you want it, stir in one pinch of MSG (味精). Eat it hot.
+7. Add the **marinated flank steak**, the **light soy sauce for the stir-fry**, the **Shaoxing wine for the stir-fry**, and the **sugar** together. Stir until the beef is glossy and the scallions still have bite, about 30 seconds. Press on/off. Taste. If it is flat, add a few drops of the light soy sauce for the stir-fry. If you want it, stir in one pinch of MSG (味精). Eat it hot. Set the wok on its stand.
 
 When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.
 

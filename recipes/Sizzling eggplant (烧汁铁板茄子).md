@@ -80,7 +80,7 @@ Use a long Chinese eggplant. Salt and starch the sticks before the wok is hot.
 2. When the timer rings, squeeze the sticks and pat them dry. Toss them with the **potato starch** until each stick has a thin coat. Shake off the extra starch.
 3. Seat the wok. Press start. Turn the left dial to 375°F. Add the **peanut oil for the eggplant**. When it shimmers, add half of the **long Chinese eggplants** in one layer in the bottom. Cook until the underside is golden, about 2 minutes. Turn the sticks. Cook until both sides are golden and the center of a stick looks creamy, about 2 minutes more. If the center is still white and spongy, cook 1 minute more. If the food stays pale after another minute at this temperature, turn the left dial to 425°F and keep going. Lift the sticks out onto a plate.
 4. If the dial is not at 375°F, turn the left dial back to 375°F. Add the remaining **long Chinese eggplants**. Cook them the same way, until both sides are golden and the center of a stick looks creamy. If the food stays pale after another minute at this temperature, turn the left dial to 425°F and keep going. Lift the sticks out onto the plate.
-5. With the wok ladle, move the spare oil into a heatproof bowl. Press on/off.
+5. With the wok ladle, move the spare oil into a heatproof bowl. Press on/off. Set the wok on its stand.
 
 ## Sauce
 
