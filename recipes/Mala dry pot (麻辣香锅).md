@@ -4,7 +4,7 @@ Serves 2. About 40 minutes.
 
 The wood ear soaks in a bowl. The vegetables blanch in a heavy saucepan. The sear starts in the wok at 375°F on the Mosaic at 1500 watts, and the toss stays in that wok at 300°F.
 
-Soak the wood ear. Slice the potato and cut the seasoning while it soaks, then blanch. When the wood ear timer rings, finish the lift or the batch you are on, then drain the wood ear. Sear, then toss.
+Soak the wood ear. Slice the potato and cut the seasoning while it soaks. When the wood ear timer rings, finish the step you are in, then drain the wood ear.
 
 Measure each ingredient once. A later list is that same amount again.
 
@@ -38,7 +38,7 @@ Lines set close together share a cup.
 
 <!-- cup -->
 
-- 1 tbsp Pixian doubanjiang (郫县豆瓣酱), chopped
+- 1 tbsp Pixian doubanjiang with red chili oil (红油豆瓣), chopped
 
 <!-- cup -->
 
@@ -108,7 +108,7 @@ Use a waxy potato so the pieces stay whole.
 
 ## Seasoning
 
-Do this before the wok is hot. Use whole dried erjingtiao marked 二荆条, the coarse Pixian paste, medium 二荆条 flakes marked 中辣, the thin marbled slices sold for hot pot, plain red chili oil, and salted Shaoxing.
+Do this before the wok is hot. Use whole dried erjingtiao marked 二荆条, the Pixian paste with red chili oil, medium 二荆条 flakes marked 中辣, the thin marbled slices sold for hot pot, plain red chili oil, and salted Shaoxing.
 
 - 2 tbsp peanut oil, for the toss
 
@@ -124,7 +124,7 @@ Do this before the wok is hot. Use whole dried erjingtiao marked 二荆条, the 
 
 <!-- cup -->
 
-- 1 tbsp Pixian doubanjiang (郫县豆瓣酱), chopped
+- 1 tbsp Pixian doubanjiang with red chili oil (红油豆瓣), chopped
 
 <!-- cup -->
 
@@ -147,7 +147,7 @@ Do this before the wok is hot. Use whole dried erjingtiao marked 二荆条, the 
 - green of 1 scallion, cut into 1/2 in lengths
 - 2 tbsp cilantro, chopped
 
-1. Snip the **dried erjingtiao** in half and shake out the loose seeds. Slice the **ginger** and the **garlic**. Chop the **Pixian doubanjiang**. Halve the **white of 1 scallion** lengthwise and cut it into 1/4 in pieces. Cut the **green of 1 scallion** into 1/2 in lengths. They come from the same scallion. Chop the **cilantro**. If the **hot-pot beef slices** are frozen together, separate them while they are still cold. Pat them dry.
+1. Snip the **dried erjingtiao** in half and shake out the loose seeds. Slice the **ginger** and the **garlic**. Chop the **Pixian doubanjiang with red chili oil**. Halve the **white of 1 scallion** lengthwise and cut it into 1/4 in pieces. Cut the **green of 1 scallion** into 1/2 in lengths. They come from the same scallion. Chop the **cilantro**. If the **hot-pot beef slices** are frozen together, separate them while they are still cold. Pat them dry.
 2. Put each group into one cup or pile. Go on to the blanch.
 
 ## Blanch
@@ -212,7 +212,7 @@ These amounts were measured above.
 
 <!-- cup -->
 
-- 1 tbsp Pixian doubanjiang (郫县豆瓣酱), chopped
+- 1 tbsp Pixian doubanjiang with red chili oil (红油豆瓣), chopped
 
 <!-- cup -->
 
@@ -262,7 +262,7 @@ These amounts were measured above.
 1. Turn the left dial to 300°F. Add the **peanut oil for the toss**. When it shimmers and has stopped smoking, about 30 seconds, go on.
 2. Add the **dried erjingtiao** and the **Sichuan peppercorns** together. Stir until the peppercorns smell citrusy and the chilies turn one shade darker, still red, about 20 seconds.
 3. Add the **ginger** and the **garlic** together. Stir until they smell sweet, about 20 seconds.
-4. Add the **Pixian doubanjiang**. Stir until the oil turns red and the paste smells sweet, about 45 seconds. If the oil has not turned red, turn the left dial up 10°F and keep frying until it is red.
+4. Add the **Pixian doubanjiang with red chili oil**. Stir until it smells sweet, about 30 seconds.
 5. Add the **Sichuan chili flakes**, the **ground cumin**, the **sugar**, the **light soy sauce**, and the **Shaoxing wine** together. Stir until the wine cooks off, about 15 seconds.
 6. Add the **blanched cauliflower**, the **blanched napa cabbage**, the **blanched enoki mushrooms**, the **soaked dried wood ear**, the **seared potato**, and the **seared luncheon meat** together. Stir until every piece is coated and no liquid pools, about 45 seconds. If liquid pools, keep the food up the sides and let the bottom cook until it looks dry.
 7. Push the pot up the sides. Add the **hot-pot beef slices** in the bottom. Stir until the pink is gone and the slices are still tender, about 30 seconds. Fold the pot back down. If they stiffen, press pause/clear once and stir until they cool. Press start.

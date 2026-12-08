@@ -4,7 +4,7 @@ Serves 2. About 45 minutes.
 
 Fry on the Mosaic at 350°F, then glaze in that wok at 300°F. The Mosaic is at 1500 watts.
 
-Marinate the fish. Mix the sauce while it sits, then start the fry oil. When the fish timer rings and the oil reads 350°F, coat and fry the slices. Ladle the spare oil out and glaze them while the coating is still crisp.
+Marinate the fish. Mix the sauce while it sits. When the timer rings, keep going.
 
 Measure each ingredient once. A later list is that same amount again.
 
@@ -117,12 +117,13 @@ Do this while the fish marinates. Use tomato ketchup, and plain rice vinegar.
 
 - 8.8 oz snakehead fillet (黑鱼), skinless and boneless, sliced 1/4 in thick, marinated
 
-1. Seat the wok. Press start. Turn the left dial to 350°F. Turn the right dial to 40 minutes. Pour in the **peanut oil for frying**. Stay with the thermometer. Keep the probe in the oil and off the steel. Heat until the oil reads 350°F and the fish has finished its 15 minutes.
+1. Seat the wok. Press start. Turn the left dial to 350°F. Turn the right dial to 40 minutes. Pour in the **peanut oil for frying**. Stay with the thermometer, the probe in the oil and off the steel, until the oil reads 350°F and the fish has finished its 15 minutes.
 2. Toss the **marinated snakehead fillet** with the **potato starch for the coating** until each slice has a thin, even coat. Shake off the extra starch.
 3. Slide in half of the **marinated snakehead fillet** in one layer so the oil covers them. Leave the slices still until the coating sets, about 30 seconds, then turn any pale side with cooking chopsticks. Fry until the coating is pale gold, about 45 seconds more. Break one slice open. The center is just opaque. If the center is still translucent, fry 20 seconds more. Lift the slices out with a slotted spoon onto a plate.
 4. Bring the oil back to 350°F. Fry the remaining half of the **marinated snakehead fillet** the same way. Lift them out onto the plate.
-5. Bring the oil back to 350°F. Slide half of the **marinated snakehead fillet** back in one layer. Fry until the coating is light gold and crisp, about 20 seconds. Lift them out onto the plate.
-6. Bring the oil back to 350°F. Fry the remaining half of the **marinated snakehead fillet** the same way. Lift them out onto the plate.
+5. Turn the left dial to 375°F. Stay with the thermometer until the oil reads 375°F.
+6. Slide half of the **marinated snakehead fillet** back in one layer. Fry until the coating is light gold and crisp, about 20 seconds. Lift them out onto the plate.
+7. Bring the oil back to 375°F. Fry the remaining half of the **marinated snakehead fillet** the same way. Lift them out onto the plate.
 
 ## Glaze
 

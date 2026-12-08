@@ -44,7 +44,7 @@ Lines set close together share a cup.
 
 <!-- cup -->
 
-- 2 tbsp Pixian doubanjiang (郫县豆瓣酱), chopped
+- 2 tbsp Pixian doubanjiang with red chili oil (红油豆瓣), chopped
 
 <!-- cup -->
 
@@ -96,7 +96,7 @@ Use water-packed soft tofu.
 
 ## Prep
 
-Do this before the wok is hot. Use the coarse Pixian paste, and medium 二荆条 flakes marked 中辣.
+Do this before the wok is hot. Use the Pixian paste with red chili oil, and medium 二荆条 flakes marked 中辣.
 
 - 1 tbsp peanut oil, for the beef
 
@@ -110,7 +110,7 @@ Do this before the wok is hot. Use the coarse Pixian paste, and medium 二荆条
 
 <!-- cup -->
 
-- 2 tbsp Pixian doubanjiang (郫县豆瓣酱), chopped
+- 2 tbsp Pixian doubanjiang with red chili oil (红油豆瓣), chopped
 
 <!-- cup -->
 
@@ -150,7 +150,7 @@ These amounts were measured above.
 
 <!-- cup -->
 
-- 2 tbsp Pixian doubanjiang (郫县豆瓣酱), chopped
+- 2 tbsp Pixian doubanjiang with red chili oil (红油豆瓣), chopped
 
 <!-- cup -->
 
@@ -183,7 +183,7 @@ These amounts were measured above.
 - 1/2 tsp Sichuan peppercorns (红花椒), toasted and crushed
 
 1. Seat the wok. Press start. Turn the left dial to 375°F. Add the **peanut oil for the beef**. When it shimmers, add the **ground beef** and keep it in the bottom. Stir-fry, breaking it into small bits, until it is browned, about 2 minutes. Scoop it back into its bowl.
-2. Turn the left dial to 300°F. Add the **peanut oil for the doubanjiang**. When it shimmers and has stopped smoking, add the **Pixian doubanjiang** and fry, stirring, until the oil is deep red and smells toasty, about 30 seconds. If the oil has not turned red, turn the left dial up 10°F and keep frying until it is red.
+2. Turn the left dial to 300°F. Add the **peanut oil for the doubanjiang**. When it shimmers and has stopped smoking, add the **Pixian doubanjiang with red chili oil** and fry, stirring, until it smells sweet, about 30 seconds.
 3. Add the **fermented black beans**, **Sichuan chili flakes**, **garlic**, and **ginger** together. Stir-fry until fragrant, about 20 seconds.
 4. Pour in the **unsalted chicken stock** and the **ground white pepper**. When it boils, go on.
 5. Add the **drained tofu**. Boil until the tofu is red, about 3 minutes. Push the tofu up the sides, scrape the bottom, and fold the tofu back down.

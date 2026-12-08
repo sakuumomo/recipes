@@ -4,7 +4,7 @@ Serves 2. About 45 minutes.
 
 The broth on the Mosaic at 375°F. The pour oil in a small skillet. The Mosaic is at 1500 watts.
 
-Marinate the fish. While it sits, cut the chilies and the aromatics. When the fish timer rings, finish the step you are in, then keep going. Start the pour oil when the broth goes on. When the broth boils, cook the sprouts. Poach the fish when that oil is ready.
+Marinate the fish. Cut the pour while it sits. When the fish timer rings, finish the step you are in, then keep going.
 
 Measure each ingredient once. A later list is that same amount again.
 
@@ -155,7 +155,7 @@ These amounts were measured above.
 
 - 3/4 cup peanut oil, for the pour
 
-1. If the fish timer has not rung, wait until it has. Slide in half of the **snakehead fillet**, a few slices at a time. Do not stir. Skim off any foam with the wok ladle. When the slices are white and the edges have curled, about 30 seconds, lift them onto the sprouts with the wok ladle. If a slice is still translucent, leave it 15 seconds more. Cook the remaining half the same way.
+1. If the fish timer has not rung, wait until it has. Turn the left dial to 300°F. Slide in half of the **snakehead fillet**, a few slices at a time. Do not stir. Skim off any foam with the wok ladle. When the slices are white and the edges have curled, about 30 seconds, lift them onto the sprouts with the wok ladle. If a slice is still translucent, leave it 15 seconds more. Cook the remaining half the same way.
 2. Ladle the broth over the sprouts and the fish with the wok ladle. The fish should sit in the broth. Take the ginger and the scallion whites with it. Press pause/clear once.
 3. Scatter the **scallion greens**, the **garlic**, the **dried erjingtiao**, and the **green Sichuan peppercorns** over the fish until they cover the top.
 4. Pour the **peanut oil for the pour** over those aromatics. It should crackle as it lands.

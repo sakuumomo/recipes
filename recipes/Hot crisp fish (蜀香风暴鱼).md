@@ -4,7 +4,7 @@ Serves 2. About 45 minutes.
 
 The fish fries in the wok on the Mosaic at 350°F. The toss is in that wok at 300°F. The Mosaic is at 1500 watts.
 
-Marinate the fish. Cut the chilies and the aromatics, and mix the batter, while it sits. When the timer rings, leave the fish and keep going. Heat the oil and stay with the thermometer. Coat the fish when the oil is ready, then fry it.
+Marinate the fish. Cut the chilies and mix the batter while it sits. When the timer rings, leave the fish and keep going.
 
 Measure each ingredient once. A later list is that same amount again.
 
@@ -143,7 +143,7 @@ Do this while the fish marinates.
 6. Add that half in one layer in the bottom so the oil covers every piece. Leave the pieces still until the crust has set and turned faintly yellow, about 2 minutes.
 7. Turn any pale side with cooking chopsticks. Fry until the crust is pale gold and the center is just opaque, about 1 minute more. Break one piece open. If the center is still translucent, fry 30 seconds more. Lift them out with a slotted spoon.
 8. Bring the oil back to 350°F. Coat and fry the remaining **marinated snakehead fillet** the same way. Lift them out with a slotted spoon.
-9. Turn the left dial to 375°F. Stay with the thermometer until it reads 375°F.
+9. Turn the left dial to 375°F. Stay with the thermometer until the oil reads 375°F.
 10. Return the first half of the **marinated snakehead fillet** to the bottom so the oil covers every piece. Fry until the crust is deep gold and crisp, about 30 seconds. Lift them out with a slotted spoon.
 11. Bring the oil back to 375°F. Fry the remaining **marinated snakehead fillet** in the bottom until the crust is deep gold and crisp, about 30 seconds. Lift them out with a slotted spoon.
 12. Ladle the spare **peanut oil for frying** into a heatproof bowl with the wok ladle until 2 tbsp remains. Leave the wok seated.

@@ -134,11 +134,11 @@ Cut the parchment before the wok is hot.
 2. Seat the wok. Press start. Turn the left dial to 375°F. Turn the right dial to 40 minutes. Set the steamer in the wok. Pour in the **water for the steamer** until it sits about 1 inch below the basket. Lift the steamer out. Leave any unused water in the cup. Stay until the water boils. Turn the left dial to 275°F. The water should keep boiling.
 3. Line the steamer with the parchment. Set 8 of the **dumpling wrappers** on it, pleat side up, with space between them.
 4. Set the steamer over the wok and cover the steamer with its lid. The water should keep boiling, and the lid should drip. If the boil dies, turn the left dial up 10°F. If the boil reaches the basket, turn the left dial down 10°F. Watch the water so the wok does not boil dry.
-5. Steam until the wrappers look glossy and a dumpling feels firm when pressed, about 10 minutes. If a wrapper still looks chalky, cover the steamer and steam 2 minutes more.
+5. Steam until the wrappers look glossy and a dumpling feels firm when pressed, about 10 minutes.
 6. Lift that batch onto a plate and cover the plate.
 7. If the water sits lower than about 1 inch below the basket, set the steamer in the wok and pour in more of the **water for the steamer** until the gap is about 1 inch. Lift the steamer out. If the water is not boiling, turn the left dial to 375°F and stay until it boils. Turn the left dial to 275°F. The water should keep boiling.
 8. Set the parchment back in the steamer. Set the remaining **dumpling wrappers** on it, pleat side up, with space between them. Set the steamer over the wok and cover the steamer with its lid. The water should keep boiling, and the lid should drip. If the boil dies, turn the left dial up 10°F. If the boil reaches the basket, turn the left dial down 10°F. Watch the water so the wok does not boil dry.
-9. Steam until the wrappers look glossy and a dumpling feels firm when pressed, about 10 minutes. If a wrapper still looks chalky, cover the steamer and steam 2 minutes more.
+9. Steam until the wrappers look glossy and a dumpling feels firm when pressed, about 10 minutes.
 10. Lift that batch onto the plate and cover the plate.
 11. Use the wok ladle to move the **water for the steamer** into a heatproof bowl until the wok is empty. Press on/off.
 12. Set the wok on its stand. Eat them hot with Dumpling dipping sauce (饺子蘸料).

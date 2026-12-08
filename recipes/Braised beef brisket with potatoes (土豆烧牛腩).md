@@ -4,7 +4,7 @@ Serves 2. About 140 minutes.
 
 The beef blanches in the heavy saucepan. The stew browns in the wok on the Mosaic at 1500 watts, starting at 375°F.
 
-Blanch the beef first. When the timer rings, peel the potatoes and cut them, then keep the braise going. Boil the sauce down after the potatoes come out, then put them back.
+Blanch the beef first. When the timer rings, peel the potatoes and cut them, then keep the braise going.
 
 Measure each ingredient once. A later list is that same amount again.
 
@@ -79,14 +79,14 @@ Use a waxy potato so the pieces stay whole, and salted Shaoxing.
 
 <!-- cup -->
 
+- 16 oz beef brisket (牛腩), blanched
+
+<!-- cup -->
+
 - 1 in ginger, sliced
 - 2 cloves garlic, smashed
 - 1 star anise (八角)
 - 1 piece cassia bark (桂皮), 2 in
-
-<!-- cup -->
-
-- 16 oz beef brisket (牛腩), blanched
 
 <!-- cup -->
 
@@ -111,10 +111,10 @@ Use a waxy potato so the pieces stay whole, and salted Shaoxing.
 5. Turn the left dial to 375°F. Add the **Shaoxing wine**, **light soy sauce**, **dark soy sauce**, and **sugar** together. Stir until the beef looks reddish-brown, about 30 seconds.
 6. Pour in the **water for the stew**. Pile the beef in the bottom and press it into the liquid. Stay with it. When it boils, skim any foam.
 7. Press watts until 600 shows. Turn the left dial to 185°F. Cover the wok with the glass lid. When the center boils, use the note at the end of the page.
-8. Set a timer for 70 minutes. When the timer rings, peel the potatoes, and cut them into 1 1/2 in chunks with the cleaver, then keep the braise going until a fork pushed into the beef meets little resistance, about 10 minutes more. If the beef is still firm, cover and cook until a fork pushed into the beef meets little resistance, about 15 minutes more, before you add the potatoes.
-9. Add the **potatoes** and the **kosher salt**. Press the potatoes into the liquid. Cover the wok with the glass lid and cook until a potato breaks under a spoon, about 15 minutes. If a potato is still firm, cover and cook until it breaks under a spoon, about 5 minutes more.
+8. Set a timer for 70 minutes. When the timer rings, peel the potatoes, and cut them into 1 1/2 in chunks with the cleaver, then keep the braise going until a fork pushed into the beef meets little resistance, about 10 minutes more.
+9. Add the **potatoes** and the **kosher salt**. Press the potatoes into the liquid. Cover the wok with the glass lid and cook until a potato breaks under a spoon, about 15 minutes.
 10. Uncover. Lift the potatoes out with a slotted spoon and set them aside.
-11. If 1500 is not showing, press watts until it does. Turn the left dial to 375°F. Boil until the sauce coats a spoon, about 8 minutes. If it still runs like water, keep cooking until it coats a spoon.
+11. If 1500 is not showing, press watts until it does. Turn the left dial to 375°F. Boil until the sauce coats a spoon, about 8 minutes.
 12. Fold the **potatoes** back in. If 1500 is not showing, press watts until it does. Press on/off. Pick out the star anise and the cassia bark. Taste. If it is flat, stir in one more pinch of the kosher salt. If you want it, stir in one pinch of MSG (味精). Spoon it into a bowl and eat it hot. Set the wok on its stand.
 
 When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.
@@ -123,4 +123,4 @@ On the covered stew, when the center boils, press pause/clear once. Press start 
 
 ---
 
-Use the coarse Pixian paste. Add 2 tsp Pixian doubanjiang (郫县豆瓣酱), chopped, after the ginger, the garlic, the star anise, and the cassia bark smell sweet. Stir until the oil turns red, about 30 seconds. If the oil has not turned red, turn the left dial up 10°F and keep frying until it is red. Then go on to the Shaoxing wine.
+Use the coarse Pixian paste from the bag. Add 2 tsp coarse Pixian doubanjiang from the bag (郫县豆瓣酱), chopped, after the ginger, the garlic, the star anise, and the cassia bark smell sweet. Stir until the oil turns red and the paste smells sweet, about 1 minute. If the oil has not turned red, keep frying. Then go on to the Shaoxing wine.

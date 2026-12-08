@@ -4,7 +4,7 @@ Serves 2. About 75 minutes.
 
 The filling is mixed in a bowl. The dumplings fry, then steam, in a 10 in heavy skillet on the coil.
 
-Salt the cabbage first. Mince the scallions and ginger while it weeps, and thaw the wrappers if they are frozen. When the timer rings, squeeze the cabbage, then keep going. Wrap, then fry 8 dumplings at a time.
+Salt the cabbage first. Mince while it weeps, and thaw the wrappers if they are frozen. When the timer rings, squeeze the cabbage, then keep going.
 
 Measure each ingredient once. A later list is that same amount again.
 
@@ -155,7 +155,7 @@ Use round white Shanghai-style wheat wrappers from the refrigerator or freezer c
 3. Hold the lid in front of the skillet. Pour in the **water for the first batch** and cover at once. The oil will spit.
 4. Cook until the water is gone and the tops look glossy, about 6 minutes. If the bottoms smell sharp before the water is gone, pull the skillet fully off and turn the coil off. When the smell sweetens, turn the coil back to medium and set the skillet fully back on.
 5. Take the lid off. Cook until the bottoms are deep golden and the skillet sounds dry, about 1 minute.
-6. Lift them out crisp side up and cover the plate. If a dumpling sticks, leave it 30 seconds and lift again. Pull the skillet fully off and turn that coil off.
+6. Pull the skillet fully off and turn that coil off. Lift them out crisp side up and cover the plate. If a dumpling sticks, leave it 30 seconds and lift again.
 7. Wipe out any stuck bits. Put the **peanut oil for the second batch** in the skillet. Set the skillet fully on the coil. Turn the coil to medium. Heat until the oil shimmers. If it smokes, pull the skillet fully off and turn the coil off. When the smoke stops, turn the coil back to medium and set the skillet fully back on.
 8. Set the remaining **dumpling wrappers** in, flat bottom down, with space between them. Fry without moving them until the bottoms are pale gold, about 2 minutes.
 9. Hold the lid in front of the skillet. Pour in the **water for the second batch** and cover at once. The oil will spit.

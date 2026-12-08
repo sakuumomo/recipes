@@ -23,7 +23,10 @@ Lines set close together share a cup.
 
 <!-- cup -->
 
-- 1 tbsp Pixian doubanjiang (郫县豆瓣酱), chopped
+- 1 tbsp Pixian doubanjiang with red chili oil (红油豆瓣), chopped
+
+<!-- cup -->
+
 - 1/2 tsp Sichuan chili flakes (四川辣椒面)
 
 <!-- cup -->
@@ -65,13 +68,16 @@ Use thin threads with mung bean starch first. A little pea starch is fine, and t
 
 ## Stir-fry
 
-Use ground pork that shows some fat, the coarse Pixian paste, medium 二荆条 flakes marked 中辣, and salted Shaoxing.
+Use ground pork that shows some fat, the Pixian paste with red chili oil, medium 二荆条 flakes marked 中辣, and salted Shaoxing.
 
 - 2 tbsp peanut oil
 
 <!-- cup -->
 
-- 1 tbsp Pixian doubanjiang (郫县豆瓣酱), chopped
+- 1 tbsp Pixian doubanjiang with red chili oil (红油豆瓣), chopped
+
+<!-- cup -->
+
 - 1/2 tsp Sichuan chili flakes (四川辣椒面)
 
 <!-- cup -->
@@ -104,14 +110,15 @@ Use ground pork that shows some fat, the coarse Pixian paste, medium 二荆条 f
 - 2 scallions, minced
 
 1. Put each group into one cup or pile, prepared the way the line says. When a noodle strand bends without breaking, drain the noodles and set them with the cups. If a strand is still stiff, wait.
-2. Seat the wok. Press start. Turn the left dial to 300°F. Turn the right dial to 30 minutes. Add the **peanut oil**. When it shimmers, add the **Pixian doubanjiang** and the **Sichuan chili flakes** together.
-3. Fry, stirring, until the oil is red and smells toasty, about 30 seconds. If the oil has not turned red, turn the left dial up 10°F and keep frying until it is red.
-4. Add the **ginger**. Stir until it smells sweet, about 15 seconds.
-5. Turn the left dial to 375°F. Add the **ground pork**. Break it into small bits and stir until the bits are browned, about 3 minutes. If the bits are still pink, cook until the pink is gone, about 1 minute more.
-6. Add the **Shaoxing wine** and the **light soy sauce** together. Stir until the liquid is gone, about 30 seconds.
-7. Add the **sugar**, the **kosher salt**, the **ground white pepper**, and the **unsalted chicken stock** together. Stay until it boils.
-8. Add the **drained mung bean vermicelli**. Stir until the noodles are translucent and only a thin sauce is left, about 6 minutes. If the sauce is still pooling, push the noodles up the sides and let the bottom reduce, then fold them back down.
-9. Turn the left dial to 300°F. Add the **garlic** and the **scallions** together. Stir until the scallions smell sweet, about 30 seconds. Press on/off. Taste. If it is flat, stir in one more pinch of the kosher salt. If you want it, stir in one pinch of MSG (味精).
-10. Eat it hot. Set the wok on its stand.
+2. Seat the wok. Press start. Turn the left dial to 300°F. Turn the right dial to 30 minutes. Add the **peanut oil**. When it shimmers, add the **Pixian doubanjiang with red chili oil**.
+3. Fry, stirring, until it smells sweet, about 30 seconds.
+4. Add the **Sichuan chili flakes**. Stir until they smell toasty and stay red, about 10 seconds.
+5. Add the **ginger**. Stir until it smells sweet, about 15 seconds.
+6. Add the **ground pork**. Break it into small bits and stir until the pink is gone, about 3 minutes.
+7. Add the **Shaoxing wine** and the **light soy sauce** together. Stir until the liquid is gone, about 30 seconds.
+8. Turn the left dial to 375°F. Add the **sugar**, the **kosher salt**, the **ground white pepper**, and the **unsalted chicken stock** together. Stay until it boils.
+9. Add the **drained mung bean vermicelli**. Stir until the noodles are translucent and only a thin sauce is left, about 6 minutes. If the sauce is still pooling, push the noodles up the sides and let the bottom reduce, then fold them back down.
+10. Turn the left dial to 300°F. Add the **garlic** and the **scallions** together. Stir until the scallions smell sweet, about 30 seconds. Press on/off. Taste. If it is flat, stir in one more pinch of the kosher salt. If you want it, stir in one pinch of MSG (味精).
+11. Eat it hot. Set the wok on its stand.
 
 When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.

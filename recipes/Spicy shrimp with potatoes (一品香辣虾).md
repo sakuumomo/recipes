@@ -4,7 +4,7 @@ Serves 2. About 45 minutes.
 
 The potatoes soak in a bowl. The shrimp and the potatoes fry on the Mosaic at 350°F, then the toss stays in that wok at 300°F. The Mosaic is at 1500 watts.
 
-Soak the potatoes. Season the shrimp and cut the aromatics while they soak. When the timer rings, drain the potatoes and pat them dry, then keep going. Fry the shrimp, then the potatoes. Ladle the spare oil out and stir as soon as the potatoes come out.
+Soak the potatoes. Season the shrimp and cut the aromatics while they soak. When the timer rings, drain the potatoes and pat them dry, then keep going.
 
 Measure each ingredient once. A later list is that same amount again.
 
@@ -127,7 +127,7 @@ Do this while the potatoes soak. Use plain red chili oil, and whole dried erjing
 
 - 1 potato, drained
 
-1. Seat the wok. Press start. Turn the left dial to 350°F. Turn the right dial to 40 minutes. Add the **peanut oil for frying**. Stay with the thermometer. Keep the probe in the oil and off the steel. Heat until the oil reads 350°F.
+1. Seat the wok. Press start. Turn the left dial to 350°F. Turn the right dial to 40 minutes. Add the **peanut oil for frying**. Stay with the thermometer, the probe in the oil and off the steel, until the oil reads 350°F.
 2. Slide in half of the **seasoned large shrimp** so the oil covers them. Fry until they are pink, curled in a loose C, and the center is just opaque, about 45 seconds. If a shrimp curls into a tight ring, lift it out. Lift them out with a slotted spoon.
 3. Bring the oil back to 350°F. Fry the remaining **seasoned large shrimp** the same way. Lift them out.
 4. If the timer has not rung, wait until it does. If the **potato** is still soaking, drain it and pat the batons very dry.
@@ -180,8 +180,8 @@ These amounts were measured above.
 1. Turn the left dial to 300°F. Add the **peanut oil for the toss**. When it shimmers and has stopped smoking, about 30 seconds, add the **garlic**, the **ginger**, and the **dried erjingtiao** together. Stir until the garlic smells sweet and the chilies turn one shade darker, still red, about 30 seconds.
 2. Add the **Chinese celery**, the **roasted salted peanuts**, the **white of 1 scallion**, and the **green of 1 scallion**. Stir until the celery is bright green and the white smells sweet, about 30 seconds.
 3. Add the **light soy sauce**, the **sugar**, the **chili oil**, and the **toasted sesame oil** together. Stir until the soy bubbles, about 10 seconds.
-4. Add the **fried potato** and the **fried large shrimp** together. Stir until every piece looks glossy and the shrimp are still tender, about 30 seconds. If the shrimp have cooled, stir until they are hot again, about 30 seconds more. Taste. If it is flat, stir in one more pinch of the kosher salt. If you want it, stir in one pinch of MSG (味精).
-5. Press on/off. Add the **white sesame seeds**. Stir until they stick, about 10 seconds.
+4. Add the **fried potato** and the **fried large shrimp** together. Stir until every piece looks glossy and the shrimp are still tender, about 30 seconds. If the shrimp have cooled, stir until they are hot again, about 30 seconds more.
+5. Press on/off. Add the **white sesame seeds**. Stir until they stick, about 10 seconds. Taste. If it is flat, add a few drops of the light soy sauce. If you want it, stir in one pinch of MSG (味精).
 6. Scrape it onto a plate. Set the wok on its stand. Eat it hot.
 
 When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.

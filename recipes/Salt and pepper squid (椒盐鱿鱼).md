@@ -4,7 +4,7 @@ Serves 2. About 35 minutes.
 
 The peppercorns toast in a small skillet. The squid fries on the Mosaic at 350°F, and the toss stays in that wok at 300°F. The Mosaic is at 1500 watts.
 
-Cut the squid and let it sit 10 minutes. Toast the pepper salt and cut the toss while it sits. When the timer rings, finish the pepper salt if it is not done, then drain the squid and keep going. Stir the squid as soon as it comes out.
+Cut the squid and let it sit. Toast the pepper salt and cut the toss while it sits. When the timer rings, drain the squid and keep going.
 
 Measure each ingredient once. A later list is that same amount again.
 
@@ -51,7 +51,7 @@ Lines set close together share a cup.
 
 <!-- cup -->
 
-- 5 tbsp water
+- 1/2 cup water
 - 2 tsp peanut oil, for the batter
 
 <!-- cup -->
@@ -110,7 +110,7 @@ Use cleaned squid tubes, and salted Shaoxing.
 
 <!-- cup -->
 
-- 5 tbsp water
+- 1/2 cup water
 - 2 tsp peanut oil, for the batter
 
 <!-- cup -->
@@ -121,12 +121,12 @@ Use cleaned squid tubes, and salted Shaoxing.
 
 - 10 oz squid tubes, drained
 
-1. Seat the wok. Press start. Turn the left dial to 350°F. Turn the right dial to 40 minutes. Add the **peanut oil for frying**. Stay with the thermometer. Keep the probe in the oil and off the steel. Heat until the oil reads 350°F.
+1. Seat the wok. Press start. Turn the left dial to 350°F. Turn the right dial to 40 minutes. Add the **peanut oil for frying**. Stay with the thermometer, the probe in the oil and off the steel, until the oil reads 350°F.
 2. When the squid has finished its 10 minutes, stir the **all-purpose flour**, the **potato starch**, the **baking powder**, and the **kosher salt for the batter** together until the powder looks even.
-3. Add the **water** and the **peanut oil for the batter**. Stir until the batter is a thick cream and a ribbon falls slowly.
-4. Toss the **drained squid tubes** in the batter until each ring is coated.
-5. Slide in half of the **drained squid tubes**, a few rings at a time so they stay separate and the oil covers them. Fry until the coating is pale gold and the squid is just opaque, about 45 seconds. If a ring curls into a tight ball, lift it out. Lift the squid out with a slotted spoon onto a plate.
-6. Bring the oil back to 350°F. Slide in the remaining **drained squid tubes** the same way. Fry them the same way. Lift them out onto the plate.
+3. Add the **water** and the **peanut oil for the batter**. Stir until the batter is smooth and runs off the spoon in a steady stream.
+4. Toss the **drained squid tubes** in the batter until each ring is coated. Leave them in the batter.
+5. Slide in half of the **drained squid tubes**, a few rings at a time. Let the extra drip off each ring as it goes in, and keep them separate so the oil covers them. Fry until the coating is pale gold and set and the squid is just opaque, about 1 minute. If a ring curls into a tight ball, lift it out. Lift the squid out with a slotted spoon onto a plate.
+6. Bring the oil back to 350°F. Slide in the remaining **drained squid tubes** the same way, letting the extra drip off each ring as it goes in. Fry them the same way. Lift them out onto the plate.
 
 ## Toss
 

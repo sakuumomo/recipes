@@ -4,7 +4,7 @@ Serves 2. About 90 minutes.
 
 The noodle water heats in a heavy saucepan. The pork blanches in that saucepan. The stew starts on the Mosaic at 375°F. The Mosaic is at 1500 watts.
 
-Soak the noodles first. Blanch the pork while they soften. If a strand still snaps when the pork is ready, wait. Then stew until a chunk yields to a fork, boil the gravy down, and add the noodles.
+Soak the noodles first. Blanch the pork while they soften. If a strand still snaps when the pork is ready, wait.
 
 Measure each ingredient once. A later list is that same amount again.
 
@@ -125,8 +125,8 @@ Do this before the wok is hot. Use salted Shaoxing.
 4. Add the **Shaoxing wine**, the **light soy sauce**, the **dark soy sauce**, and the **sugar** together. Stir until the pork looks reddish-brown, about 30 seconds.
 5. Turn the left dial to 375°F. Pour in the **water for the stew**. Stay until it boils. Skim any foam.
 6. Press watts until 600 shows. Turn the left dial to 185°F. Cover the wok with the glass lid. Cook until a fork pushed into a chunk meets little resistance, about 45 minutes. When the center boils, use the note at the end of the page.
-7. If 1500 is not showing, press watts until it does. Uncover the wok. Lift out the star anise and the cassia bark. Turn the left dial to 375°F. Boil until the sauce coats a spoon and the pork still sits in a loose gravy, about 8 minutes. If it still runs like water, keep cooking until it coats a spoon.
-8. Turn the left dial to 300°F. Add the **kosher salt** and the **sweet potato noodles, drained** together. Press the noodles under the surface. Boil until a strand is chewy and the center of a strand is translucent, about 6 minutes. If the center of a strand is still white, cook until it turns translucent, about 3 minutes more.
+7. If 1500 is not showing, press watts until it does. Uncover the wok. Lift out the star anise and the cassia bark. Turn the left dial to 375°F. Boil until the sauce coats a spoon and the pork still sits in a loose gravy, about 8 minutes.
+8. Turn the left dial to 300°F. Add the **kosher salt** and the **sweet potato noodles, drained** together. Press the noodles under the surface. Boil until a strand is chewy and the center of a strand is translucent, about 6 minutes.
 9. If 1500 is not showing, press watts until it does. Press on/off. Taste. If it is flat, stir in one more pinch of the kosher salt. If you want it, stir in one pinch of MSG (味精). Spoon it into a bowl. Eat it hot. The noodles keep drinking the gravy as it sits. Set the wok on its stand.
 
 When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.
@@ -135,6 +135,6 @@ On the covered stew, when the center boils, press pause/clear once. Press start 
 
 ---
 
-Add 2 tsp Pixian doubanjiang (郫县豆瓣酱), chopped, after the ginger, the scallions, the garlic, the star anise, and the cassia bark smell sweet. Stir until the oil turns red, about 30 seconds. If the oil has not turned red, turn the left dial up 10°F and keep frying until it is red. Then go on to the Shaoxing wine.
+Use the coarse Pixian paste from the bag. Add 2 tsp coarse Pixian doubanjiang from the bag (郫县豆瓣酱), chopped, after the ginger, the scallions, the garlic, the star anise, and the cassia bark smell sweet. Stir until the oil turns red and the paste smells sweet, about 1 minute. If the oil has not turned red, keep frying. Then go on to the Shaoxing wine.
 
 Use sour napa cabbage from the bag marked 酸菜. Rinse and squeeze a handful, cut it into 1 in pieces, and add it with the water for the stew. Skip the kosher salt. The cabbage is already salty.

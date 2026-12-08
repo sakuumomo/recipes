@@ -147,7 +147,7 @@ Use thick square wrappers from the refrigerator case. Thin frozen sheets and ric
 
 - 6 egg roll wrappers, rolled
 
-1. Seat the wok. Press start. Turn the left dial to 350°F. Turn the right dial to 40 minutes. Add the **peanut oil for frying**. Stay with the thermometer. Keep the probe in the oil and off the steel. Heat until the oil reads 350°F.
+1. Seat the wok. Press start. Turn the left dial to 350°F. Turn the right dial to 40 minutes. Add the **peanut oil for frying**. Stay with the thermometer, the probe in the oil and off the steel, until the oil reads 350°F.
 2. Slide 3 of the **egg roll wrappers** in, seam side down, away from you. Leave room between them so the oil covers them. Fry until the bottoms are deep golden, about 2 minutes, then turn them with cooking chopsticks. Fry until they are deep golden all over and the bubbles around them get louder, about 3 minutes more. If a side stays pale, turn it. Lift them out with a slotted spoon and stand them on a plate.
 3. Bring the oil back to 350°F. Fry the remaining **egg roll wrappers** the same way. Stand them on the plate.
 4. Press on/off. Eat them while the wrappers are still crisp.

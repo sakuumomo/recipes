@@ -4,7 +4,7 @@ Serves 2. About 45 minutes.
 
 The chicken fries in the wok on the Mosaic at 350°F. The toss is in that wok at 300°F. The Mosaic is at 1500 watts.
 
-Marinate the chicken. Cut the chilies and the aromatics while it sits. When the timer rings, leave the chicken and keep going. Heat the oil and stay with the thermometer. Coat the chicken when the oil is ready, then fry it.
+Marinate the chicken. Cut the chilies and the aromatics while it sits. When the timer rings, leave the chicken and keep going.
 
 Measure each ingredient once. A later list is that same amount again.
 
@@ -97,11 +97,11 @@ Do this while the chicken marinates. Use whole dried erjingtiao marked 二荆条
 
 - 16 oz boneless skinless chicken thighs, cut into 3/4 in pieces, marinated
 
-1. Seat the wok. Press start. Turn the left dial to 350°F. Turn the right dial to 40 minutes. Put the **peanut oil** in the wok. Set the thermometer so the probe is in the oil and off the steel. Stay with the thermometer until it reads 350°F.
+1. Seat the wok. Press start. Turn the left dial to 350°F. Turn the right dial to 40 minutes. Put the **peanut oil** in the wok. Stay with the thermometer, the probe in the oil and off the steel, until the oil reads 350°F.
 2. If the chicken has not finished its 15 minutes, wait. Toss the **marinated chicken thighs** with the **potato starch** until each piece has a thin, even coat.
 3. Add 8 oz of the **marinated chicken thighs** in one layer in the bottom so the oil covers every piece. Leave them still for 1 minute so the coating sets, then turn any pale side with cooking chopsticks. Fry until the coating is set, the chicken is cooked through, and the pieces are pale gold, about 4 minutes. Lift them out with a slotted spoon.
 4. Bring the oil back to 350°F. Fry the remaining **marinated chicken thighs** the same way. Lift them out with a slotted spoon.
-5. Turn the left dial to 375°F. Stay with the thermometer until it reads 375°F.
+5. Turn the left dial to 375°F. Stay with the thermometer until the oil reads 375°F.
 6. Return 8 oz of the **marinated chicken thighs** to the bottom so the oil covers every piece. Fry until deep golden and crisp, about 1 minute. Lift them out with a slotted spoon.
 7. Bring the oil back to 375°F. Fry the remaining **marinated chicken thighs** in the bottom until deep golden and crisp, about 1 minute. Lift them out with a slotted spoon.
 8. Ladle the spare **peanut oil** into a heatproof bowl with the wok ladle until 2 tbsp remains. Leave the wok seated.

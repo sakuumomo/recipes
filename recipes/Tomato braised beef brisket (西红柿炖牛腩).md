@@ -4,7 +4,7 @@ Serves 2. About 120 minutes.
 
 The beef blanches in a stainless heavy saucepan. The same saucepan stews it.
 
-Cut the tomatoes after the beef is rinsed. Stew when the tomatoes are cut. Lift the finish tomatoes out before the sauce boils down, and fold them back when it coats a spoon.
+Cut the tomatoes after the beef is rinsed. When they are cut, keep going.
 
 Measure each ingredient once. A later list is that same amount again.
 
@@ -121,16 +121,18 @@ Do this before the saucepan is hot. Use salted Shaoxing.
 - 1/2 tsp kosher salt, Diamond Crystal
 
 1. Slice the **ginger** and cut the **scallions** into 2 in lengths with the cleaver. Smash the **garlic** with the side of the cleaver until the cloves split. Put each group into one cup or pile, prepared the way the line says.
-2. Set the saucepan fully on a coil turned to medium. Add the **peanut oil**. When it shimmers, about 1 minute, add the **blanched beef brisket**. Stir until the cut edges brown, about 4 minutes. If the oil smokes, pull the saucepan fully off and turn the coil off. When the smoke stops, turn the coil back to medium and set the saucepan fully back on.
-3. Add the **ginger**, **scallions**, **garlic**, and **star anise** together. Stir until they smell sweet, about 1 minute. If they smell sharp, pull the saucepan fully off and turn the coil off. Stir until the smell sweetens. Turn the coil back to medium and set the saucepan fully back on.
+2. Set the saucepan fully on a coil turned to medium. Add the **peanut oil**. When it shimmers, about 1 minute, add the **blanched beef brisket**. Stir until the cut edges brown, about 4 minutes. If the boil, the oil, or the bottom goes wrong, or a paste or the aromatics smell sharp, use the note at the end of the page.
+3. Add the **ginger**, **scallions**, **garlic**, and **star anise** together. Stir until they smell sweet, about 1 minute. If the boil, the oil, or the bottom goes wrong, or a paste or the aromatics smell sharp, use the note at the end of the page.
 4. Add the **cut tomatoes for the base**. Stir until they collapse and the oil turns red, about 5 minutes.
 5. Add the **Shaoxing wine**, **light soy sauce**, **dark soy sauce**, and **sugar** together. Stir until the beef looks reddish-brown, about 30 seconds.
 6. Pour in the **water for the stew**. Press the beef under the surface. Turn the coil to high and leave the saucepan fully on. When it boils, skim any foam. Pull the saucepan fully off. Turn the coil to low. If the coil is glowing, wait until it stops. Set the saucepan fully back on. The surface should bubble gently. Cover it.
-7. Simmer, covered, until a fork pushed into a chunk meets a little resistance, about 60 minutes. If the center boils hard, pull the saucepan fully off and turn the coil off. When the bubble stops, turn the coil back to low and set the saucepan fully back on. If it boils hard again, do the same again. If the surface goes still, turn the coil one setting higher and leave the saucepan fully on. If the beef is still firm, cover and cook until a fork pushed into a chunk meets a little resistance, about 15 minutes more.
+7. Simmer, covered, until a fork pushed into a chunk meets a little resistance, about 60 minutes. If the boil, the oil, or the bottom goes wrong, or a paste or the aromatics smell sharp, use the note at the end of the page.
 8. Add the **cut tomatoes for the finish** and the **kosher salt**. Cover and simmer until the tomato pieces are just soft and a fork pushed into a chunk meets little resistance, about 15 minutes.
-9. Lift the tomatoes for the finish out with a slotted spoon. Uncover. Turn the coil to medium and leave the saucepan fully on. Cook until the sauce coats a spoon and the broth is red, about 6 minutes. If it still runs like water, keep cooking until it coats a spoon. If the center boils hard, pull the saucepan fully off and turn the coil off. When the bubble stops, turn the coil back to medium and set the saucepan fully back on. If the bottom starts to catch, pull the saucepan fully off and turn the coil off. Stir until it releases. Turn the coil back to medium and set the saucepan fully back on.
+9. Lift the tomatoes for the finish out with a slotted spoon. Uncover. Turn the coil to medium and leave the saucepan fully on. Cook until the sauce coats a spoon and the broth is red, about 6 minutes. If the boil, the oil, or the bottom goes wrong, or a paste or the aromatics smell sharp, use the note at the end of the page.
 10. Fold the **cut tomatoes for the finish** back in. Turn the coil off. Pick out the star anise. Taste. If it is flat, stir in one more pinch of the kosher salt. If you want it, stir in one pinch of MSG (味精). Eat it hot.
+
+If the center boils harder than the step wants, pull the pan fully off and turn the coil off. When the bubble stops, turn the coil back to the same setting and set the pan fully back on. If that setting boils hard again, do the same again. If the surface goes still, turn the coil one setting higher and leave the pan fully on. If the bottom starts to catch, pull the pan fully off and turn the coil off. Stir until it releases. Turn the coil back to the same setting and set the pan fully back on. If the oil smokes, pull the pan fully off and turn the coil off. When the smoke stops, turn the coil back to the same setting and set the pan fully back on. If a paste or the aromatics smell sharp, pull the pan fully off and stir until the smell sweetens. Turn the coil to the lower setting. If the coil is glowing, wait until it stops. Set the pan fully back on.
 
 ---
 
-Use the coarse Pixian paste. Add 1 tsp Pixian doubanjiang (郫县豆瓣酱), chopped, with the Shaoxing wine, the light soy sauce, the dark soy sauce, and the sugar.
+Use the coarse Pixian paste from the bag. Add 1 tsp coarse Pixian doubanjiang from the bag (郫县豆瓣酱), chopped, after the ginger, the scallions, the garlic, and the star anise smell sweet. Stir until the oil turns red and the paste smells sweet, about 45 seconds. If the oil has not turned red, keep frying. If it smells sharp, pull the saucepan fully off and turn the coil off. Stir until the smell sweetens. Turn the coil back to medium and set the saucepan fully back on. Then go on to the tomatoes.

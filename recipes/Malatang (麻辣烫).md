@@ -71,7 +71,7 @@ Lines set close together share a cup.
 
 <!-- cup -->
 
-- 1 tbsp Pixian doubanjiang (郫县豆瓣酱), chopped
+- 1 tbsp Pixian doubanjiang with red chili oil (红油豆瓣), chopped
 
 <!-- cup -->
 
@@ -153,7 +153,7 @@ Use toasted Chinese sesame paste, and plain red chili oil.
 
 ## Broth
 
-Use whole dried erjingtiao marked 二荆条, the coarse Pixian paste, and medium 二荆条 flakes marked 中辣.
+Use whole dried erjingtiao marked 二荆条, the Pixian paste with red chili oil, and medium 二荆条 flakes marked 中辣.
 
 - 2 tbsp peanut oil
 
@@ -169,7 +169,7 @@ Use whole dried erjingtiao marked 二荆条, the coarse Pixian paste, and medium
 
 <!-- cup -->
 
-- 1 tbsp Pixian doubanjiang (郫县豆瓣酱), chopped
+- 1 tbsp Pixian doubanjiang with red chili oil (红油豆瓣), chopped
 
 <!-- cup -->
 
@@ -187,10 +187,10 @@ Use whole dried erjingtiao marked 二荆条, the coarse Pixian paste, and medium
 
 - 3/4 cup whole milk
 
-1. Snip the **dried erjingtiao** in half and shake out the loose seeds. Slice the **ginger** and the **garlic** with the 8 in cleaver. Chop the **Pixian doubanjiang**. Put each group into one cup.
+1. Snip the **dried erjingtiao** in half and shake out the loose seeds. Slice the **ginger** and the **garlic** with the 8 in cleaver. Chop the **Pixian doubanjiang with red chili oil**. Put each group into one cup.
 2. Seat the wok. Press start. Turn the left dial to 300°F. Turn the right dial to 40 minutes. Add the **peanut oil**. When it shimmers, add the **dried erjingtiao** and the **Sichuan peppercorns** together. Keep them in the bottom. Stir until the peppercorns smell citrusy and the chilies turn one shade darker, still red, about 20 seconds.
 3. Add the **ginger** and the **garlic** together. Stir until they smell sweet, about 20 seconds.
-4. Add the **Pixian doubanjiang**. Keep it in the bottom. Stir until the oil turns red and the paste smells sweet, about 45 seconds. If the oil has not turned red, turn the left dial up 10°F and keep frying until it is red.
+4. Add the **Pixian doubanjiang with red chili oil**. Keep it in the bottom. Stir until it smells sweet, about 30 seconds.
 5. Add the **Sichuan chili flakes** and the **chili oil for the broth**. Stir until the oil is red, about 15 seconds.
 6. Turn the left dial to 375°F. Add the **water for the broth**, the **light soy sauce**, the **sugar for the broth**, and the **kosher salt** together. Stay with it. When the broth boils, go on.
 7. Boil until the broth smells numbing, about 8 minutes.
@@ -229,7 +229,7 @@ These amounts were measured above.
 - 2 tbsp cilantro, chopped
 
 1. Drain the sweet potato noodles. Add the **drained sweet potato noodles** and press them under the surface. Boil until they turn translucent at the edges, about 6 minutes.
-2. Lay the **firm tofu** on the noodles. Cook until the noodles are chewy and the tofu is hot, about 2 minutes. Break one strand. The center is translucent. If the center is still white, cook until it turns translucent, about 5 minutes more.
+2. Lay the **firm tofu** on the noodles. Cook until the noodles are chewy and the tofu is hot, about 2 minutes. Break one strand. If the center is still white, keep cooking until it turns translucent.
 3. Add the **enoki mushrooms**, the **hot-pot beef slices**, and the **bok choy** together. Stir once. Cook until the pink is gone and the slices are still tender, the mushrooms have wilted, and the bok choy leaves have wilted with the stems still crisp, about 45 seconds. If the beef stiffens, stop there. Press pause/clear once.
 4. Ladle the soup into the two bowls with the wok ladle. Scatter the **white of 1 scallion**, the **green of 1 scallion**, and the **cilantro** over the top. The herbs should sit on the soup.
 5. Press on/off. Set the wok on its stand.

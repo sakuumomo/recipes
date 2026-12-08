@@ -4,7 +4,7 @@ Serves 2. About 35 minutes.
 
 Stir-fry in the wok at 375°F. The Mosaic is at 1500 watts.
 
-Salt the eggplant. Mix the sauce cups while it sits. When the 15 minutes are up, starch the eggplant, then fry it and make the sauce in the same wok.
+Salt the eggplant. Mix the sauce while it sits. When the timer rings, keep going.
 
 Measure each ingredient once. A later list is that same amount again.
 
@@ -32,7 +32,10 @@ Lines set close together share a cup.
 
 <!-- cup -->
 
-- 1 tbsp Pixian doubanjiang (郫县豆瓣酱), chopped
+- 1 tbsp Pixian doubanjiang with red chili oil (红油豆瓣), chopped
+
+<!-- cup -->
+
 - 1 tbsp sweet wheat sauce (甜面酱)
 
 <!-- cup -->
@@ -76,14 +79,17 @@ Use a long Chinese eggplant.
 
 ## Sauce
 
-Do this while the eggplant sits. Use the coarse Pixian paste, sweet wheat sauce from the jar marked 甜面酱, and salted Shaoxing.
+Do this while the eggplant sits. Use the Pixian paste with red chili oil, sweet wheat sauce from the jar marked 甜面酱, and salted Shaoxing.
 
 - 1 tsp ginger, minced
 - 4 cloves garlic, minced
 
 <!-- cup -->
 
-- 1 tbsp Pixian doubanjiang (郫县豆瓣酱), chopped
+- 1 tbsp Pixian doubanjiang with red chili oil (红油豆瓣), chopped
+
+<!-- cup -->
+
 - 1 tbsp sweet wheat sauce (甜面酱)
 
 <!-- cup -->
@@ -127,7 +133,10 @@ These amounts were measured above. Start when the eggplant is starched.
 
 <!-- cup -->
 
-- 1 tbsp Pixian doubanjiang (郫县豆瓣酱), chopped
+- 1 tbsp Pixian doubanjiang with red chili oil (红油豆瓣), chopped
+
+<!-- cup -->
+
 - 1 tbsp sweet wheat sauce (甜面酱)
 
 <!-- cup -->
@@ -150,15 +159,16 @@ These amounts were measured above. Start when the eggplant is starched.
 - green of 1 scallion, chopped
 
 1. Seat the wok. Press start. Turn the left dial to 375°F. Turn the right dial to 40 minutes. Add the **peanut oil for the eggplant**. When it shimmers, add a single layer of the **long Chinese eggplants** in the bottom. Cook until the underside is golden, about 2 minutes.
-2. Turn the pieces. Cook until both sides are golden and the center of a piece looks creamy, about 2 minutes more. If a center is still white and spongy, cook 1 minute more. If the food stays pale after another minute at this temperature, turn the left dial to 425°F and keep going until a center looks creamy. Lift this layer out onto a plate.
+2. Turn the pieces. Cook until both sides are golden and the center of a piece looks creamy, about 2 minutes more. If the food stays pale after another minute at this temperature, turn the left dial to 425°F and keep going until a center looks creamy. Lift this layer out onto a plate.
 3. If the dial is not at 375°F, turn the left dial back to 375°F. Cook the rest of the **long Chinese eggplants** one layer at a time until both sides are golden and the center of a piece looks creamy. If the food stays pale after another minute at this temperature, turn the left dial to 425°F and keep going. Lift each layer out onto the plate. If the dial is not at 375°F, turn the left dial back to 375°F before the next layer.
 4. With the wok ladle, take the spare oil out into a heatproof bowl until about 1 tbsp remains. Leave the wok seated. If the wok is dry, pour back about 1 tbsp of that oil.
 5. Turn the left dial to 300°F. When the oil shimmers and has stopped smoking, about 30 seconds, add the **ginger** and the **garlic** together. Stir until they smell sweet, about 20 seconds.
-6. Add the **Pixian doubanjiang** and the **sweet wheat sauce** together. Stir until the oil turns red and the pastes smell sweet, about 45 seconds. If the oil has not turned red, turn the left dial up 10°F and keep frying until it is red.
-7. Turn the left dial to 375°F. Add the **sugar**, the **light soy sauce**, the **dark soy sauce**, the **Shaoxing wine**, and the **water for the sauce** together. Stir until the sauce boils, about 20 seconds.
-8. Turn the left dial to 300°F. Add the **long Chinese eggplants** back. Stir until the pieces are coated and soft, about 1 minute. If a center is still firm, cook 1 minute more.
-9. Stir the **potato starch for the sauce** and the **cold water for the sauce** again. Pour them in. Stir until the sauce looks glossy and clings to the pieces, about 20 seconds.
-10. Press on/off. Add the **Zhenjiang vinegar**, the **white of 1 scallion**, and the **green of 1 scallion** together. Stir until the vinegar smells sharp and the green turns bright, about 10 seconds. Taste. If it is flat, stir in one more pinch of the kosher salt. If you want it, stir in one pinch of MSG (味精).
-11. Spoon it onto a plate. Set the wok on its stand.
+6. Add the **Pixian doubanjiang with red chili oil**. Stir until it smells sweet, about 30 seconds.
+7. Add the **sweet wheat sauce**. Stir until it smells sweet, about 15 seconds.
+8. Turn the left dial to 375°F. Add the **sugar**, the **light soy sauce**, the **dark soy sauce**, the **Shaoxing wine**, and the **water for the sauce** together. Stir until the sauce boils, about 20 seconds.
+9. Turn the left dial to 300°F. Add the **long Chinese eggplants** back. Stir until the pieces are coated and soft, about 1 minute.
+10. Stir the **potato starch for the sauce** and the **cold water for the sauce** again. Pour them in. Stir until the sauce looks glossy and clings to the pieces, about 20 seconds.
+11. Press on/off. Add the **Zhenjiang vinegar**, the **white of 1 scallion**, and the **green of 1 scallion** together. Stir until the vinegar smells sharp and the green turns bright, about 10 seconds. Taste. If it is flat, add a few drops of the light soy sauce. If you want it, stir in one pinch of MSG (味精).
+12. Spoon it onto a plate. Set the wok on its stand.
 
 When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.

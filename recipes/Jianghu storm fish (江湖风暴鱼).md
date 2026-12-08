@@ -4,7 +4,7 @@ Serves 2. About 45 minutes.
 
 The vegetables and the fish poach in a heavy saucepan. The oil heats in a small skillet. The fish finishes in a heatproof bowl.
 
-Marinate the fish. While it sits, cut the vegetables and set out the storm oil. When the timer rings, blanch the vegetables, poach the slices, and pour the oil.
+Marinate the fish. Cut the vegetables and set out the storm oil while it sits. When the timer rings, keep going.
 
 Measure each ingredient once. A later list is that same amount again.
 
@@ -204,12 +204,14 @@ These amounts were measured above.
 1. If the fish has not finished its 15 minutes, wait. Set the saucepan on a coil turned to high. Stay with it. When the water boils, go on.
 2. Add the **celtuce stem**, the **shiitake mushrooms**, and the **onion** together. Cook until the celtuce is crisp-tender and the shiitake have softened, about 2 minutes. Lift them out with a slotted spoon and let them drain.
 3. Add the **enoki mushrooms**. Lift them out with a slotted spoon as soon as they wilt, about 15 seconds. Longer than that and they turn to slime.
-4. Pull the saucepan fully off. Turn the coil to low. If the coil is glowing, wait until it stops. Set the saucepan fully back on. The water should shiver. If the surface is still, turn the coil one setting higher and leave the saucepan fully on. If the center boils hard, pull the saucepan fully off and turn the coil off. When the bubble stops, turn the coil back to the same setting and set the saucepan fully back on. If that setting boils hard again, do the same again.
+4. Pull the saucepan fully off. Turn the coil to low. If the coil is glowing, wait until it stops. Set the saucepan fully back on. The water should shiver. If the boil, the oil, or the bottom goes wrong, or a paste or the aromatics smell sharp, use the note at the end of the page.
 5. Slide in half of the **marinated snakehead fillet**, a few slices at a time. When the slices are white and firm, about 30 seconds, lift them out with a slotted spoon. If a slice is still translucent, leave it 15 seconds more. Cook the remaining half the same way. Turn the saucepan's coil off.
 6. Spread the **celtuce stem**, the **enoki mushrooms**, the **shiitake mushrooms**, and the **onion** together in a wide heatproof bowl.
 7. Lay the **marinated snakehead fillet** over them in one overlapping layer.
-8. Put the **peanut oil for the pour** in a small skillet. Set it on a coil turned to medium. The oil is ready when a dry cooking chopstick makes small bubbles and the oil has not yet smoked, about 3 minutes. Slide the skillet off the coil and turn that coil off. If the oil is smoking, let it cool until the smoke stops.
+8. Put the **peanut oil for the pour** in a small skillet. Set it on a coil turned to medium. Heat until the oil just starts to smoke, about 4 minutes. Slide the skillet off the coil and turn that coil off.
 9. Add the **dried facing-heaven chilies**, the **Sichuan peppercorns**, the **green Sichuan peppercorns**, the **cumin seeds for the oil**, the **garlic**, and the **ginger** together. Stir until the seeds smell toasty and the chilies turn one shade darker, still red, about 15 seconds. If they blacken, keep stirring until they cool.
 10. Pour the **peanut oil for the pour**, spices and all, evenly over the slices.
 11. Drizzle the **toasted sesame oil** over the top.
 12. Scatter the **white of 1 scallion**, the **green of 1 scallion**, and the **white sesame seeds**. Eat it hot.
+
+If the center boils harder than the step wants, pull the pan fully off and turn the coil off. When the bubble stops, turn the coil back to the same setting and set the pan fully back on. If that setting boils hard again, do the same again. If the surface goes still, turn the coil one setting higher and leave the pan fully on. If the bottom starts to catch, pull the pan fully off and turn the coil off. Stir until it releases. Turn the coil back to the same setting and set the pan fully back on. If the oil smokes, pull the pan fully off and turn the coil off. When the smoke stops, turn the coil back to the same setting and set the pan fully back on. If a paste or the aromatics smell sharp, pull the pan fully off and stir until the smell sweetens. Turn the coil to the lower setting. If the coil is glowing, wait until it stops. Set the pan fully back on.

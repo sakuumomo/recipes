@@ -57,11 +57,13 @@ Use plain rice vinegar.
 1. Smash the **garlic** with the side of the cleaver until the cloves split. Slice the **ginger**.
 2. Put the **garlic**, the **ginger**, and the **Sichuan peppercorns** in the jar with the dried erjingtiao. The peppercorns stay whole.
 3. Put the **rice vinegar**, the **water**, the **kosher salt**, and the **sugar** in a small stainless saucepan together.
-4. Set the saucepan on a coil turned to medium. Heat until the salt dissolves and the surface shivers, about 3 minutes. If it boils hard, pull the saucepan fully off and turn the coil off. When the bubble stops, turn the coil back to medium and set the saucepan fully back on. If that setting boils hard again, do the same again. Turn the coil off.
+4. Set the saucepan on a coil turned to medium. Heat until the salt dissolves and the surface shivers, about 3 minutes. If the boil, the oil, or the bottom goes wrong, or a paste or the aromatics smell sharp, use the note at the end of the page. Turn the coil off.
 5. Pour the **rice vinegar** and the **water** slowly over the dried erjingtiao. Press them down with a clean spoon until they are covered. The jar smells sharp. If the pods sit proud of the brine, mix those same amounts of rice vinegar, water, kosher salt, and sugar again, and use a jar that holds the pods and the brine. Do not add water.
 6. Leave the jar on the counter until you can hold the glass in your hand, about 30 minutes.
 7. Screw the lid on and refrigerate until a chili is plump and the center tastes sour, about 1 day. The chilies stay under the brine. If the center is still dry, leave it 1 day more.
 8. Chop the chilies when a page asks for pickled red chilies. The sour taste is the vinegar. They keep in the refrigerator for 2 weeks.
+
+If the center boils harder than the step wants, pull the pan fully off and turn the coil off. When the bubble stops, turn the coil back to the same setting and set the pan fully back on. If that setting boils hard again, do the same again. If the surface goes still, turn the coil one setting higher and leave the pan fully on. If the bottom starts to catch, pull the pan fully off and turn the coil off. Stir until it releases. Turn the coil back to the same setting and set the pan fully back on. If the oil smokes, pull the pan fully off and turn the coil off. When the smoke stops, turn the coil back to the same setting and set the pan fully back on. If a paste or the aromatics smell sharp, pull the pan fully off and stir until the smell sweetens. Turn the coil to the lower setting. If the coil is glowing, wait until it stops. Set the pan fully back on.
 
 ---
 

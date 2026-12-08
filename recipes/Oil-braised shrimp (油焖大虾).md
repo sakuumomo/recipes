@@ -98,6 +98,6 @@ Do this while the shrimp sit. Use tomato ketchup.
 7. Add the **Shaoxing wine for the sauce**, the **light soy sauce**, the **sugar**, and the **water** together. Stir until the sauce boils, about 20 seconds.
 8. Return the **seasoned large shrimp**. Cover with the glass lid. Boil until the shrimp curl in a loose C and the center is just opaque, about 2 minutes. If the shrimp curl into a tight ring, take the lid off.
 9. Take the lid off. If the sauce does not cling to every shrimp, turn the left dial to 375°F and stir until it does, about 1 minute.
-10. Press on/off. Add the **Zhenjiang vinegar**, the **white of 1 scallion**, and the **green of 1 scallion**. Stir until the green turns bright and the white smells sweet, about 15 seconds. Taste. If it is flat, stir in one more pinch of the kosher salt. If you want it, stir in one pinch of MSG (味精). Eat it hot. Set the wok on its stand.
+10. Press on/off. Add the **Zhenjiang vinegar**, the **white of 1 scallion**, and the **green of 1 scallion**. Stir until the green turns bright and the white smells sweet, about 15 seconds. Taste. If it is flat, add a few drops of the light soy sauce. If you want it, stir in one pinch of MSG (味精). Eat it hot. Set the wok on its stand.
 
 When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.

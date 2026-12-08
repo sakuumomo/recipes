@@ -85,7 +85,7 @@ Use unsweetened shredded coconut.
 
 - 10 oz large shrimp, peeled and deveined, seasoned
 
-1. Seat the wok. Press start. Turn the left dial to 325°F. Turn the right dial to 40 minutes. Put the **peanut oil for frying** in the wok. Set the thermometer so the probe is in the oil and off the steel. Stay with the thermometer until it reads 325°F.
+1. Seat the wok. Press start. Turn the left dial to 325°F. Turn the right dial to 40 minutes. Put the **peanut oil for frying** in the wok. Stay with the thermometer, the probe in the oil and off the steel, until the oil reads 325°F.
 2. Roll 4 of the **seasoned large shrimp** in the **potato starch**, then in the **egg**, then in the **unsweetened shredded coconut**. Press so the coconut sticks.
 3. Slide those **seasoned large shrimp** in, with room between them, so the oil covers them. Fry until the coconut is gold and the shrimp curl in a loose C, about 2 1/2 minutes, turning once with cooking chopsticks. If they curl into a tight ring, or the coconut darkens fast, lift them out. Lift them out with a slotted spoon.
 4. Bring the oil back to 325°F. Coat and fry the remaining **seasoned large shrimp** the same way, 4 at a time.

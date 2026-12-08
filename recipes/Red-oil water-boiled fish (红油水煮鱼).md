@@ -4,7 +4,7 @@ Serves 2. About 45 minutes.
 
 The broth on the Mosaic at 300°F. The pour oil in a small skillet. The Mosaic is at 1500 watts.
 
-Marinate the fish. While it sits, chop the doubanjiang and cut the aromatics. Fry the paste, then start the pour oil while the broth boils. When the timer rings, keep going. Poach the fish when that oil is ready.
+Marinate the fish. Chop the doubanjiang and cut the pour while it sits. When the timer rings, finish the step you are in, then keep going.
 
 Measure each ingredient once. A later list is that same amount again.
 
@@ -33,7 +33,7 @@ Lines set close together share a cup.
 
 **Prep**
 
-- 2 tbsp Pixian doubanjiang (郫县豆瓣酱), chopped
+- 2 tbsp Pixian doubanjiang with red chili oil (红油豆瓣), chopped
 
 <!-- cup -->
 
@@ -108,9 +108,9 @@ Use salted Shaoxing.
 
 ## Prep
 
-Do this while the fish marinates. Use the coarse Pixian paste, and whole dried erjingtiao marked 二荆条.
+Do this while the fish marinates. Use the Pixian paste with red chili oil, and whole dried erjingtiao marked 二荆条.
 
-- 2 tbsp Pixian doubanjiang (郫县豆瓣酱), chopped
+- 2 tbsp Pixian doubanjiang with red chili oil (红油豆瓣), chopped
 
 <!-- cup -->
 
@@ -133,7 +133,7 @@ Do this while the fish marinates. Use the coarse Pixian paste, and whole dried e
 - 1 tbsp Sichuan peppercorns (红花椒)
 - 3 scallion greens, cut into 2 in lengths
 
-1. Chop the **Pixian doubanjiang**.
+1. Chop the **Pixian doubanjiang with red chili oil**.
 2. Mince the **garlic for the paste** with the 8 in cleaver. Slice the **ginger**.
 3. Cut the **scallion whites** and the **scallion greens** into 2 in lengths. Keep them in two piles.
 4. Rinse the **soybean sprouts** until they look clean.
@@ -152,7 +152,7 @@ Do this while the fish marinates. Use the coarse Pixian paste, and whole dried e
 
 <!-- cup -->
 
-- 2 tbsp Pixian doubanjiang (郫县豆瓣酱), chopped
+- 2 tbsp Pixian doubanjiang with red chili oil (红油豆瓣), chopped
 
 <!-- cup -->
 
@@ -177,7 +177,7 @@ Do this while the fish marinates. Use the coarse Pixian paste, and whole dried e
 - 2 handfuls soybean sprouts (黄豆芽)
 
 1. Seat the wok. Press start. Turn the left dial to 300°F. Turn the right dial to 40 minutes. Add the **peanut oil for the paste**. When it shimmers, add the **star anise** and the **cassia bark**. Stir until they smell sweet, about 30 seconds.
-2. Add the **Pixian doubanjiang**. Fry, stirring, until the oil is deep red and smells toasty, about 1 minute. If the oil has not turned red, turn the left dial up 10°F and keep frying until it is red.
+2. Add the **Pixian doubanjiang with red chili oil**. Fry, stirring, until it smells sweet, about 30 seconds.
 3. Add the **garlic for the paste**, the **ginger**, and the **scallion whites** together. Stir until fragrant, about 20 seconds.
 4. Turn the left dial to 375°F. Add the **unsalted chicken stock**, the **Shaoxing wine for the broth**, the **ground white pepper for the broth**, the **kosher salt for the broth**, and the **sugar** together. Stay with it. When it boils, go on.
 5. Put the **peanut oil for the pour** in a small skillet. Set the skillet fully on a coil turned to medium. Boil the broth until the raw paste smell is gone, about 3 minutes. Lift out the star anise and the cassia bark with the wok ladle. If the pour oil smokes, slide the skillet fully off and turn that coil off. Wait until the smoke stops. Leave the skillet off the coil.
@@ -203,7 +203,7 @@ These amounts were measured above.
 
 - 3/4 cup peanut oil, for the pour
 
-1. If the fish timer has not rung, wait until it has. Slide half of the **snakehead fillet** into the bottom, a few slices at a time. Do not stir. Skim off any foam with the wok ladle. When the slices are white and the edges have curled, about 30 seconds, lift them with the wok ladle onto the sprouts. If a slice is still translucent, leave it 15 seconds more. Cook the remaining half the same way.
+1. If the fish timer has not rung, wait until it has. Turn the left dial to 300°F. Slide half of the **snakehead fillet** into the bottom, a few slices at a time. Do not stir. Skim off any foam with the wok ladle. When the slices are white and the edges have curled, about 30 seconds, lift them with the wok ladle onto the sprouts. If a slice is still translucent, leave it 15 seconds more. Cook the remaining half the same way.
 2. Ladle the broth over the sprouts with the wok ladle. The fish should sit in the broth. Press pause/clear once.
 3. Scatter the **scallion greens**, the **garlic for the pour**, the **dried erjingtiao**, and the **Sichuan peppercorns** over the fish until they cover the top.
 4. Pour the **peanut oil for the pour** over those aromatics. It should crackle as it lands.

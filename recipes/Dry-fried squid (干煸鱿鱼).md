@@ -113,7 +113,7 @@ Do this before the oil is hot. Use whole dried erjingtiao marked 二荆条.
 
 - 10 oz squid tubes, blanched
 
-1. Seat the wok. Press start. Turn the left dial to 350°F. Turn the right dial to 30 minutes. Add the **peanut oil for frying**. Stay with the thermometer. Keep the probe in the oil and off the steel. Heat until the oil reads 350°F.
+1. Seat the wok. Press start. Turn the left dial to 350°F. Turn the right dial to 30 minutes. Add the **peanut oil for frying**. Stay with the thermometer, the probe in the oil and off the steel, until the oil reads 350°F.
 2. Toss the **blanched squid tubes** with the **potato starch** until each strip has a thin coat. Shake off the extra starch.
 3. Slide in half of the **blanched squid tubes**, a few strips at a time, in the bottom, so they stay separate and the oil still covers them. Leave them still until the coat sets, then stir until the strips have curled, about 30 seconds. Lift them out with a slotted spoon.
 4. Bring the oil back to 350°F. Fry the remaining half the same way. Lift them out with a slotted spoon.

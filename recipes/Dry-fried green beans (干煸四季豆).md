@@ -105,8 +105,8 @@ Flat green beans and common green beans both blister in this fry.
 - 2 tbsp peanut oil
 
 1. Snap the ends off the **green beans** and pull off any strings. Break them into 2 in lengths. Pat them dry until the towel comes away dry. Put the beans in a pile and the **peanut oil** in a cup.
-2. Seat the wok. Press start. Turn the left dial to 375°F. Turn the right dial to 40 minutes. Add the **peanut oil**. When it shimmers, add half of the **green beans** and keep them in the bottom. Stir until the skins wrinkle and blister, a few spots are brown, and a broken bean is tender, about 8 minutes. If they are still smooth and bright, keep cooking until the skins wrinkle. Lift the beans out with a slotted spoon so the oil stays in the wok.
-3. Add the remaining half of the **green beans** and keep them in the bottom. Stir until the skins wrinkle and blister, a few spots are brown, and a broken bean is tender, about 8 minutes. If they are still smooth and bright, keep cooking until the skins wrinkle. Lift them out with the slotted spoon and leave the oil in the wok.
+2. Seat the wok. Press start. Turn the left dial to 375°F. Turn the right dial to 40 minutes. Add the **peanut oil**. When it shimmers, add half of the **green beans** and keep them in the bottom. Stir until the skins wrinkle and blister, a few spots are brown, and a broken bean is tender, about 8 minutes. Lift the beans out with a slotted spoon so the oil stays in the wok.
+3. Add the remaining half of the **green beans** and keep them in the bottom. Stir until the skins wrinkle and blister, a few spots are brown, and a broken bean is tender, about 8 minutes. Lift them out with the slotted spoon and leave the oil in the wok.
 
 ## Toss
 
@@ -150,7 +150,7 @@ These amounts were measured above. The wok is still seated.
 
 - 3 handfuls green beans (四季豆), fried
 
-1. Add the **ground pork** and keep it in the bottom. Stir, breaking it into small bits, until the pink is gone and the bits look dry and crumbly, about 3 minutes. If the bits are still pink, cook until the pink is gone.
+1. Add the **ground pork** and keep it in the bottom. Stir, breaking it into small bits, until the pink is gone and the bits look dry and crumbly, about 3 minutes.
 2. Add the **Shaoxing wine**. Stir until it cooks off, about 15 seconds.
 3. Turn the left dial to 300°F. Add the **Sichuan peppercorns** and the **dried erjingtiao** together. Stir until the peppercorns smell citrusy and the chilies turn one shade darker, still red, about 20 seconds.
 4. Add the **garlic** and the **ginger** together. Stir until they smell sweet, about 20 seconds.
