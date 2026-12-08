@@ -109,6 +109,6 @@ On the covered stew, when the center boils, press pause/clear once. Press start 
 
 ---
 
-Add 1 dried erjingtiao (干二荆条), snipped in half, loose seeds shaken out, with the ginger, the scallions, the star anise, and the cassia bark. Use whole dried erjingtiao marked 二荆条. Lift it out with the ginger and the spices.
+**Dried chili.** Add 1 dried erjingtiao (干二荆条), snipped in half, loose seeds shaken out, with the ginger, the scallions, the star anise, and the cassia bark. Use whole dried erjingtiao marked 二荆条. Lift it out with the ginger and the spices.
 
-When the Mosaic is off and the pork is still in the wok, add 1/2 tsp Zhenjiang vinegar (镇江香醋) and stir once.
+**Zhenjiang vinegar.** When the Mosaic is off and the pork is still in the wok, add 1/2 tsp Zhenjiang vinegar (镇江香醋) and stir once.

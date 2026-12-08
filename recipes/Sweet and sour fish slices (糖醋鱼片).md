@@ -180,4 +180,4 @@ If the fry oil stalls short of the temperature, turn the left dial up 10°F, and
 
 ---
 
-Add 1/4 cup pineapple canned in juice, drained and cut into 1/2 in pieces, with the rice vinegar.
+**Pineapple.** Add 1/4 cup pineapple canned in juice, drained and cut into 1/2 in pieces, with the rice vinegar.

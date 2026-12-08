@@ -193,4 +193,4 @@ If the fry oil stalls short of the temperature, turn the left dial up 10°F, and
 
 ---
 
-If the winter bamboo shoots still have a husk, do this instead of the rinse and slice in prep step 2. Peel the husk off and slice them thin. Cover them with water in a heavy saucepan. Set the saucepan fully on a coil turned to high. Stay with it. When the water boils and a piece is no longer hard and bright, pull the saucepan fully off and turn the coil off. Drain them. Those drained shoots are what step 3 puts in the cup.
+**Husked bamboo shoots.** Do this instead of the rinse and slice in prep step 2. Peel the husk off and slice them thin. Cover them with water in a heavy saucepan. Set the saucepan fully on a coil turned to high. Stay with it. When the water boils and a piece is no longer hard and bright, pull the saucepan fully off and turn the coil off. Drain them. Those drained shoots are what step 3 puts in the cup.

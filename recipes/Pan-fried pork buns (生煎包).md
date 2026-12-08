@@ -183,4 +183,4 @@ Once the dough has doubled, shape 8 small buns and close each top so the juice s
 
 ---
 
-For a soup center, chop 1 oz pork aspic (皮冻) fine and stir it in after the meat turns sticky, in place of the cold water for the pork. It melts when the buns fry.
+**Pork aspic.** For a soup center, chop 1 oz pork aspic (皮冻) fine and stir it in after the meat turns sticky, in place of the cold water for the pork. It melts when the buns fry.

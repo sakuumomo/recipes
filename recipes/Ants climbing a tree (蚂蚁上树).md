@@ -122,3 +122,7 @@ Use ground pork that shows some fat, the Pixian paste with red chili oil, medium
 11. Eat it hot. Set the wok on its stand.
 
 When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.
+
+---
+
+**Mix the pastes.** In the doubanjiang step, fry 1 tsp coarse Pixian doubanjiang from the bag (郫县豆瓣酱), chopped, until the oil turns red and it smells sweet, about 45 seconds. If the oil has not turned red, keep frying. Then fry 2 tsp Pixian doubanjiang with red chili oil (红油豆瓣), chopped, in place of the 1 tbsp, until it smells sweet, about 20 seconds. The chili flakes follow as written. Do not turn the dial up.

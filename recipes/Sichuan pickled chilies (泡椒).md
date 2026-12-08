@@ -111,8 +111,8 @@ These amounts were measured above.
 
 ---
 
-For a hotter jar, use 24 dried facing-heaven chilies (干朝天椒), snipped in half, loose seeds shaken out, in place of the dried erjingtiao. Use small dried red chilies marked 朝天椒. Keep those 24 under the original brine. Do not pack the jar full, and do not add water. Where a page calls for 1 tbsp pickled red chilies, start with 2 tsp.
+**Facing-heaven chilies.** For a hotter jar, use 24 dried facing-heaven chilies (干朝天椒), snipped in half, loose seeds shaken out, in place of the dried erjingtiao. Use small dried red chilies marked 朝天椒. Keep those 24 under the original brine. Do not pack the jar full, and do not add water. Where a page calls for 1 tbsp pickled red chilies, start with 2 tsp.
 
-Fresh red chilies are the classic pepper. Use a quart jar and 6 fresh red chilies in place of the dried erjingtiao. Cut the stems off and wait until the skins look matte, about 2 hours. Double the brine: 3 cups water, 5 tbsp kosher salt, Diamond Crystal, 1 tbsp sugar, 2 tbsp baijiu (白酒), 4 cloves garlic, smashed, 2 in ginger, sliced, and 1 tsp Sichuan peppercorns (红花椒). They turn sour in about 10 days.
+**Fresh red chilies.** Fresh red chilies are the classic pepper. Use a quart jar and 6 fresh red chilies in place of the dried erjingtiao. Cut the stems off and wait until the skins look matte, about 2 hours. Double the brine: 3 cups water, 5 tbsp kosher salt, Diamond Crystal, 1 tbsp sugar, 2 tbsp baijiu (白酒), 4 cloves garlic, smashed, 2 in ginger, sliced, and 1 tsp Sichuan peppercorns (红花椒). They turn sour in about 10 days.
 
-If there is no baijiu (白酒), use the same amount of vodka for that line.
+**Vodka instead of baijiu.** If there is no baijiu (白酒), use the same amount of vodka for that line.

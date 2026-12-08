@@ -123,4 +123,4 @@ On the covered stew, when the center boils, press pause/clear once. Press start 
 
 ---
 
-Use the coarse Pixian paste from the bag. Add 2 tsp coarse Pixian doubanjiang from the bag (郫县豆瓣酱), chopped, after the ginger, the garlic, the star anise, and the cassia bark smell sweet. Stir until the oil turns red and the paste smells sweet, about 1 minute. If the oil has not turned red, keep frying. Then go on to the Shaoxing wine.
+**Coarse Pixian paste.** Use the coarse Pixian paste from the bag. Add 2 tsp coarse Pixian doubanjiang from the bag (郫县豆瓣酱), chopped, after the ginger, the garlic, the star anise, and the cassia bark smell sweet. Stir until the oil turns red and the paste smells sweet, about 1 minute. If the oil has not turned red, keep frying. Then go on to the Shaoxing wine.

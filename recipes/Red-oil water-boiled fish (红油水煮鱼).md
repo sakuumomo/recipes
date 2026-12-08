@@ -213,8 +213,10 @@ When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, d
 
 ---
 
-Cover a handful of dried wood ear (干黑木耳) with hot water before you start the fish. At 20 minutes, drain it, rinse it, pinch off any hard knobs, and tear it into bites. If you are mid-step, finish it first. Add it with the soybean sprouts and cook until it is soft, about 1 minute.
+**Wood ear.** Cover a handful of dried wood ear (干黑木耳) with hot water before you start the fish. At 20 minutes, drain it, rinse it, pinch off any hard knobs, and tear it into bites. If you are mid-step, finish it first. Add it with the soybean sprouts and cook until it is soft, about 1 minute.
 
-Rinse 1/2 cup winter bamboo shoots (冬笋). If they are canned or packed in water, slice them thin and add them with the soybean sprouts. If they still have a husk, peel it off, slice them thin, and cover them with water in a heavy saucepan. Set the saucepan fully on a coil turned to high. Stay with it. When the water boils and a piece is no longer hard and bright, pull the saucepan fully off and turn the coil off. Drain them. Add them with the soybean sprouts.
+**Bamboo shoots.** Rinse 1/2 cup winter bamboo shoots (冬笋). If they are canned or packed in water, slice them thin and add them with the soybean sprouts. If they still have a husk, peel it off, slice them thin, and cover them with water in a heavy saucepan. Set the saucepan fully on a coil turned to high. Stay with it. When the water boils and a piece is no longer hard and bright, pull the saucepan fully off and turn the coil off. Drain them. Add them with the soybean sprouts.
 
-In place of the dried erjingtiao, snip 24 dried facing-heaven chilies (干朝天椒) in half, shake out the loose seeds, and scatter them where the erjingtiao go. Use small dried red chilies marked 朝天椒.
+**Facing-heaven chilies.** In place of the dried erjingtiao, snip 24 dried facing-heaven chilies (干朝天椒) in half, shake out the loose seeds, and scatter them where the erjingtiao go. Use small dried red chilies marked 朝天椒.
+
+**Mix the pastes.** In the doubanjiang step, fry 1 tsp coarse Pixian doubanjiang from the bag (郫县豆瓣酱), chopped, until the oil turns red and it smells sweet, about 45 seconds. If the oil has not turned red, keep frying. Then fry 1 tbsp plus 1 tsp Pixian doubanjiang with red chili oil (红油豆瓣), chopped, in place of the 2 tbsp, until it smells sweet, about 20 seconds. Do not turn the dial up.

@@ -163,8 +163,8 @@ These amounts were measured above.
 
 ---
 
-Use small dried red chilies marked 朝天椒. Snip 24 dried facing-heaven chilies (干朝天椒) in half, shake out the loose seeds, and scatter those in place of the dried erjingtiao.
+**Facing-heaven chilies.** Use small dried red chilies marked 朝天椒. Snip 24 dried facing-heaven chilies (干朝天椒) in half, shake out the loose seeds, and scatter those in place of the dried erjingtiao.
 
-Cover 1 small handful dried wood ear (干黑木耳) with hot water before you start the fish. At 20 minutes, drain it, rinse it, pinch off any hard knobs, and tear it into bites. If you are mid-step, finish it first. Add it with the soybean sprouts and cook until it is soft, about 1 minute.
+**Wood ear.** Cover 1 small handful dried wood ear (干黑木耳) with hot water before you start the fish. At 20 minutes, drain it, rinse it, pinch off any hard knobs, and tear it into bites. If you are mid-step, finish it first. Add it with the soybean sprouts and cook until it is soft, about 1 minute.
 
-Rinse 1/2 cup winter bamboo shoots (冬笋). If they are canned or packed in water, slice them thin and add them with the soybean sprouts. If they still have a husk, peel it off, slice them thin, and cover them with water in a heavy saucepan. Set the saucepan fully on a coil turned to high. Stay with it. When the water boils and a piece is no longer hard and bright, pull the saucepan fully off and turn the coil off. Drain them. Add them with the soybean sprouts.
+**Bamboo shoots.** Rinse 1/2 cup winter bamboo shoots (冬笋). If they are canned or packed in water, slice them thin and add them with the soybean sprouts. If they still have a husk, peel it off, slice them thin, and cover them with water in a heavy saucepan. Set the saucepan fully on a coil turned to high. Stay with it. When the water boils and a piece is no longer hard and bright, pull the saucepan fully off and turn the coil off. Drain them. Add them with the soybean sprouts.

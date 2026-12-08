@@ -174,10 +174,12 @@ When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, d
 
 ---
 
-A globe eggplant works peeled. Use peeled flesh about the same bulk as the long Chinese eggplants. Toss that flesh with 1 tsp kosher salt, Diamond Crystal, and leave it 20 minutes. Rinse, squeeze, and pat it dry, then coat and fry it as written.
+**Globe eggplant.** A globe eggplant works peeled. Use peeled flesh about the same bulk as the long Chinese eggplants. Toss that flesh with 1 tsp kosher salt, Diamond Crystal, and leave it 20 minutes. Rinse, squeeze, and pat it dry, then coat and fry it as written.
 
-For the 2 tsp vinegar, use plain rice vinegar. If the bottle is seasoned sushi vinegar, the sugar line is 2 tsp. If you have balsamic, use 1 1/2 tsp plain rice vinegar and 1/2 tsp balsamic for those 2 tsp.
+**Vinegar.** For the 2 tsp vinegar, use plain rice vinegar. If the bottle is seasoned sushi vinegar, the sugar line is 2 tsp. If you have balsamic, use 1 1/2 tsp plain rice vinegar and 1/2 tsp balsamic for those 2 tsp.
 
-Cornstarch uses the same spoons as the potato starch, on the eggplant and in the sauce.
+**Cornstarch.** Cornstarch uses the same spoons as the potato starch, on the eggplant and in the sauce.
 
-If there are no pickled red chilies, chop the Pixian doubanjiang with red chili oil and fry it on its own in that step until it smells sweet, about 30 seconds. With pickled jalapeño, drain and chop 1 tbsp and fry it with that paste in that same step.
+**No pickled chilies.** Chop the Pixian doubanjiang with red chili oil and fry it on its own in that step until it smells sweet, about 30 seconds. With pickled jalapeño, drain and chop 1 tbsp and fry it with that paste in that same step.
+
+**Mix the pastes.** In that step, fry 1 tsp coarse Pixian doubanjiang from the bag (郫县豆瓣酱), chopped, on its own until the oil turns red and it smells sweet, about 45 seconds. If the oil has not turned red, keep frying. Then add the pickled red chilies and 2 tsp Pixian doubanjiang with red chili oil (红油豆瓣), chopped, in place of the 1 tbsp, and stir until they smell sweet, about 20 seconds. Do not turn the dial up.

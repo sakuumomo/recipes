@@ -135,4 +135,4 @@ If the center boils harder than the step wants, pull the pan fully off and turn 
 
 ---
 
-Use the coarse Pixian paste from the bag. Add 1 tsp coarse Pixian doubanjiang from the bag (郫县豆瓣酱), chopped, after the ginger, the scallions, the garlic, and the star anise smell sweet. Stir until the oil turns red and the paste smells sweet, about 45 seconds. If the oil has not turned red, keep frying. If it smells sharp, pull the saucepan fully off and turn the coil off. Stir until the smell sweetens. Turn the coil back to medium and set the saucepan fully back on. Then go on to the tomatoes.
+**Coarse Pixian paste.** Use the coarse Pixian paste from the bag. Add 1 tsp coarse Pixian doubanjiang from the bag (郫县豆瓣酱), chopped, after the ginger, the scallions, the garlic, and the star anise smell sweet. Stir until the oil turns red and the paste smells sweet, about 45 seconds. If the oil has not turned red, keep frying. If it smells sharp, pull the saucepan fully off and turn the coil off. Stir until the smell sweetens. Turn the coil back to medium and set the saucepan fully back on. Then go on to the tomatoes.

@@ -156,4 +156,4 @@ If the fry oil stalls short of the temperature, turn the left dial up 10°F, and
 
 ---
 
-Add 1 tsp ginger, minced, with the scallion white, the scallion green, and the char siu.
+**Ginger.** Add 1 tsp ginger, minced, with the scallion white, the scallion green, and the char siu.

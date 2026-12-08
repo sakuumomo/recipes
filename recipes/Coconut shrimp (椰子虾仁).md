@@ -95,4 +95,4 @@ If the fry oil stalls short of the temperature, turn the left dial up 10°F, and
 
 ---
 
-For a dip, stir 2 tbsp tomato ketchup (番茄酱), 1 tbsp rice vinegar (米醋), and 1 tsp sugar together until the sugar dissolves.
+**Ketchup dip.** Stir 2 tbsp tomato ketchup (番茄酱), 1 tbsp rice vinegar (米醋), and 1 tsp sugar together until the sugar dissolves.

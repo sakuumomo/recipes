@@ -151,4 +151,4 @@ If the fry oil stalls short of the temperature, turn the left dial up 10°F, and
 
 ---
 
-Stir 1/8 tsp five-spice powder (五香粉) in with the kosher salt and the ground white pepper.
+**Five-spice powder.** Stir 1/8 tsp five-spice powder (五香粉) in with the kosher salt and the ground white pepper.

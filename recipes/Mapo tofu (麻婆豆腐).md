@@ -197,4 +197,6 @@ When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, d
 
 ---
 
-Use 14 oz silken tofu (内酯豆腐) in place of the soft tofu. Cut it into 1 in cubes. Set the blanch timer for 2 minutes, and lift the cubes out with a slotted spoon when it rings. When the tofu goes into the wok, push the sauce under the cubes and leave them in the bottom. When the beef goes back, lay it over the tofu and boil. Pour the slurry down the side of the wok in the same pours. When the scallions go in, push them through the sauce the same way. After the heat is off, stir the pepper through the sauce along the side of the wok.
+**Silken tofu.** Use 14 oz silken tofu (内酯豆腐) in place of the soft tofu. Cut it into 1 in cubes. Set the blanch timer for 2 minutes, and lift the cubes out with a slotted spoon when it rings. When the tofu goes into the wok, push the sauce under the cubes and leave them in the bottom. When the beef goes back, lay it over the tofu and boil. Pour the slurry down the side of the wok in the same pours. When the scallions go in, push them through the sauce the same way. After the heat is off, stir the pepper through the sauce along the side of the wok.
+
+**Mix the pastes.** In the doubanjiang step, fry 1 tsp coarse Pixian doubanjiang from the bag (郫县豆瓣酱), chopped, until the oil turns red and it smells sweet, about 45 seconds. If the oil has not turned red, keep frying. Then fry 1 tbsp plus 1 tsp Pixian doubanjiang with red chili oil (红油豆瓣), chopped, in place of the 2 tbsp, until it smells sweet, about 20 seconds. Do not turn the dial up.

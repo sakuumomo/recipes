@@ -144,4 +144,4 @@ When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, d
 
 ---
 
-Replace the 1 tsp light soy sauce for the stir-fry with 1 tsp oyster sauce (蚝油). Add it with the Shaoxing wine for the stir-fry and the sugar.
+**Oyster sauce.** Replace the 1 tsp light soy sauce for the stir-fry with 1 tsp oyster sauce (蚝油). Add it with the Shaoxing wine for the stir-fry and the sugar.

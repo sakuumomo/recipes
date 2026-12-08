@@ -67,6 +67,6 @@ If the center boils harder than the step wants, pull the pan fully off and turn 
 
 ---
 
-For a hotter jar, use 24 dried facing-heaven chilies (干朝天椒), snipped in half, loose seeds shaken out, in place of the dried erjingtiao. Use small dried red chilies marked 朝天椒. Keep those 24 under the original brine. Do not pack the jar full, and do not add water. Where a page calls for 1 tbsp pickled red chilies, start with 2 tsp.
+**Facing-heaven chilies.** For a hotter jar, use 24 dried facing-heaven chilies (干朝天椒), snipped in half, loose seeds shaken out, in place of the dried erjingtiao. Use small dried red chilies marked 朝天椒. Keep those 24 under the original brine. Do not pack the jar full, and do not add water. Where a page calls for 1 tbsp pickled red chilies, start with 2 tsp.
 
-Fresh red chilies take a quart jar in place of the dried erjingtiao. Use 8, cut the stems off, and pat the skins dry. Snip each chili once. Double the brine: 1 1/2 cups rice vinegar (米醋), 1 1/2 cups water, 2 tbsp kosher salt, Diamond Crystal, 2 tbsp sugar, 1 tsp Sichuan peppercorns (红花椒), 4 cloves garlic, smashed, and 2 in ginger, sliced. They taste sour after about 4 hours in the refrigerator.
+**Fresh red chilies.** Fresh red chilies take a quart jar in place of the dried erjingtiao. Use 8, cut the stems off, and pat the skins dry. Snip each chili once. Double the brine: 1 1/2 cups rice vinegar (米醋), 1 1/2 cups water, 2 tbsp kosher salt, Diamond Crystal, 2 tbsp sugar, 1 tsp Sichuan peppercorns (红花椒), 4 cloves garlic, smashed, and 2 in ginger, sliced. They taste sour after about 4 hours in the refrigerator.

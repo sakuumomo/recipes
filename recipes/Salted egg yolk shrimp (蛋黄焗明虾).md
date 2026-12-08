@@ -108,6 +108,6 @@ When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, d
 
 ---
 
-Add 1 tbsp unsalted butter with the garlic, the steamed and mashed salted duck egg yolks, and the sugar.
+**Butter.** Add 1 tbsp unsalted butter with the garlic, the steamed and mashed salted duck egg yolks, and the sugar.
 
-For a looser coat, add 1 tbsp unsweetened evaporated milk with the garlic, the steamed and mashed salted duck egg yolks, and the sugar, instead of the butter.
+**Evaporated milk.** For a looser coat, add 1 tbsp unsweetened evaporated milk with the garlic, the steamed and mashed salted duck egg yolks, and the sugar, instead of the butter.

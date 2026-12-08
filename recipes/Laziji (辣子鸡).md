@@ -147,4 +147,4 @@ If the fry oil stalls short of the temperature, turn the left dial up 10°F, and
 
 ---
 
-Use the knobby tan strips from the jar marked 榨菜. Chop 4 tbsp and add them with the garlic and the ginger. Add 1 jalapeño, seeds scraped out and cut into 1/4 in pieces, in that same step.
+**Zha cai and jalapeño.** Use the knobby tan strips from the jar marked 榨菜. Chop 4 tbsp and add them with the garlic and the ginger. Add 1 jalapeño, seeds scraped out and cut into 1/4 in pieces, in that same step.

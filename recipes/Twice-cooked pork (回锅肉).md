@@ -162,8 +162,10 @@ If the center boils harder than the step wants, pull the pan fully off and turn 
 
 ---
 
-Add 1/2 tsp dark soy sauce (老抽) with the light soy sauce and the sugar.
+**Dark soy.** Add 1/2 tsp dark soy sauce (老抽) with the light soy sauce and the sugar.
 
-When the Mosaic is off, add 1/2 tsp toasted sesame oil (香油) and stir once.
+**Sesame oil.** When the Mosaic is off, add 1/2 tsp toasted sesame oil (香油) and stir once.
 
-If there are no garlic sprouts, use thick Chinese scallions so the pieces stay crisp. Cut 1 1/2 handfuls thick Chinese scallions (大葱) into 1 1/2 in lengths and use them in that step. Add another 2 cloves garlic, sliced, with the white pieces. Stir until the whites smell sweet, about 30 seconds, then add the green pieces and stir until they are bright and still have bite, about 30 seconds.
+**Scallions instead of garlic sprouts.** Use thick Chinese scallions so the pieces stay crisp. Cut 1 1/2 handfuls thick Chinese scallions (大葱) into 1 1/2 in lengths and use them in that step. Add another 2 cloves garlic, sliced, with the white pieces. Stir until the whites smell sweet, about 30 seconds, then add the green pieces and stir until they are bright and still have bite, about 30 seconds.
+
+**Mix the pastes.** In the doubanjiang step, fry 1 tsp coarse Pixian doubanjiang from the bag (郫县豆瓣酱), chopped, until the oil turns red and it smells sweet, about 45 seconds. If the oil has not turned red, keep frying. Then fry 1 tbsp Pixian doubanjiang with red chili oil (红油豆瓣), chopped, in place of the 1 1/2 tbsp, until it smells sweet, about 20 seconds. Do not turn the dial up.

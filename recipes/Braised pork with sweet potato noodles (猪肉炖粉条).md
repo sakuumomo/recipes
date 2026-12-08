@@ -135,6 +135,6 @@ On the covered stew, when the center boils, press pause/clear once. Press start 
 
 ---
 
-Use the coarse Pixian paste from the bag. Add 2 tsp coarse Pixian doubanjiang from the bag (郫县豆瓣酱), chopped, after the ginger, the scallions, the garlic, the star anise, and the cassia bark smell sweet. Stir until the oil turns red and the paste smells sweet, about 1 minute. If the oil has not turned red, keep frying. Then go on to the Shaoxing wine.
+**Coarse Pixian paste.** Use the coarse Pixian paste from the bag. Add 2 tsp coarse Pixian doubanjiang from the bag (郫县豆瓣酱), chopped, after the ginger, the scallions, the garlic, the star anise, and the cassia bark smell sweet. Stir until the oil turns red and the paste smells sweet, about 1 minute. If the oil has not turned red, keep frying. Then go on to the Shaoxing wine.
 
-Use sour napa cabbage from the bag marked 酸菜. Rinse and squeeze a handful, cut it into 1 in pieces, and add it with the water for the stew. Skip the kosher salt. The cabbage is already salty.
+**Sour cabbage.** Use sour napa cabbage from the bag marked 酸菜. Rinse and squeeze a handful, cut it into 1 in pieces, and add it with the water for the stew. Skip the kosher salt. The cabbage is already salty.
