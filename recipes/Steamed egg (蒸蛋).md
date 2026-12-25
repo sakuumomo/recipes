@@ -61,7 +61,7 @@ Tool: bamboo steamer.
 
 - 6 cups water, for the steamer
 
-**Custard**
+<!-- cup -->
 
 - 1 1/2 cups unsalted chicken stock, strained
 
@@ -71,7 +71,7 @@ Tool: bamboo steamer.
 - 1/4 tsp kosher salt, Diamond Crystal, strained
 - 1/8 tsp ground white pepper, strained
 
-**Finish**
+<!-- cup -->
 
 - 1 scallion, minced
 - 2 tsp light soy sauce (生抽)
@@ -80,5 +80,5 @@ Tool: bamboo steamer.
 1. Seat the wok. Press start. Turn the left dial to 375°F. Turn the right dial to 30 minutes. Set the steamer in the wok. Pour in the **water for the steamer** until it sits about 1 inch below the basket. Lift the steamer out. Leave any unused water in the cup. Stay until the water boils. Turn the left dial to 275°F. The water should keep boiling.
 2. Cover the bowl with a heatproof plate. Set the bowl in the steamer. Set the steamer over the wok and cover the steamer with its lid. The water should keep boiling, and the lid should drip. If the boil dies, turn the left dial up 10°F. If the boil reaches the basket, turn the left dial down 10°F. Watch the water so the wok does not boil dry.
 3. Steam until the center trembles when the bowl is nudged and a spoon comes out clean, about 12 minutes. If the center is still liquid, steam about 3 minutes more.
-4. Lift the bowl out. Use the wok ladle to move the **water for the steamer** into a heatproof bowl until the wok is empty. Press on/off. Set the wok on its stand.
-5. Take the plate off. Add the **scallion**, the **light soy sauce**, and the **toasted sesame oil**. Taste. If it is flat, add a few drops of the light soy sauce. If you want it, stir in one pinch of MSG (味精). Eat it hot.
+4. Lift the bowl out. Use the wok ladle to move the water for the steamer into a heatproof bowl until the wok is empty. Press on/off. Set the wok on its stand.
+5. Take the plate off. Add the **scallion**, the **light soy sauce**, and the **toasted sesame oil**. Eat it hot.
