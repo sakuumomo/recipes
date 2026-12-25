@@ -2,7 +2,7 @@
 
 Serves 2. About 70 minutes.
 
-The dough rests in a bowl. The sweet soy reduces in a small stainless saucepan. The Sichuan pepper toasts in a small skillet. The noodles boil in a heavy saucepan.
+The sweet soy reduces in a small stainless saucepan. The Sichuan pepper toasts in a small skillet. The noodles boil in a heavy saucepan.
 
 Mix the dough and leave it to rest. Reduce the sweet soy while it rests. When that coil is off, make the garlic water, the pepper, and the dressing, then knead the dough again. Roll and cut it after the second rest, then boil.
 
@@ -174,7 +174,7 @@ If the dough does not spring back yet, or the sweet soy coil is still on, wait.
 
 - 1 tbsp peanut oil, for the noodles
 
-1. Put the **water for boiling** in a heavy saucepan. Set the saucepan fully on a coil turned to high. Stay with it until the water boils, about 10 minutes.
+1. Put the **water for boiling** in a heavy saucepan. Set the saucepan fully on a coil turned to high. Stay with it until the water boils, about 10 minutes. If the boil, the oil, or the bottom goes wrong, or a paste or the aromatics smell sharp, use the note at the end of the page.
 2. Lower the **all-purpose flour for the dough** into the water a few strips at a time. Separate them with cooking chopsticks so they do not clump. When the water boils again, go on.
 3. Add the **cold water for the second boil**. When the water boils again, cook until a strip cut in half has no white center and is still chewy, about 3 minutes.
 4. Pull the saucepan fully off and turn the coil off. Drain the noodles. Rinse them under cold water until they stop steaming and are still warm. Shake them dry.
@@ -222,7 +222,7 @@ These amounts were measured above.
 
 1. Add the **strained light soy sauce**, the **strained sugar**, the **thinned sesame paste**, the **hot water for the paste**, the **chili oil**, the **crushed roasted salted peanuts**, the **soaked garlic**, the **cold water for the garlic**, and the **toasted and crushed Sichuan peppercorns** together. Stir until the sauce looks even and smells sweet, about 30 seconds. If the garlic water does not smell sharp yet, wait.
 2. Add the **all-purpose flour for the dough**. Toss until every strip is red and glossy, about 1 minute.
-3. Taste. If it wants sweet, add a pinch of the sugar. If you want it, stir in one pinch of MSG (味精). Divide it between two bowls. Eat it warm.
+3. Taste. If it is flat, stir in one more pinch of the kosher salt. If you want it, stir in one pinch of MSG (味精). Divide it between two bowls. Eat it warm.
 
 If the center boils harder than the step wants, pull the pan fully off and turn the coil off. When the bubble stops, turn the coil back to the same setting and set the pan fully back on. If that setting boils hard again, do the same again. If the surface goes still, turn the coil one setting higher and leave the pan fully on. If the bottom starts to catch, pull the pan fully off and turn the coil off. Stir until it releases. Turn the coil back to the same setting and set the pan fully back on. If the oil smokes, pull the pan fully off and turn the coil off. When the smoke stops, turn the coil back to the same setting and set the pan fully back on. If a paste or the aromatics smell sharp, pull the pan fully off and stir until the smell sweetens. Turn the coil to the lower setting. If the coil is glowing, wait until it stops. Set the pan fully back on.
 

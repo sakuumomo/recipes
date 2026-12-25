@@ -136,17 +136,17 @@ Do this while the fish marinates.
 - 8.8 oz snakehead fillet (黑鱼), skinless and boneless, cut into 3/4 in pieces, marinated
 
 1. Seat the wok. Press start. Turn the left dial to 350°F. Turn the right dial to 40 minutes. Add the **peanut oil for frying**. Stay with the thermometer, the probe in the oil and off the steel, until the oil reads 350°F.
-2. If the fish has not finished its 15 minutes, wait until it has.
+2. If the fish has not finished its 15 minutes, press pause/clear once, wait until it has, then press start and bring the oil back to 350°F.
 3. Pat the **marinated snakehead fillet** dry.
 4. Toss it with the **potato starch for the dust** until the surface looks tacky.
 5. Stir the batter. Turn half the **marinated snakehead fillet** in it until each piece wears a heavy coat. Lift the pieces and let the extra drip off.
-6. Add that half in one layer in the bottom so the oil covers every piece. Leave the pieces still until the crust has set and turned faintly yellow, about 2 minutes.
+6. Add the first half of the **marinated snakehead fillet** in one layer in the bottom so the oil covers every piece. Leave the pieces still until the crust has set and turned faintly yellow, about 2 minutes.
 7. Turn any pale side with cooking chopsticks. Fry until the crust is pale gold and the center is just opaque, about 1 minute more. Break one piece open. If the center is still translucent, fry 30 seconds more. Lift them out with a slotted spoon.
 8. Bring the oil back to 350°F. Coat and fry the remaining **marinated snakehead fillet** the same way. Lift them out with a slotted spoon.
 9. Turn the left dial to 375°F. Stay with the thermometer until the oil reads 375°F.
 10. Return the first half of the **marinated snakehead fillet** to the bottom so the oil covers every piece. Fry until the crust is deep gold and crisp, about 30 seconds. Lift them out with a slotted spoon.
 11. Bring the oil back to 375°F. Fry the remaining **marinated snakehead fillet** in the bottom until the crust is deep gold and crisp, about 30 seconds. Lift them out with a slotted spoon.
-12. Ladle the spare **peanut oil for frying** into a heatproof bowl with the wok ladle until 2 tbsp remains. Leave the wok seated.
+12. Ladle the spare peanut oil for frying into a heatproof bowl with the wok ladle until about 1 tbsp remains. Leave the wok seated.
 
 ## Toss
 
@@ -154,7 +154,7 @@ These amounts were measured above. The wok is still seated.
 
 **Fry**
 
-- 3 cups peanut oil, for frying, all but 2 tbsp ladled out
+- 3 cups peanut oil, for frying, all but about 1 tbsp ladled out
 
 **Prep**
 

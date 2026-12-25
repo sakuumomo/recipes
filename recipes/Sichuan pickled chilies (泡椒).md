@@ -60,7 +60,7 @@ Use a clear grain liquor marked 白酒.
 
 - 1 tbsp baijiu (白酒)
 
-1. Put the **water** in a small stainless saucepan. Set the saucepan on a coil turned to high. Stay with it. Heat until the water boils, about 4 minutes.
+1. Put the **water** in a small stainless saucepan. Set the saucepan on a coil turned to high. Stay with it. Heat until the water boils, about 4 minutes. If the boil, the oil, or the bottom goes wrong, or a paste or the aromatics smell sharp, use the note at the end of the page.
 2. Pull the saucepan fully off and turn the coil off. Add the **kosher salt** and the **sugar**. Stir until they dissolve, about 30 seconds.
 3. Put the **baijiu** in a cup and set it by the saucepan.
 4. Leave the saucepan off the coil until the brine feels as cool as the counter, about 1 hour. Go on to the aromatics. Come back when the brine is cool.
@@ -108,6 +108,8 @@ These amounts were measured above.
 5. Leave the jar out of the sun until the brine smells sour and looks a little cloudy and a chili tastes sour, about 7 days. Small bubbles may sit on the chilies during the wait. If a chili tastes only salty, leave the jar 2 days more. Skim a flat white film with a clean spoon when the brine still smells sour. If the brine smells rotten, or the surface grows fuzzy spots or spots that are green, black, or pink, throw the jar out.
 6. Screw the lid on and refrigerate. The brine smells sour.
 7. Chop the chilies when a page asks for pickled red chilies. Leave the brine in the jar. They are salty, and they keep for a few months.
+
+If the center boils harder than the step wants, pull the pan fully off and turn the coil off. When the bubble stops, turn the coil back to the same setting and set the pan fully back on. If that setting boils hard again, do the same again. If the surface goes still, turn the coil one setting higher and leave the pan fully on. If the bottom starts to catch, pull the pan fully off and turn the coil off. Stir until it releases. Turn the coil back to the same setting and set the pan fully back on. If the oil smokes, pull the pan fully off and turn the coil off. When the smoke stops, turn the coil back to the same setting and set the pan fully back on. If a paste or the aromatics smell sharp, pull the pan fully off and stir until the smell sweetens. Turn the coil to the lower setting. If the coil is glowing, wait until it stops. Set the pan fully back on.
 
 ---
 

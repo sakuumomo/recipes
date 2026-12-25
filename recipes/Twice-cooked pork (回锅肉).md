@@ -47,7 +47,7 @@ Lines set close together share a cup.
 <!-- cup -->
 
 - 1 tsp light soy sauce (生抽)
-- 1/2 tsp sugar
+- 1 tsp sugar
 
 <!-- cup -->
 
@@ -101,7 +101,7 @@ Do this while the pork simmers. Use the Pixian paste with red chili oil, sweet w
 <!-- cup -->
 
 - 1 tsp light soy sauce (生抽)
-- 1/2 tsp sugar
+- 1 tsp sugar
 
 <!-- cup -->
 
@@ -136,7 +136,7 @@ These amounts were measured above.
 <!-- cup -->
 
 - 1 tsp light soy sauce (生抽)
-- 1/2 tsp sugar
+- 1 tsp sugar
 
 <!-- cup -->
 
@@ -148,11 +148,11 @@ These amounts were measured above.
 
 1. Seat the wok. Press start. Turn the left dial to 375°F. Add the **peanut oil**. When it shimmers, add half of the **sliced pork belly** in one layer in the bottom. Stir until those slices cup at the edges, the fat looks translucent, and a few spots are golden, about 3 minutes. Lift them onto a plate.
 2. Add the rest of the **sliced pork belly** in one layer in the bottom. Stir until those slices cup at the edges, the fat looks translucent, and a few spots are golden, about 3 minutes.
-3. Push the slices up the sides. With the wok ladle, take the extra fat out into a heatproof bowl until a thin layer is left. The wok stays seated.
+3. Push the slices up the sides. With the wok ladle, take the extra fat out into a heatproof bowl until about 2 tbsp remains. Leave the wok seated.
 4. Turn the left dial to 300°F. When the fat in the bottom shimmers and has stopped smoking, add the **Pixian doubanjiang with red chili oil**. Stir until it smells sweet, about 30 seconds.
 5. Add the **sweet wheat sauce** and the **fermented black beans** together. Stir until they smell sweet, about 20 seconds.
 6. Add the **garlic** and the **ginger** together. Stir until they smell sweet, about 20 seconds.
-7. Add the **light soy sauce** and the **sugar** together. Fold the pork on the sides down into the sauce, and add the pork from the plate. Stir until the slices look glossy, about 30 seconds.
+7. Add the **light soy sauce** and the **sugar** together. Fold the pork on the sides down into the sauce, and add the **sliced pork belly** from the plate. Stir until the slices look glossy, about 30 seconds.
 8. Add the **garlic sprouts**. Stir until they turn bright green and wilt but still have a bite, about 1 minute.
 9. Press on/off. Taste. If it is flat, add a few drops of the light soy sauce. If you want it, stir in one pinch of MSG (味精). Eat it hot. The sprouts soften as it sits. Set the wok on its stand.
 

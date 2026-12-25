@@ -44,7 +44,7 @@ Do this before the wok is hot. Use large peeled shrimp with the tails off, and s
 - 1/4 tsp kosher salt, Diamond Crystal
 - 1/8 tsp ground white pepper
 
-1. If a dark vein remains along the back of a shrimp, pull it out. Pat the **large shrimp** dry.
+1. If a dark vein remains along the back of a shrimp, pull it out. With the 8 in cleaver, cut each **large shrimp** open along the back and press it flat. Pat them dry.
 2. Toss the **large shrimp** with the **Shaoxing wine**, the **kosher salt**, and the **ground white pepper** until the shrimp look moist.
 
 ## Coat
@@ -87,7 +87,7 @@ Use unsweetened shredded coconut.
 
 1. Seat the wok. Press start. Turn the left dial to 325°F. Turn the right dial to 40 minutes. Put the **peanut oil for frying** in the wok. Stay with the thermometer, the probe in the oil and off the steel, until the oil reads 325°F.
 2. Roll 4 of the **seasoned large shrimp** in the **potato starch**, then in the **egg**, then in the **unsweetened shredded coconut**. Press so the coconut sticks.
-3. Slide those **seasoned large shrimp** in, with room between them, so the oil covers them. Fry until the coconut is gold and the shrimp curl in a loose C, about 2 1/2 minutes, turning once with cooking chopsticks. If they curl into a tight ring, or the coconut darkens fast, lift them out. Lift them out with a slotted spoon.
+3. Slide those **seasoned large shrimp** in, with room between them, so the oil covers them. Fry until the coconut is gold and the shrimp curl in a loose C, about 2 minutes, turning once with cooking chopsticks. If they curl into a tight ring, or the coconut darkens fast, lift them out. Lift them out with a slotted spoon.
 4. Bring the oil back to 325°F. Coat and fry the remaining **seasoned large shrimp** the same way, 4 at a time.
 5. Press on/off. Eat them while the coconut is still crisp.
 
@@ -95,4 +95,4 @@ If the fry oil stalls short of the temperature, turn the left dial up 10°F, and
 
 ---
 
-**Ketchup dip.** Stir 2 tbsp tomato ketchup (番茄酱), 1 tbsp rice vinegar (米醋), and 1 tsp sugar together until the sugar dissolves.
+**Ketchup dip.** Use tomato ketchup, and plain rice vinegar. Stir 2 tbsp tomato ketchup (番茄酱), 1 tbsp rice vinegar (米醋), and 1 tsp sugar together until the sugar dissolves. Serve it in a small bowl on the side, for dipping the shrimp.

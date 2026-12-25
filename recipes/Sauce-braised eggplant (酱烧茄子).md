@@ -75,7 +75,7 @@ Use a long Chinese eggplant.
 - 1/4 cup peanut oil, for the eggplant
 
 1. With the 8 in cleaver, trim the **long Chinese eggplants** and cut them into pieces about 2 in long and 3/4 in thick. Toss the pieces with the **kosher salt**. Put the **potato starch** in one cup and the **peanut oil for the eggplant** in another. Set a timer for 15 minutes. Go on to the sauce.
-2. When the timer rings, squeeze the pieces and pat them dry. Toss them with the **potato starch** until each piece has a thin coat. Shake off the extra starch.
+2. When the timer rings, squeeze the pieces and pat them dry. If the sauce cups are not finished, let the eggplant sit until they are. Toss the pieces with the **potato starch** until each piece has a thin coat. Shake off the extra starch.
 
 ## Sauce
 
@@ -168,11 +168,13 @@ These amounts were measured above. Start when the eggplant is starched.
 8. Turn the left dial to 375°F. Add the **sugar**, the **light soy sauce**, the **dark soy sauce**, the **Shaoxing wine**, and the **water for the sauce** together. Stir until the sauce boils, about 20 seconds.
 9. Turn the left dial to 300°F. Add the **long Chinese eggplants** back. Stir until the pieces are coated and soft, about 1 minute.
 10. Stir the **potato starch for the sauce** and the **cold water for the sauce** again. Pour them in. Stir until the sauce looks glossy and clings to the pieces, about 20 seconds.
-11. Press on/off. Add the **Zhenjiang vinegar**, the **white of 1 scallion**, and the **green of 1 scallion** together. Stir until the vinegar smells sharp and the green turns bright, about 10 seconds. Taste. If it is flat, add a few drops of the light soy sauce. If you want it, stir in one pinch of MSG (味精).
+11. Press on/off. Add the **Zhenjiang vinegar**, the **white of 1 scallion**, and the **green of 1 scallion** together. Stir until the vinegar smells sharp and the green turns bright, about 10 seconds. Taste. If it is flat, stir in one more pinch of the kosher salt. If you want it, stir in one pinch of MSG (味精).
 12. Spoon it onto a plate. Set the wok on its stand.
 
 When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.
 
 ---
+
+**Sesame oil.** Stir 1/2 tsp toasted sesame oil (香油) in after the vinegar and the scallions, before you plate. Many versions of this dish end with that spoon of sesame oil.
 
 **Mix the pastes.** In the doubanjiang step, fry 1 tsp coarse Pixian doubanjiang from the bag (郫县豆瓣酱), chopped, until the oil turns red and it smells sweet, about 45 seconds. If the oil has not turned red, keep frying. Then fry 2 tsp Pixian doubanjiang with red chili oil (红油豆瓣), chopped, in place of the 1 tbsp, until it smells sweet, about 20 seconds. The sweet wheat sauce follows as written. Do not turn the dial up.

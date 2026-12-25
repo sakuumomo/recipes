@@ -30,7 +30,7 @@ Lines set close together share a cup.
 <!-- cup -->
 
 - 2 cloves garlic, sliced
-- 1 tsp ginger, sliced
+- 1/2 in ginger, sliced
 - 1 red chili (小米辣), sliced
 
 <!-- cup -->
@@ -54,10 +54,6 @@ Lines set close together share a cup.
 - 1/2 cup water
 - 2 tsp peanut oil, for the batter
 
-<!-- cup -->
-
-- 2 tsp peanut oil, for the toss
-
 ---
 
 ## Squid
@@ -70,7 +66,7 @@ Use cleaned squid tubes, and salted Shaoxing.
 
 1. Pull the thin skin off the **squid tubes**. Cut the tubes into 1/2 in rings. Rinse the rings and pat them dry.
 2. Add the **Shaoxing wine** and the **kosher salt for the squid**. Stir until the rings look moist. Set a timer for 10 minutes. Go on to the pepper salt.
-3. When the timer rings, finish the pepper salt if it is not done. Drain the **squid tubes** and pat them dry. Go on to the fry.
+3. When the timer rings, finish the pepper salt if it is not done. Drain the squid tubes and pat them dry. Go on to the fry.
 
 ## Pepper salt
 
@@ -84,7 +80,7 @@ Use cleaned squid tubes, and salted Shaoxing.
 <!-- cup -->
 
 - 2 cloves garlic, sliced
-- 1 tsp ginger, sliced
+- 1/2 in ginger, sliced
 - 1 red chili (小米辣), sliced
 
 <!-- cup -->
@@ -115,10 +111,6 @@ Use cleaned squid tubes, and salted Shaoxing.
 
 <!-- cup -->
 
-- 2 tsp peanut oil, for the toss
-
-<!-- cup -->
-
 - 10 oz squid tubes, drained
 
 1. Seat the wok. Press start. Turn the left dial to 350°F. Turn the right dial to 40 minutes. Add the **peanut oil for frying**. Stay with the thermometer, the probe in the oil and off the steel, until the oil reads 350°F.
@@ -127,6 +119,9 @@ Use cleaned squid tubes, and salted Shaoxing.
 4. Toss the **drained squid tubes** in the batter until each ring is coated. Leave them in the batter.
 5. Slide in half of the **drained squid tubes**, a few rings at a time. Let the extra drip off each ring as it goes in, and keep them separate so the oil covers them. Fry until the coating is pale gold and set and the squid is just opaque, about 1 minute. If a ring curls into a tight ball, lift it out. Lift the squid out with a slotted spoon onto a plate.
 6. Bring the oil back to 350°F. Slide in the remaining **drained squid tubes** the same way, letting the extra drip off each ring as it goes in. Fry them the same way. Lift them out onto the plate.
+7. Turn the left dial to 375°F. Stay with the thermometer until the oil reads 375°F.
+8. Slide half of the **drained squid tubes** back in, in the bottom, so the oil still covers them. Fry until the coating is light gold and crisp, about 20 seconds. Lift them out onto the plate.
+9. Bring the oil back to 375°F. Fry the remaining **drained squid tubes** the same way. Lift them out onto the plate.
 
 ## Toss
 
@@ -137,10 +132,6 @@ These amounts were measured above.
 **Fry**
 
 - 2 cups peanut oil, for frying
-
-<!-- cup -->
-
-- 2 tsp peanut oil, for the toss
 
 **Pepper salt**
 
@@ -154,7 +145,7 @@ These amounts were measured above.
 <!-- cup -->
 
 - 2 cloves garlic, sliced
-- 1 tsp ginger, sliced
+- 1/2 in ginger, sliced
 - 1 red chili (小米辣), sliced
 
 <!-- cup -->
@@ -166,9 +157,9 @@ These amounts were measured above.
 
 - 10 oz squid tubes, fried
 
-1. Ladle the spare **peanut oil for frying** into a heatproof bowl with the wok ladle until a thin film is left. Leave the wok seated.
-2. Turn the left dial to 300°F. Add the **peanut oil for the toss**. When it shimmers and has stopped smoking, add the **garlic**, the **ginger**, and the **red chili** together. Stir until the garlic is pale gold, about 40 seconds.
-3. Add the **fried squid tubes**, the **white of 1 scallion**, the **green of 1 scallion**, the **toasted and crushed Sichuan peppercorns**, the **kosher salt**, and the **ground white pepper** together. Stir until every ring is seasoned and the coating is still crisp, about 20 seconds. Press on/off. Eat it hot, while the coating is still crisp. Set the wok on its stand.
+1. Ladle the spare peanut oil for frying into a heatproof bowl with the wok ladle until about 1 tbsp remains. Leave the wok seated.
+2. Turn the left dial to 300°F. When the film shimmers and has stopped smoking, about 30 seconds, add the **garlic**, the **ginger**, and the **red chili** together. Stir until the garlic is pale gold, about 40 seconds.
+3. Add the **fried squid tubes**, the **white of 1 scallion**, the **green of 1 scallion**, the **toasted and crushed Sichuan peppercorns**, the **kosher salt**, and the **ground white pepper** together. Stir until every ring is seasoned and the coating is still crisp, about 20 seconds. Press on/off. Scrape the squid onto a plate. Set the wok on its stand. Eat it hot, while the coating is still crisp.
 
 When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.
 

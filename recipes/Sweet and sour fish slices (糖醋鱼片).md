@@ -119,7 +119,7 @@ Do this while the fish marinates. Use tomato ketchup, and plain rice vinegar.
 
 1. Seat the wok. Press start. Turn the left dial to 350°F. Turn the right dial to 40 minutes. Pour in the **peanut oil for frying**. Stay with the thermometer, the probe in the oil and off the steel, until the oil reads 350°F and the fish has finished its 15 minutes.
 2. Toss the **marinated snakehead fillet** with the **potato starch for the coating** until each slice has a thin, even coat. Shake off the extra starch.
-3. Slide in half of the **marinated snakehead fillet** in one layer so the oil covers them. Leave the slices still until the coating sets, about 30 seconds, then turn any pale side with cooking chopsticks. Fry until the coating is pale gold, about 45 seconds more. Break one slice open. The center is just opaque. If the center is still translucent, fry 20 seconds more. Lift the slices out with a slotted spoon onto a plate.
+3. Slide in half of the **marinated snakehead fillet** in one layer so the oil covers them. Leave the slices still until the coating sets, about 30 seconds, then turn any pale side with cooking chopsticks. Fry until the coating is pale gold and the center is just opaque, about 45 seconds more. Break one slice open. If the center is still translucent, fry 20 seconds more. Lift the slices out with a slotted spoon onto a plate.
 4. Bring the oil back to 350°F. Fry the remaining half of the **marinated snakehead fillet** the same way. Lift them out onto the plate.
 5. Turn the left dial to 375°F. Stay with the thermometer until the oil reads 375°F.
 6. Slide half of the **marinated snakehead fillet** back in one layer. Fry until the coating is light gold and crisp, about 20 seconds. Lift them out onto the plate.
@@ -166,7 +166,7 @@ These amounts were measured above.
 
 - 8.8 oz snakehead fillet (黑鱼), skinless and boneless, sliced 1/4 in thick, fried
 
-1. With the wok ladle, take the spare **peanut oil for frying** out into a heatproof bowl until about 1 tbsp remains. Leave the wok seated. If the wok is dry, pour back about 1 tbsp of that oil.
+1. With the wok ladle, take the spare peanut oil for frying out into a heatproof bowl until about 1 tbsp remains. Leave the wok seated.
 2. Turn the left dial to 300°F. When the film shimmers and has stopped smoking, about 30 seconds, add the **ginger** and the **garlic** together. Stir until they smell sweet, about 15 seconds.
 3. Add the **tomato ketchup**, the **sugar**, the **light soy sauce**, the **kosher salt for the sauce**, and the **water for the sauce** together. Stir until the sauce boils and smells sweet, about 30 seconds. If it has not boiled, turn the left dial up 10°F.
 4. Stir the **potato starch for the sauce** and the **cold water for the slurry** again. Pour them in. Stir until the sauce is glossy and a spoon dragged through it leaves a clear trail, about 30 seconds.

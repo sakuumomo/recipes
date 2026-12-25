@@ -2,7 +2,7 @@
 
 Serves 2. About 110 minutes.
 
-The dough rises in a bowl. The sesame toasts in a small skillet. The buns fry, then steam, in a 10 in heavy skillet on the coil.
+The sesame toasts in a small skillet. The buns fry, then steam, in a 10 in heavy skillet on the coil.
 
 Mix the dough and leave it to rise. Toast the sesame and mix the filling while it rises. Shape the buns once the dough has doubled, then fry them after the short rest.
 
@@ -117,7 +117,7 @@ Once the dough has doubled, shape 8 small buns and close each top so the juice s
 
 - 1 tbsp all-purpose flour, for the counter
 
-**Dough**
+<!-- cup -->
 
 - 1 cup all-purpose flour, for the dough, risen
 - 1/2 tsp sugar, risen
@@ -127,7 +127,7 @@ Once the dough has doubled, shape 8 small buns and close each top so the juice s
 
 - 5 tbsp lukewarm water, risen
 
-**Filling**
+<!-- cup -->
 
 - 1 scallion, minced, for the filling, mixed
 - 1 tsp ginger, minced, mixed
@@ -149,7 +149,7 @@ Once the dough has doubled, shape 8 small buns and close each top so the juice s
 3. Knead the risen dough on the counter until it shrinks back and feels smooth, about 1 minute.
 4. Roll it into a log. Cut the log into 8 equal pieces. Cover the pieces you are not rolling.
 5. Divide the mixed filling into 8 even portions.
-6. Roll one piece into a 3 in round, thicker in the center than at the edge. If it sticks, dust it with the **all-purpose flour for the counter**.
+6. Roll one piece into a 3 in round with a rolling pin, thicker in the center than at the edge. If it sticks, dust it with the **all-purpose flour for the counter**.
 7. Set one portion in the center of the round.
 8. Pleat the edge up and over the filling, turning the round as you pinch, until the top is closed. Twist the top shut. There should be no hole.
 9. Set the bun pleat side up. Cover it. Repeat with the remaining pieces.
@@ -174,13 +174,17 @@ Once the dough has doubled, shape 8 small buns and close each top so the juice s
 
 1. Put the **peanut oil** in a cold 10 in heavy skillet. The oil should look like a thin film.
 2. Set the **all-purpose flour for the dough** in, shaped into 8 buns, pleat side up, with space between them.
-3. Set the skillet fully on a coil turned to medium. Fry without moving the buns until the bottom edges are pale gold, about 8 minutes. If a bottom smells sharp, pull the skillet fully off and turn the coil off, and when the smell sweetens, turn the coil back to medium and set the skillet fully back on.
+3. Set the skillet fully on a coil turned to medium. Fry without moving the buns until the bottom edges are pale gold, about 8 minutes. If the boil, the oil, or the bottom goes wrong, or a paste or the aromatics smell sharp, use the note at the end of the page.
 4. Hold the lid in front of the skillet. Pour in the **water for the skillet** and cover at once. The oil will spit.
-5. Pull the skillet fully off. Turn the coil to medium-low. If the coil is glowing, wait until it stops. Set the skillet fully back on. Cook until a little water is still around the buns and the tops look set and puffed, about 8 minutes. If a bottom smells sharp, pull the skillet fully off and turn the coil off, and when the smell sweetens, turn the coil back to medium-low and set the skillet fully back on.
+5. Pull the skillet fully off. Turn the coil to medium-low. If the coil is glowing, wait until it stops. Set the skillet fully back on. Cook until a little water is still around the buns and the tops look set and puffed, about 8 minutes. If the boil, the oil, or the bottom goes wrong, or a paste or the aromatics smell sharp, use the note at the end of the page.
 6. Take the lid off. Scatter the **white sesame seeds** and the **scallion for the top** over the buns together. Cover until the scallion smells sweet, about 1 minute.
-7. Take the lid off. Cook until the bottoms are deep golden and the skillet sounds dry, about 2 minutes. If a bun sticks, leave it 30 seconds and lift again.
+7. Take the lid off. Cook until the bottoms are deep golden and the skillet sounds dry, about 2 minutes. If the boil, the oil, or the bottom goes wrong, or a paste or the aromatics smell sharp, use the note at the end of the page. If a bun sticks, leave it 30 seconds and lift again.
 8. Turn the coil off. Lift the buns out, crisp side up. The center is hot and juicy. Eat them hot.
+
+If the center boils harder than the step wants, pull the pan fully off and turn the coil off. When the bubble stops, turn the coil back to the same setting and set the pan fully back on. If that setting boils hard again, do the same again. If the surface goes still, turn the coil one setting higher and leave the pan fully on. If the bottom starts to catch, pull the pan fully off and turn the coil off. Stir until it releases. Turn the coil back to the same setting and set the pan fully back on. If the oil smokes, pull the pan fully off and turn the coil off. When the smoke stops, turn the coil back to the same setting and set the pan fully back on. If a paste or the aromatics smell sharp, pull the pan fully off and stir until the smell sweetens. Turn the coil to the lower setting. If the coil is glowing, wait until it stops. Set the pan fully back on.
 
 ---
 
 **Pork aspic.** For a soup center, chop 1 oz pork aspic (皮冻) fine and stir it in after the meat turns sticky, in place of the cold water for the pork. It melts when the buns fry.
+
+**Pleat side down.** For the traditional crisp, pleated base, once you are sure every bun is sealed, set the buns pleat side down instead, both when you cover the shaped buns and when they go into the skillet. The pleats fry crisp and the smooth tops steam.

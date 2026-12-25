@@ -2,9 +2,9 @@
 
 Serves 2. About 30 minutes.
 
-The yolks steam in a heavy saucepan. The sear is the wok on the Mosaic at 375°F. The Mosaic is at 1500 watts.
+The yolks steam in a heavy saucepan. The Toss is the wok on the Mosaic at 375°F. The Mosaic is at 1500 watts.
 
-Steam the yolks. Season the shrimp while they steam. Sear when the yolks are mashed.
+Steam the yolks. Season the shrimp while they steam. Shallow-fry when the yolks are mashed.
 
 Measure each ingredient once. A later list is that same amount again.
 
@@ -56,7 +56,7 @@ Use the yolks from salted duck eggs.
 
 - 3 salted duck egg yolks (咸蛋黄)
 
-1. Put the **water for steaming** in a heavy saucepan. Set the saucepan on a coil turned to high. Stay with it. When the water boils, pull the saucepan fully off. Turn the coil to low. If the coil is glowing, wait until it stops. Set the saucepan fully back on. The surface should shiver.
+1. Put the **water for steaming** in a heavy saucepan. Set the saucepan on a coil turned to high. Stay with it. When the water boils, pull the saucepan fully off. Turn the coil to low. If the coil is glowing, wait until it stops. Set the saucepan fully back on. The surface should shiver. If the boil, the oil, or the bottom goes wrong, or a paste or the aromatics smell sharp, use the note at the end of the page.
 2. Set a rack in the saucepan so it stands above the water. If you have no rack, set a small heatproof cup upside down in the water. Set a small heatproof plate on the rack or the cup so the plate stays dry. Put the **salted duck egg yolks** on the plate. Cover the saucepan. If the plate gets wet, the yolks mash instead of crumbling. Go on to the shrimp while it steams. A yolk that is already firm may be ready in about 2 minutes. When a yolk breaks into dry sandy crumbs when pressed, about 10 minutes, pull the saucepan fully off and turn the coil off. If you are mid-cut, finish that piece first.
 3. Mash the **salted duck egg yolks** with a spoon until they are a fine paste.
 
@@ -106,8 +106,10 @@ Do this before the wok is hot.
 
 When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.
 
+If the center boils harder than the step wants, pull the pan fully off and turn the coil off. When the bubble stops, turn the coil back to the same setting and set the pan fully back on. If that setting boils hard again, do the same again. If the surface goes still, turn the coil one setting higher and leave the pan fully on. If the bottom starts to catch, pull the pan fully off and turn the coil off. Stir until it releases. Turn the coil back to the same setting and set the pan fully back on. If the oil smokes, pull the pan fully off and turn the coil off. When the smoke stops, turn the coil back to the same setting and set the pan fully back on. If a paste or the aromatics smell sharp, pull the pan fully off and stir until the smell sweetens. Turn the coil to the lower setting. If the coil is glowing, wait until it stops. Set the pan fully back on.
+
 ---
 
 **Butter.** Add 1 tbsp unsalted butter with the garlic, the steamed and mashed salted duck egg yolks, and the sugar.
 
-**Evaporated milk.** For a looser coat, add 1 tbsp unsweetened evaporated milk with the garlic, the steamed and mashed salted duck egg yolks, and the sugar, instead of the butter.
+**Evaporated milk.** For a looser coat, add 1 tbsp unsweetened evaporated milk with the garlic, the steamed and mashed salted duck egg yolks, and the sugar.

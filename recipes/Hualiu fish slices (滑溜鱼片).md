@@ -2,7 +2,7 @@
 
 Serves 2. About 40 minutes.
 
-The wood ear soaks in a bowl. Slip on the Mosaic at 275°F. The glaze is in that wok at 300°F. The Mosaic is at 1500 watts.
+Slip on the Mosaic at 275°F. The glaze is in that wok at 300°F. The Mosaic is at 1500 watts.
 
 Soak the wood ear. Slice and marinate the fish while it soaks. When the wood ear timer rings, drain and tear it, then keep going.
 
@@ -139,7 +139,7 @@ Do this while the fish marinates. When the wood ear timer rings, drain and tear 
 - 8.8 oz snakehead fillet (黑鱼), skinless and boneless, sliced 1/8 in thick, marinated
 
 1. Seat the wok. Press start. Turn the left dial to 275°F. Turn the right dial to 40 minutes. Pour in the **peanut oil for slipping**. Stay with the thermometer, the probe in the oil and off the steel, until the oil reads 275°F and the fish has finished its 15 minutes.
-2. Slide in half of the **marinated snakehead fillet**. Keep the slices in the bottom, where the oil covers them. Nudge them apart. When they are white and still soft, with no browning, about 30 seconds, lift them out with a slotted spoon onto a plate. If a slice is still translucent, leave it 15 seconds more.
+2. Slide in half of the **marinated snakehead fillet**. Keep the slices in the bottom, where the oil covers them. Nudge them apart with cooking chopsticks. When they are white and still soft, with no browning, about 30 seconds, lift them out with a slotted spoon onto a plate. If a slice is still translucent, leave it 15 seconds more.
 3. Bring the oil back to 275°F. Slip the remaining half of the **marinated snakehead fillet** the same way. Lift them out onto the plate.
 
 ## Glaze
@@ -180,7 +180,7 @@ These amounts were measured above.
 
 - 8.8 oz snakehead fillet (黑鱼), skinless and boneless, sliced 1/8 in thick, slipped
 
-1. Use the wok ladle to move the spare **peanut oil for slipping** into a heatproof bowl until a thin film is left. Leave the wok seated.
+1. Use the wok ladle to move the spare peanut oil for slipping into a heatproof bowl until a thin film is left. Leave the wok seated.
 2. Turn the left dial to 300°F. When the film shimmers and has stopped smoking, about 30 seconds, add the **ginger** and the **scallion** together. Stir until they smell sweet, about 20 seconds. Lift them out with cooking chopsticks.
 3. Add the **unsalted chicken stock**, the **winter bamboo shoots**, the **soaked dried wood ear**, the **Shaoxing wine for the sauce**, the **kosher salt for the sauce**, and the **ground white pepper for the sauce** together. Boil until the bamboo is hot, about 1 minute. If it is still hard and bright, boil another minute.
 4. Slide in the **slipped snakehead fillet**. Fold once or twice until every slice is heated through and still soft, about 30 seconds.

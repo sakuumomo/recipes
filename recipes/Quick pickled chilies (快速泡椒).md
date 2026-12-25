@@ -58,7 +58,7 @@ Use plain rice vinegar.
 2. Put the **garlic**, the **ginger**, and the **Sichuan peppercorns** in the jar with the dried erjingtiao. The peppercorns stay whole.
 3. Put the **rice vinegar**, the **water**, the **kosher salt**, and the **sugar** in a small stainless saucepan together.
 4. Set the saucepan on a coil turned to medium. Heat until the salt dissolves and the surface shivers, about 3 minutes. If the boil, the oil, or the bottom goes wrong, or a paste or the aromatics smell sharp, use the note at the end of the page. Turn the coil off.
-5. Pour the **rice vinegar** and the **water** slowly over the dried erjingtiao. Press them down with a clean spoon until they are covered. The jar smells sharp. If the pods sit proud of the brine, mix those same amounts of rice vinegar, water, kosher salt, and sugar again, and use a jar that holds the pods and the brine. Do not add water.
+5. Pour the **rice vinegar** and the **water** slowly over the dried erjingtiao. Press them down with a clean spoon until they are covered. If the pods sit proud of the brine, mix more of that same brine, salt and vinegar included, and use a jar that holds the pods and the brine. Do not add water.
 6. Leave the jar on the counter until you can hold the glass in your hand, about 30 minutes.
 7. Screw the lid on and refrigerate until a chili is plump and the center tastes sour, about 1 day. The chilies stay under the brine. If the center is still dry, leave it 1 day more.
 8. Chop the chilies when a page asks for pickled red chilies. The sour taste is the vinegar. They keep in the refrigerator for 2 weeks.

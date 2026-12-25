@@ -33,7 +33,7 @@ Lines set close together share a cup.
 <!-- cup -->
 
 - 2 cloves garlic, sliced
-- 1 tsp ginger, sliced
+- 1/2 in ginger, sliced
 
 <!-- cup -->
 
@@ -85,7 +85,7 @@ Do this before the oil is hot. Use whole dried erjingtiao marked 二荆条.
 <!-- cup -->
 
 - 2 cloves garlic, sliced
-- 1 tsp ginger, sliced
+- 1/2 in ginger, sliced
 
 <!-- cup -->
 
@@ -98,7 +98,7 @@ Do this before the oil is hot. Use whole dried erjingtiao marked 二荆条.
 - 1/2 tsp sugar
 - 1 tsp light soy sauce (生抽)
 
-1. Snip the **dried erjingtiao** in half and shake out the loose seeds. Slice the **garlic**. Slice the **ginger**. Cut the **Chinese celery** into thin strips about 2 in long. Slice the **onion** thin.
+1. Snip the **dried erjingtiao** in half and shake out the loose seeds. Slice the **garlic** and the **ginger** with the 8 in cleaver. Cut the **Chinese celery** into thin strips about 2 in long. Slice the **onion** thin.
 2. Put the **peanut oil for the toss** in one cup. Put the **dried erjingtiao** and the **Sichuan peppercorns** in another. Put the **garlic** and the **ginger** in another. Put the **Chinese celery** and the **onion** in another. Put the **kosher salt**, the **sugar**, and the **light soy sauce** in another.
 
 ## Fry
@@ -140,7 +140,7 @@ These amounts were measured above.
 <!-- cup -->
 
 - 2 cloves garlic, sliced
-- 1 tsp ginger, sliced
+- 1/2 in ginger, sliced
 
 <!-- cup -->
 

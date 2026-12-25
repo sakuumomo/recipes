@@ -2,7 +2,7 @@
 
 Serves 2. About 45 minutes.
 
-The vegetables and the fish poach in a heavy saucepan. The oil heats in a small skillet. The fish finishes in a heatproof bowl.
+The vegetables and the fish poach in a heavy saucepan. The peanut oil for the pour heats in a small skillet.
 
 Marinate the fish. Cut the vegetables and set out the storm oil while it sits. When the timer rings, keep going.
 
@@ -45,7 +45,7 @@ Lines set close together share a cup.
 
 <!-- cup -->
 
-- 1 handful enoki mushrooms (金针菇)
+- 1 bunch enoki mushrooms (金针菇)
 
 **Storm oil**
 
@@ -116,12 +116,12 @@ Do this while the fish marinates. Use the thick stem of celtuce, and fresh shiit
 
 <!-- cup -->
 
-- 1 handful enoki mushrooms (金针菇)
+- 1 bunch enoki mushrooms (金针菇)
 
 1. Peel the **celtuce stem** until the pale flesh shows. Slice it 1/4 in thick, in pieces about 2 in long, until you have 1 cup.
 2. Slice the **shiitake mushrooms** thin.
 3. Slice the **onion** thin, until you have 1/4 cup.
-4. Take a handful of the **enoki mushrooms**. Trim the base off. Tear them into small bunches and rinse them.
+4. Trim the base off the **enoki mushrooms**. Tear the whole bunch into small bunches and rinse them.
 5. Put the **water for blanching** and the **kosher salt for the blanch** in a heavy saucepan. Leave the saucepan off the coil. Go on to the storm oil.
 
 ## Storm oil
@@ -172,7 +172,7 @@ These amounts were measured above.
 
 <!-- cup -->
 
-- 1 handful enoki mushrooms (金针菇)
+- 1 bunch enoki mushrooms (金针菇)
 
 **Fish**
 
@@ -201,14 +201,14 @@ These amounts were measured above.
 - green of 1 scallion, chopped
 - 1 tsp white sesame seeds (白芝麻)
 
-1. If the fish has not finished its 15 minutes, wait. Set the saucepan on a coil turned to high. Stay with it. When the water boils, go on.
+1. If the fish has not finished its 15 minutes, wait. Set the saucepan fully on a coil turned to high. Stay with it. When the water boils, go on. If the boil, the oil, or the bottom goes wrong, or a paste or the aromatics smell sharp, use the note at the end of the page.
 2. Add the **celtuce stem**, the **shiitake mushrooms**, and the **onion** together. Cook until the celtuce is crisp-tender and the shiitake have softened, about 2 minutes. Lift them out with a slotted spoon and let them drain.
 3. Add the **enoki mushrooms**. Lift them out with a slotted spoon as soon as they wilt, about 15 seconds. Longer than that and they turn to slime.
-4. Pull the saucepan fully off. Turn the coil to low. If the coil is glowing, wait until it stops. Set the saucepan fully back on. The water should shiver. If the boil, the oil, or the bottom goes wrong, or a paste or the aromatics smell sharp, use the note at the end of the page.
-5. Slide in half of the **marinated snakehead fillet**, a few slices at a time. When the slices are white and firm, about 30 seconds, lift them out with a slotted spoon. If a slice is still translucent, leave it 15 seconds more. Cook the remaining half the same way. Turn the saucepan's coil off.
+4. Pull the saucepan fully off. Turn the coil to low. If the coil is glowing, wait until it stops. Set the saucepan fully back on. The water should shiver. Taste. If it is flat, stir in one more pinch of the kosher salt. If the boil, the oil, or the bottom goes wrong, or a paste or the aromatics smell sharp, use the note at the end of the page.
+5. Put the **peanut oil for the pour** in a small skillet and set the skillet fully on a coil turned to medium. Slide in half of the **marinated snakehead fillet**, a few slices at a time. When the slices are white and firm, about 30 seconds, lift them out with a slotted spoon. If a slice is still translucent, leave it 15 seconds more. Cook the remaining half the same way. Turn the saucepan's coil off.
 6. Spread the **celtuce stem**, the **enoki mushrooms**, the **shiitake mushrooms**, and the **onion** together in a wide heatproof bowl.
 7. Lay the **marinated snakehead fillet** over them in one overlapping layer.
-8. Put the **peanut oil for the pour** in a small skillet. Set it on a coil turned to medium. Heat until the oil just starts to smoke, about 4 minutes. Slide the skillet off the coil and turn that coil off.
+8. When a dry cooking chopstick in the pour oil makes small bubbles and the oil has not yet smoked, about 4 minutes from when the skillet went on, slide the skillet fully off the coil and turn that coil off. If the oil is smoking, slide the skillet fully off and turn that coil off. Wait until the smoke stops. Leave the skillet off the coil.
 9. Add the **dried facing-heaven chilies**, the **Sichuan peppercorns**, the **green Sichuan peppercorns**, the **cumin seeds for the oil**, the **garlic**, and the **ginger** together. Stir until the seeds smell toasty and the chilies turn one shade darker, still red, about 15 seconds. If they blacken, keep stirring until they cool.
 10. Pour the **peanut oil for the pour**, spices and all, evenly over the slices.
 11. Drizzle the **toasted sesame oil** over the top.

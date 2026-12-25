@@ -26,7 +26,7 @@ Lines set close together share a cup.
 <!-- cup -->
 
 - 2 cloves garlic, sliced
-- 1 tsp ginger, sliced
+- 1/2 in ginger, sliced
 
 <!-- cup -->
 
@@ -72,7 +72,7 @@ Do this before the wok is hot. Use ground pork that shows some fat, Yibin suimi 
 <!-- cup -->
 
 - 2 cloves garlic, sliced
-- 1 tsp ginger, sliced
+- 1/2 in ginger, sliced
 
 <!-- cup -->
 
@@ -105,8 +105,8 @@ Flat green beans and common green beans both blister in this fry.
 - 2 tbsp peanut oil
 
 1. Snap the ends off the **green beans** and pull off any strings. Break them into 2 in lengths. Pat them dry until the towel comes away dry. Put the beans in a pile and the **peanut oil** in a cup.
-2. Seat the wok. Press start. Turn the left dial to 375°F. Turn the right dial to 40 minutes. Add the **peanut oil**. When it shimmers, add half of the **green beans** and keep them in the bottom. Stir until the skins wrinkle and blister, a few spots are brown, and a broken bean is tender, about 8 minutes. Lift the beans out with a slotted spoon so the oil stays in the wok.
-3. Add the remaining half of the **green beans** and keep them in the bottom. Stir until the skins wrinkle and blister, a few spots are brown, and a broken bean is tender, about 8 minutes. Lift them out with the slotted spoon and leave the oil in the wok.
+2. Seat the wok. Press start. Turn the left dial to 375°F. Turn the right dial to 40 minutes. Add the **peanut oil**. When it shimmers, add half of the **green beans** and keep them in the bottom. Stir until the skins wrinkle and blister, a few spots are brown, and a broken bean is tender, about 8 minutes. If the beans stay pale after another minute at this temperature, turn the left dial to 425°F and keep going. Lift the beans out with a slotted spoon so the oil stays in the wok. If the dial is not at 375°F, turn the left dial back to 375°F.
+3. Add the remaining half of the **green beans** and keep them in the bottom. Stir until the skins wrinkle and blister, a few spots are brown, and a broken bean is tender, about 8 minutes. If the beans stay pale after another minute at this temperature, turn the left dial to 425°F and keep going. Lift them out with the slotted spoon and leave the oil in the wok. If the dial is not at 375°F, turn the left dial back to 375°F.
 
 ## Toss
 
@@ -128,7 +128,7 @@ These amounts were measured above. The wok is still seated.
 <!-- cup -->
 
 - 2 cloves garlic, sliced
-- 1 tsp ginger, sliced
+- 1/2 in ginger, sliced
 
 <!-- cup -->
 
@@ -152,7 +152,7 @@ These amounts were measured above. The wok is still seated.
 
 1. Add the **ground pork** and keep it in the bottom. Stir, breaking it into small bits, until the pink is gone and the bits look dry and crumbly, about 3 minutes.
 2. Add the **Shaoxing wine**. Stir until it cooks off, about 15 seconds.
-3. Turn the left dial to 300°F. Add the **Sichuan peppercorns** and the **dried erjingtiao** together. Stir until the peppercorns smell citrusy and the chilies turn one shade darker, still red, about 20 seconds.
+3. Turn the left dial to 300°F. When the oil in the bottom shimmers and has stopped smoking, add the **Sichuan peppercorns** and the **dried erjingtiao** together. Stir until the peppercorns smell citrusy and the chilies turn one shade darker, still red, about 20 seconds.
 4. Add the **garlic** and the **ginger** together. Stir until they smell sweet, about 20 seconds.
 5. Add the **rinsed, squeezed, and chopped Yibin suimi yacai**. Stir until it smells savory, about 30 seconds.
 6. Add the **fried green beans**, the **light soy sauce**, the **kosher salt**, and the **sugar** together. Stir until the beans are coated and the wok looks dry, about 1 minute. If liquid pools, keep the beans up the sides and let the bottom cook until it looks dry.

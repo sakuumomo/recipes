@@ -100,7 +100,7 @@ Use salted Shaoxing.
 - 2 tsp peanut oil, for the fish
 
 1. Use the boning knife. If the **snakehead fillet** still has skin, cut the skin off. Slice the fillet on a bias, 1/8 in thick.
-2. Rinse the slices under cold water until the water runs clear. Pat them dry.
+2. Rinse the slices under cold water until the water runs clear. Pat them dry. Put them in a bowl.
 3. Add the **Shaoxing wine for the fish**, the **kosher salt for the fish**, and the **ground white pepper for the fish** together. Stir until the slices feel sticky.
 4. Add the **egg white** and stir until every slice looks slick.
 5. Add the **sweet potato starch** and stir until each slice has a thin coat.
@@ -203,7 +203,7 @@ These amounts were measured above.
 
 - 3/4 cup peanut oil, for the pour
 
-1. If the fish timer has not rung, wait until it has. Turn the left dial to 300°F. Slide half of the **snakehead fillet** into the bottom, a few slices at a time. Do not stir. Skim off any foam with the wok ladle. When the slices are white and the edges have curled, about 30 seconds, lift them with the wok ladle onto the sprouts. If a slice is still translucent, leave it 15 seconds more. Cook the remaining half the same way.
+1. If the fish timer has not rung, press pause/clear once. Wait until it has. Press start. Turn the left dial to 300°F. Slide half of the **snakehead fillet** into the bottom, a few slices at a time. Do not stir. Skim off any foam with the wok ladle. When the slices are white and the edges have curled, about 30 seconds, lift them with the wok ladle onto the sprouts. If a slice is still translucent, leave it 15 seconds more. Cook the remaining half the same way.
 2. Ladle the broth over the sprouts with the wok ladle. The fish should sit in the broth. Press pause/clear once.
 3. Scatter the **scallion greens**, the **garlic for the pour**, the **dried erjingtiao**, and the **Sichuan peppercorns** over the fish until they cover the top.
 4. Pour the **peanut oil for the pour** over those aromatics. It should crackle as it lands.

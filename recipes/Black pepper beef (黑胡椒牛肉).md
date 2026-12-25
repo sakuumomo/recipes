@@ -2,7 +2,7 @@
 
 Serves 2. About 45 minutes.
 
-Beef in a bowl. Sauce in a bowl. Stir-fry on the Mosaic at 500°F. The Mosaic is at 1500 watts.
+Stir-fry on the Mosaic at 500°F. The Mosaic is at 1500 watts.
 
 Marinate the beef first. Mix the sauce and cut the vegetables while it rests. Stir-fry when the beef looks tacky.
 
@@ -139,8 +139,8 @@ These amounts were measured above.
 - 1 tsp toasted sesame oil (香油)
 
 1. If the beef is not tacky yet, wait. Seat the wok. Press start. Turn the left dial to 500°F. Heat the empty wok until a drop of water flicked into the center vanishes.
-2. Add 1 tbsp of the **peanut oil for the stir-fry** and spread it over the bottom. Add half of the **marinated flank steak** in one layer. Leave it still until the underside browns, about 30 seconds. Stir until the red is gone, about 30 seconds more. Scoop it onto a plate.
-3. Add the rest of the **peanut oil for the stir-fry** and spread it over the bottom. Add the rest of the **marinated flank steak** in one layer. Leave it still until the underside browns, about 30 seconds. Stir until the red is gone, about 30 seconds more. Scoop it onto the plate.
+2. Add 1 tbsp of the **peanut oil for the stir-fry** and spread it over the bottom. Add half of the **marinated flank steak** in one layer. Leave it still until the underside browns, about 30 seconds. Stir until the pink is gone, about 30 seconds more. Scoop it onto a plate.
+3. Add the rest of the **peanut oil for the stir-fry** and spread it over the bottom. Add the rest of the **marinated flank steak** in one layer. Leave it still until the underside browns, about 30 seconds. Stir until the pink is gone, about 30 seconds more. Scoop it onto the plate.
 4. Turn the left dial to 300°F. Add the **peanut oil for the vegetables**. When it shimmers and has stopped smoking, about 30 seconds, go on.
 5. Add the **garlic** and the **black pepper** together. Stir until the pepper smells fragrant, about 20 seconds.
 6. Add the **onion** and the **red bell pepper** together. Stir until the onion is translucent and the pepper is still crisp, about 1 minute.
@@ -148,3 +148,7 @@ These amounts were measured above.
 8. Press on/off. Taste. If it is flat, stir in one more pinch of the kosher salt. If you want it, stir in one pinch of MSG (味精). Eat it hot. Set the wok on its stand.
 
 When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.
+
+---
+
+**Extra pepper.** For a sharper pepper hit, sprinkle 1/4 tsp more coarsely ground black pepper over the dish after the sauce clings, before plating.

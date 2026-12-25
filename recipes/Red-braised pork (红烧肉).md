@@ -56,8 +56,8 @@ Leave the skin on.
 
 - 6 cups water, for the blanch
 
-1. Cut the **pork belly** into 1 1/2 in chunks with the cleaver. Leave the skin on each chunk.
-2. Put the **pork belly** and the **water for the blanch** in a heavy saucepan together. Set the saucepan fully on a coil turned to high. Stay with it. Skim the gray foam as it rises. When the water boils, cook 2 minutes. Pull the saucepan fully off and turn the coil off.
+1. Cut the **pork belly** into 1 in chunks with the cleaver. Leave the skin on each chunk.
+2. Put the **pork belly** and the **water for the blanch** in a heavy saucepan together. Set the saucepan fully on a coil turned to high. Stay with it. Skim the gray foam as it rises. When the water boils, cook 2 minutes. Pull the saucepan fully off and turn the coil off. If the boil, the oil, or the bottom goes wrong, or a paste or the aromatics smell sharp, use the note at the end of the page.
 3. Lift the pork out. Rinse it under hot water until the scum is gone, and drain it. Pour off the blanch water and wipe the saucepan dry.
 
 ## Braise
@@ -106,6 +106,8 @@ Do this before the wok is hot. Use salted Shaoxing.
 When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.
 
 On the covered stew, when the center boils, press pause/clear once. Press start when the surface has fallen back to a small bubble. If the surface stays still and never boils, turn the left dial up 10°F. If the display reads 0, press start, turn the left dial to 185°F, and set the remaining time on the right dial. If 600 is not showing, press watts until it does. If the display reads E7, press pause/clear twice and wait until the fan stops. Seat the wok, press start, and turn the left dial to 185°F. If 600 is not showing, press watts until it does.
+
+If the center boils harder than the step wants, pull the pan fully off and turn the coil off. When the bubble stops, turn the coil back to the same setting and set the pan fully back on. If that setting boils hard again, do the same again. If the surface goes still, turn the coil one setting higher and leave the pan fully on. If the bottom starts to catch, pull the pan fully off and turn the coil off. Stir until it releases. Turn the coil back to the same setting and set the pan fully back on. If the oil smokes, pull the pan fully off and turn the coil off. When the smoke stops, turn the coil back to the same setting and set the pan fully back on. If a paste or the aromatics smell sharp, pull the pan fully off and stir until the smell sweetens. Turn the coil to the lower setting. If the coil is glowing, wait until it stops. Set the pan fully back on.
 
 ---
 

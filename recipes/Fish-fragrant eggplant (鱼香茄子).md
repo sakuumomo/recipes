@@ -111,7 +111,7 @@ Do this while the eggplant sits. Use ground pork that shows some fat, Sichuan pi
 - 2 tsp Zhenjiang vinegar (镇江香醋)
 - greens of 3 scallions, chopped
 
-1. With the 8 in cleaver, put each group into one cup or pile, prepared the way the line says. The **whites of 3 scallions** and the **greens of 3 scallions** come from the same 3 scallions. Stir the **potato starch for the sauce** and the **cold water for the sauce** together until the liquid is smooth. If the timer has not rung, wait until it does. Go back and finish the eggplant.
+1. With the 8 in cleaver, put each group into one cup or pile, prepared the way the line says. The whites of 3 scallions and the greens of 3 scallions come from the same 3 scallions. Stir the **potato starch for the sauce** and the **cold water for the sauce** together until the liquid is smooth. If the timer has not rung, wait until it does. Go back and finish the eggplant.
 
 ## Stir-fry
 
@@ -167,7 +167,7 @@ These amounts were measured above.
 8. Turn the left dial to 375°F. Add the **sugar**, the **light soy sauce**, the **Shaoxing wine**, and the **water for the sauce** together. Stir until the sauce boils, about 20 seconds.
 9. Turn the left dial to 300°F. Add the **long Chinese eggplants** from the plate. Stir until the pieces are coated and soft, about 1 minute.
 10. Stir the **potato starch for the sauce** and the **cold water for the sauce** again. Pour them in. Stir until the sauce looks glossy and clings to the pieces, about 20 seconds.
-11. Press on/off. Add the **Zhenjiang vinegar** and the **greens of 3 scallions**. Stir until the vinegar smells sharp and the greens turn bright, about 10 seconds. Taste. If it is flat, add a few drops of the light soy sauce. If you want it, stir in one pinch of MSG (味精).
+11. Press on/off. Add the **Zhenjiang vinegar** and the **greens of 3 scallions**. Stir until the vinegar smells sharp and the greens turn bright, about 10 seconds. Taste. If it is flat, stir in one more pinch of the kosher salt. If you want it, stir in one pinch of MSG (味精).
 12. Spoon it onto a plate. Set the wok on its stand.
 
 When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.
@@ -180,6 +180,6 @@ When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, d
 
 **Cornstarch.** Cornstarch uses the same spoons as the potato starch, on the eggplant and in the sauce.
 
-**No pickled chilies.** Chop the Pixian doubanjiang with red chili oil and fry it on its own in that step until it smells sweet, about 30 seconds. With pickled jalapeño, drain and chop 1 tbsp and fry it with that paste in that same step.
+**No pickled chilies.** Chop the Pixian doubanjiang with red chili oil and fry it on its own in the doubanjiang step until it smells sweet, about 30 seconds. With pickled jalapeño, drain and chop 1 tbsp and fry it with that paste in that same step.
 
-**Mix the pastes.** In that step, fry 1 tsp coarse Pixian doubanjiang from the bag (郫县豆瓣酱), chopped, on its own until the oil turns red and it smells sweet, about 45 seconds. If the oil has not turned red, keep frying. Then add the pickled red chilies and 2 tsp Pixian doubanjiang with red chili oil (红油豆瓣), chopped, in place of the 1 tbsp, and stir until they smell sweet, about 20 seconds. Do not turn the dial up.
+**Mix the pastes.** In the doubanjiang step, fry 1 tsp coarse Pixian doubanjiang from the bag (郫县豆瓣酱), chopped, on its own until the oil turns red and it smells sweet, about 45 seconds. If the oil has not turned red, keep frying. Then add the pickled red chilies and 2 tsp Pixian doubanjiang with red chili oil (红油豆瓣), chopped, in place of the 1 tbsp, and stir until they smell sweet, about 20 seconds. Do not turn the dial up.

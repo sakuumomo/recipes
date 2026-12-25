@@ -62,7 +62,7 @@ Lines set close together share a cup.
 <!-- cup -->
 
 - 3 dried erjingtiao (干二荆条), snipped in half, loose seeds shaken out
-- 1 tsp Sichuan peppercorns (红花椒)
+- 2 tsp Sichuan peppercorns (红花椒)
 
 <!-- cup -->
 
@@ -160,7 +160,7 @@ Use whole dried erjingtiao marked 二荆条, the Pixian paste with red chili oil
 <!-- cup -->
 
 - 3 dried erjingtiao (干二荆条), snipped in half, loose seeds shaken out
-- 1 tsp Sichuan peppercorns (红花椒)
+- 2 tsp Sichuan peppercorns (红花椒)
 
 <!-- cup -->
 
@@ -194,11 +194,11 @@ Use whole dried erjingtiao marked 二荆条, the Pixian paste with red chili oil
 5. Add the **Sichuan chili flakes** and the **chili oil for the broth**. Stir until the oil is red, about 15 seconds.
 6. Turn the left dial to 375°F. Add the **water for the broth**, the **light soy sauce**, the **sugar for the broth**, and the **kosher salt** together. Stay with it. When the broth boils, go on.
 7. Boil until the broth smells numbing, about 8 minutes.
-8. Lift out the **dried erjingtiao**, the **Sichuan peppercorns**, the **ginger**, and the **garlic** with the wok ladle until the broth is clear of them.
+8. Lift out the dried erjingtiao, the Sichuan peppercorns, the ginger, and the garlic with the wok ladle until the broth is clear of them.
 9. Add the **whole milk**. Stir until the broth turns opaque, about 1 minute. If it climbs the side of the wok, press pause/clear once until it falls back. Press start. Taste. If it is flat, stir in one more pinch of the kosher salt. If you want it, stir in one pinch of MSG (味精).
-10. If a strand of the sweet potato noodles still snaps, press on/off and wait until a strand bends. Seat the wok. Press start. Turn the left dial to 375°F.
+10. If a strand of the sweet potato noodles still snaps, press pause/clear once and wait until a strand bends. Press start.
 
-## Soup
+## Boil
 
 These amounts were measured above.
 
@@ -228,7 +228,7 @@ These amounts were measured above.
 - green of 1 scallion, chopped
 - 2 tbsp cilantro, chopped
 
-1. Drain the sweet potato noodles. Add the **drained sweet potato noodles** and press them under the surface. Boil until they turn translucent at the edges, about 6 minutes.
+1. Add the **drained sweet potato noodles** and press them under the surface. Boil until they turn translucent at the edges, about 6 minutes.
 2. Lay the **firm tofu** on the noodles. Cook until the noodles are chewy and the tofu is hot, about 2 minutes. Break one strand. If the center is still white, keep cooking until it turns translucent.
 3. Add the **enoki mushrooms**, the **hot-pot beef slices**, and the **bok choy** together. Stir once. Cook until the pink is gone and the slices are still tender, the mushrooms have wilted, and the bok choy leaves have wilted with the stems still crisp, about 45 seconds. If the beef stiffens, stop there. Press pause/clear once.
 4. Ladle the soup into the two bowls with the wok ladle. Scatter the **white of 1 scallion**, the **green of 1 scallion**, and the **cilantro** over the top. The herbs should sit on the soup.

@@ -2,7 +2,7 @@
 
 Serves 2. About 50 minutes.
 
-The pork simmers in a heavy saucepan. The sauce is mixed in a bowl.
+The pork simmers in a heavy saucepan.
 
 Start the pork. While it simmers, mix the sauce and cut the cucumber. When the timer rings, check the pork, then cool it and slice.
 
@@ -84,7 +84,7 @@ Do this while the pork simmers. Use plain red chili oil.
 - 1 tsp toasted sesame oil (香油)
 
 1. Mince the **garlic** with the 8 in cleaver. Add the **kosher salt**. Crush them with the side of the cleaver until the garlic is a paste.
-2. Add the **light soy sauce**, the **sugar**, the **chili oil**, and the **toasted sesame oil** together. Stir until the sauce looks even and smells sharp. Taste. If it is flat, add a few drops of the light soy sauce. If you want it, stir in one pinch of MSG (味精). Go on to the cucumber.
+2. Add the **light soy sauce**, the **sugar**, the **chili oil**, and the **toasted sesame oil** together to the garlic paste in a small bowl. Stir until the sauce looks even and smells sharp. Taste. If it is flat, stir in one more pinch of the kosher salt. If you want it, stir in one pinch of MSG (味精). Go on to the cucumber.
 
 ## Cucumber
 
@@ -127,8 +127,12 @@ If the center boils harder than the step wants, pull the pan fully off and turn 
 
 ---
 
+**Second-cut leg.** Use 12 oz skin-on pork hind leg sold as 二刀肉 in place of the pork belly. Follow the same steps; the chopstick test decides when it is done.
+
 **Celtuce.** Peel 1 cup celtuce stem (莴笋) until the pale flesh shows, cut it into thin strips, and use it in place of the cucumber.
 
 **Vinegar.** Stir 1 tsp Zhenjiang vinegar (镇江香醋) into the sauce with the light soy sauce.
 
-**Hot slices.** After the pork is sliced, set a heavy saucepan of water fully on a coil turned to high. When it boils, add the slices until the edges curl, about 15 seconds. Drain them, turn that coil off, and lay them over the cucumber.
+**Dark soy.** Add 1/2 tsp dark soy sauce (老抽) with the light soy sauce.
+
+**Hot slices.** After the pork is sliced, set a heavy saucepan of water fully on a coil turned to high. When it boils, add the slices until the edges curl, about 15 seconds. Lift them out with a slotted spoon, turn that coil off, and lay them over the cucumber.

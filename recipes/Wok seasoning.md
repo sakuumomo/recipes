@@ -2,19 +2,15 @@
 
 Makes 1 wok. About 15 minutes.
 
-The oven is the first season and the reset, about a day, bare at 550°F, then 450°F for each coat. The Mosaic is at 1500 watts, and that season starts at 300°F.
+The oven is the first season and the reset, bare at 550°F, then 450°F for each coat. The Mosaic is at 1500 watts, and that season starts at 300°F.
 
-For a new wok or a reset, burn it off, wash it, and bake three coats. After a pot of water, a broth, a braise, or the steamer, do the Mosaic season and stop. An oil stir-fry does not get a season.
+For a new wok or a reset, burn it off, wash it, and bake three coats over about a day. After a pot of water, a broth, a braise, or the steamer, do the Mosaic season and stop. An oil stir-fry does not get a season.
 
 Measure each ingredient once. A later list is that same amount again.
 
 Lines set close together share a cup.
 
 ## Ingredients
-
-**Burn-off**
-
-**Wash**
 
 **Oven coats**
 
@@ -47,7 +43,7 @@ Do this for a new wok or a reset. The wok is bare.
 
 The steel is bare, so the soap rinses off before any oil goes on.
 
-1. Scrub the inside and outside with hot water and dish soap until the burned film and loose black dust are gone.
+1. Scrub the inside and outside with the wok brush, hot water, and dish soap until the burned film and loose black dust are gone.
 2. Rinse the wok and dry it with a towel. If an orange spot appears, scrub that spot and dry it again.
 
 ## Oven coats
@@ -76,8 +72,8 @@ Use refined peanut oil. Bake three coats, and cool the wok after each one.
 
 ## Mosaic
 
-Use refined peanut oil. Do this after a pot of water, a broth, a braise, or the steamer, once the food is out.
+Do this after a pot of water, a broth, a braise, or the steamer, once the food is out.
 
 - 1 tsp peanut oil
 
-1. Brush the wok with hot water. Seat the wok. Press start. Turn the left dial to 300°F and dry it until the water is gone. Wipe on the **peanut oil**, then wipe it back until the metal looks almost dry. Turn the left dial to 450°F. Stop when that film just smokes and the surface looks dry. If it has not smoked, turn the left dial up 10°F. If the smoke thickens, press pause/clear once. Press on/off. The fan may run about a minute. Set the wok on its stand.
+1. Wash the wok with hot water and the wok brush. Seat the wok. Press start. Turn the left dial to 300°F and dry it until the water is gone. Wipe on the **peanut oil**, then wipe it back until the metal looks almost dry. Turn the left dial to 450°F. Stop when that film just smokes and the surface looks dry. If it has not smoked, turn the left dial up 10°F. If the smoke thickens, press pause/clear once. Press on/off. The fan may run about a minute. Set the wok on its stand.

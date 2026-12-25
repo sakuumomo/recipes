@@ -146,7 +146,7 @@ These amounts were measured above. Start when the eggplant is starched.
 4. Turn the left dial to 300°F. When the oil shimmers and has stopped smoking, about 30 seconds, add the **onion**, the **red bell pepper**, the **ginger**, and the **garlic** together. Stir until the onion looks clear and smells sweet, about 1 minute.
 5. Stir the **water**, the **potato starch for the sauce**, the **oyster sauce**, the **light soy sauce**, the **dark soy sauce**, and the **sugar** again. Pour them in. Stir until the sauce bubbles and looks glossy, about 30 seconds.
 6. Add the **long Chinese eggplants** back. Stir until the glaze clings, about 30 seconds.
-7. Press on/off. Add the **Zhenjiang vinegar**. Stir until it smells sharp, about 10 seconds. Taste. If it is flat, add a few drops of the light soy sauce. If you want it, stir in one pinch of MSG (味精).
+7. Press on/off. Add the **Zhenjiang vinegar**. Stir until it smells sharp, about 10 seconds. Taste. If it is flat, stir in one more pinch of the kosher salt. If you want it, stir in one pinch of MSG (味精).
 8. Scatter the **white of 1 scallion**, the **green of 1 scallion**, and the **white sesame seeds**. Spoon it onto a plate. Set the wok on its stand.
 
 When the oil smokes, a paste smells sharp, garlic, ginger, or scallions color, dried chilies blacken, or the food browns hard, press pause/clear once and stir until it settles. Press start. When the bottom catches, do the same until it releases.

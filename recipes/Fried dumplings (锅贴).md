@@ -2,9 +2,9 @@
 
 Serves 2. About 75 minutes.
 
-The filling is mixed in a bowl. The dumplings fry, then steam, in a 10 in heavy skillet on the coil.
+The dumplings fry, then steam, in a 10 in heavy skillet on the coil.
 
-Salt the cabbage first. Mince while it weeps, and thaw the wrappers if they are frozen. When the timer rings, squeeze the cabbage, then keep going.
+Salt the cabbage first. Mince while it weeps. When the timer rings, squeeze the cabbage, then keep going.
 
 Measure each ingredient once. A later list is that same amount again.
 
@@ -93,7 +93,7 @@ Use ground pork that shows some fat.
 
 ## Dumplings
 
-Use round white Shanghai-style wheat wrappers from the refrigerator or freezer case. If they are frozen, thaw them covered until a wrapper bends without cracking.
+Use thick square wrappers from the refrigerator case. Thin frozen sheets and rice paper will not blister.
 
 - 16 dumpling wrappers (饺子皮)
 
@@ -101,7 +101,7 @@ Use round white Shanghai-style wheat wrappers from the refrigerator or freezer c
 
 - 1 tbsp water, for the seal
 
-**Filling**
+<!-- cup -->
 
 - 2 1/4 cups napa cabbage, chopped fine, mixed
 - 1/2 tsp kosher salt, Diamond Crystal, for the cabbage, mixed
@@ -150,18 +150,20 @@ Use round white Shanghai-style wheat wrappers from the refrigerator or freezer c
 
 - 1/2 cup water, for the second batch
 
-1. Put the **peanut oil for the first batch** in a 10 in heavy skillet. Set the skillet fully on the coil. Turn the coil to medium. Heat until the oil shimmers. If it smokes, pull the skillet fully off and turn the coil off. When the smoke stops, turn the coil back to medium and set the skillet fully back on.
+1. Put the **peanut oil for the first batch** in a 10 in heavy skillet. Set the skillet fully on the coil. Turn the coil to medium. Heat until the oil shimmers. If the boil, the oil, or the bottom goes wrong, or a paste or the aromatics smell sharp, use the note at the end of the page.
 2. Set 8 of the **dumpling wrappers** in, flat bottom down, with space between them. Fry without moving them until the bottoms are pale gold, about 2 minutes.
 3. Hold the lid in front of the skillet. Pour in the **water for the first batch** and cover at once. The oil will spit.
-4. Cook until the water is gone and the tops look glossy, about 6 minutes. If the bottoms smell sharp before the water is gone, pull the skillet fully off and turn the coil off. When the smell sweetens, turn the coil back to medium and set the skillet fully back on.
+4. Cook until the water is gone and the tops look glossy, about 6 minutes. If the boil, the oil, or the bottom goes wrong, or a paste or the aromatics smell sharp, use the note at the end of the page.
 5. Take the lid off. Cook until the bottoms are deep golden and the skillet sounds dry, about 1 minute.
 6. Pull the skillet fully off and turn that coil off. Lift them out crisp side up and cover the plate. If a dumpling sticks, leave it 30 seconds and lift again.
-7. Wipe out any stuck bits. Put the **peanut oil for the second batch** in the skillet. Set the skillet fully on the coil. Turn the coil to medium. Heat until the oil shimmers. If it smokes, pull the skillet fully off and turn the coil off. When the smoke stops, turn the coil back to medium and set the skillet fully back on.
+7. Wipe out any stuck bits. Put the **peanut oil for the second batch** in the skillet. Set the skillet fully on the coil. Turn the coil to medium. Heat until the oil shimmers. If the boil, the oil, or the bottom goes wrong, or a paste or the aromatics smell sharp, use the note at the end of the page.
 8. Set the remaining **dumpling wrappers** in, flat bottom down, with space between them. Fry without moving them until the bottoms are pale gold, about 2 minutes.
 9. Hold the lid in front of the skillet. Pour in the **water for the second batch** and cover at once. The oil will spit.
-10. Cook until the water is gone and the tops look glossy, about 6 minutes. If the bottoms smell sharp before the water is gone, pull the skillet fully off and turn the coil off. When the smell sweetens, turn the coil back to medium and set the skillet fully back on.
+10. Cook until the water is gone and the tops look glossy, about 6 minutes. If the boil, the oil, or the bottom goes wrong, or a paste or the aromatics smell sharp, use the note at the end of the page.
 11. Take the lid off. Cook until the bottoms are deep golden and the skillet sounds dry, about 1 minute. If a dumpling sticks, leave it 30 seconds and lift again.
 12. Turn the coil off. Lift them out crisp side up. Eat them hot with Dumpling dipping sauce (饺子蘸料).
+
+If the center boils harder than the step wants, pull the pan fully off and turn the coil off. When the bubble stops, turn the coil back to the same setting and set the pan fully back on. If that setting boils hard again, do the same again. If the surface goes still, turn the coil one setting higher and leave the pan fully on. If the bottom starts to catch, pull the pan fully off and turn the coil off. Stir until it releases. Turn the coil back to the same setting and set the pan fully back on. If the oil smokes, pull the pan fully off and turn the coil off. When the smoke stops, turn the coil back to the same setting and set the pan fully back on. If a paste or the aromatics smell sharp, pull the pan fully off and stir until the smell sweetens. Turn the coil to the lower setting. If the coil is glowing, wait until it stops. Set the pan fully back on.
 
 ---
 

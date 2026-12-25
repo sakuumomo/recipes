@@ -106,7 +106,10 @@ Use large peeled shrimp with the tails off, and salted Shaoxing.
 2. When the shrimp have finished their 10 minutes, pat them dry. Toss the **seasoned large shrimp** with the **potato starch** until each shrimp has a thin coat. Shake off the extra starch.
 3. Slide in half of the **seasoned large shrimp** in one layer so the oil covers them. Leave the shrimp still until the coating sets, about 20 seconds, then turn them. Fry until they are pale gold, curled in a loose C, and the center is just opaque, about 40 seconds more. If they curl into a tight ring, lift them out. Lift the shrimp out with a slotted spoon.
 4. Bring the oil back to 350°F. Fry the remaining **seasoned large shrimp** the same way. Lift them out.
-5. Ladle the spare oil out with the wok ladle into a heatproof bowl until a thin film is left. Leave the wok seated.
+5. Turn the left dial to 375°F. Stay with the thermometer until the oil reads 375°F.
+6. Slide half of the **seasoned large shrimp** back in, in one layer, so the oil still covers them. Fry until the coating is light gold and crisp, about 20 seconds. Lift them out.
+7. Bring the oil back to 375°F. Fry the remaining **seasoned large shrimp** the same way. Lift them out.
+8. Ladle the spare oil out with the wok ladle into a heatproof bowl until a thin film is left. Leave the wok seated.
 
 ## Toss
 

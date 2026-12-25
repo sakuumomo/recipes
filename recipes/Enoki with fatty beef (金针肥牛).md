@@ -4,8 +4,6 @@ Serves 2. About 20 minutes.
 
 Stir-fry on the Mosaic at 375°F. The Mosaic is at 1500 watts.
 
-Separate the beef while it is still cold. The mushrooms wait in a bowl while the beef cooks.
-
 Measure each ingredient once. A later list is that same amount again.
 
 Lines set close together share a cup.
@@ -31,6 +29,7 @@ Lines set close together share a cup.
 
 <!-- cup -->
 
+- 2 tbsp water
 - 1 tbsp oyster sauce (蚝油)
 - 2 tsp light soy sauce (生抽)
 - 1/4 tsp sugar
@@ -65,6 +64,7 @@ Do this before the wok is hot. Use the thin marbled slices sold for hot pot.
 
 <!-- cup -->
 
+- 2 tbsp water
 - 1 tbsp oyster sauce (蚝油)
 - 2 tsp light soy sauce (生抽)
 - 1/4 tsp sugar
@@ -103,6 +103,7 @@ These amounts were measured above.
 
 <!-- cup -->
 
+- 2 tbsp water
 - 1 tbsp oyster sauce (蚝油)
 - 2 tsp light soy sauce (生抽)
 - 1/4 tsp sugar
@@ -117,8 +118,8 @@ These amounts were measured above.
 1. Seat the wok. Press start. Turn the left dial to 375°F. Add the **enoki mushrooms**. Stir until they wilt, about 2 minutes, then push them up the sides until the liquid in the bottom cooks away, about 2 minutes more. Scoop them into a bowl.
 2. Turn the left dial to 300°F. Add the **peanut oil**. When it shimmers and has stopped smoking, add the **garlic** and the **ginger** together. Stir until they smell sweet, about 30 seconds.
 3. Add half of the **hot-pot beef slices** in one layer in the bottom. Stir until the pink is gone and the slices are still tender, about 45 seconds. Push that half up the sides.
-4. Add the remaining **hot-pot beef slices** in one layer in the bottom. Stir until the pink is gone and the slices are still tender, about 45 seconds. Fold the first half down.
-5. Add the **enoki mushrooms** from the bowl, the **oyster sauce**, the **light soy sauce**, the **sugar**, the **ground white pepper**, and the **kosher salt** together. Stir until the sauce clings and the mushrooms look glossy, about 45 seconds. If liquid is still pooling, push the beef up the sides until the bottom reduces, then fold it back down.
+4. Add the remaining **hot-pot beef slices** in one layer in the bottom. Stir until the pink is gone and the slices are still tender, about 45 seconds. Fold the first half down. If they stiffen, press pause/clear once and stir until they cool. Press start.
+5. Add the **enoki mushrooms** from the bowl, the **water**, the **oyster sauce**, the **light soy sauce**, the **sugar**, the **ground white pepper**, and the **kosher salt** together. Boil until the sauce clings and the mushrooms look glossy, about 45 seconds. If liquid pools, keep the food up the sides and let the bottom cook until it looks dry, then fold it back down.
 6. Add the **scallion** and the **toasted sesame oil** together. Stir until the scallion smells sweet, about 15 seconds. Press on/off. Taste. If it is flat, stir in one more pinch of the kosher salt. If you want it, stir in one pinch of MSG (味精).
 7. Spoon it onto a plate. Set the wok on its stand.
 

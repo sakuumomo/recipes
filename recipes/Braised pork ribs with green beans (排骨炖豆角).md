@@ -44,7 +44,7 @@ Lines set close together share a cup.
 - 1 tbsp Shaoxing wine (绍兴料酒)
 - 1 tbsp light soy sauce (生抽)
 - 1 tsp dark soy sauce (老抽)
-- 1/2 tsp sugar
+- 1 tsp sugar
 
 <!-- cup -->
 
@@ -78,7 +78,7 @@ Flat green beans and common green beans both turn silky in this stew.
 
 - 1 tbsp peanut oil
 
-1. Snap the ends off the **green beans** and break them into 2 in lengths. Pat them dry.
+1. Snap the ends off the **green beans** and pull off any strings. Break them into 2 in lengths. Pat them dry.
 2. When the ribs are rinsed, seat the wok. Press start. Turn the left dial to 375°F. Add the **peanut oil**. When it shimmers, add the **green beans**.
 3. Stir, keeping the beans in the bottom, until they are wrinkled and olive and smell sweet, about 5 minutes. If the beans stay pale after another minute at this temperature, turn the left dial to 425°F and keep going. Scoop the beans into a bowl. Press on/off. Set the wok on its stand.
 
@@ -104,7 +104,7 @@ Do this before the saucepan is hot. Use salted Shaoxing.
 - 1 tbsp Shaoxing wine (绍兴料酒)
 - 1 tbsp light soy sauce (生抽)
 - 1 tsp dark soy sauce (老抽)
-- 1/2 tsp sugar
+- 1 tsp sugar
 
 <!-- cup -->
 

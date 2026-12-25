@@ -2,7 +2,7 @@
 
 Serves 2. About 15 minutes.
 
-Instant Pot, 1 cup water to 1 cup rice, high pressure for 3 minutes.
+Instant Pot, 1 cup water to 1 cup rice, Pressure Cook on high for 3 minutes.
 
 Measure each ingredient once. A later list is that same amount again.
 

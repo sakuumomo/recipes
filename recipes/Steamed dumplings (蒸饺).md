@@ -4,7 +4,7 @@ Serves 2. About 85 minutes.
 
 The filling is mixed in a bowl. The dumplings steam in a bamboo steamer in the wok on the Mosaic at 375°F. The Mosaic is at 1500 watts.
 
-Salt the cabbage first. Mince the scallions and ginger while it weeps. When the timer rings, squeeze the cabbage, then keep going. Steam 8 dumplings at a time.
+Salt the cabbage first. Mince the scallions and ginger while it weeps. When the timer rings, squeeze the cabbage, then keep going.
 
 Measure each ingredient once. A later list is that same amount again.
 
@@ -89,7 +89,7 @@ Use round white Shanghai-style wheat wrappers from the refrigerator or freezer c
 
 - 1 tbsp water, for the seal
 
-**Filling**
+<!-- cup -->
 
 - 2 1/4 cups napa cabbage, chopped fine, mixed
 - 1/2 tsp kosher salt, Diamond Crystal, for the cabbage, mixed
@@ -140,7 +140,7 @@ Cut the parchment before the wok is hot.
 8. Set the parchment back in the steamer. Set the remaining **dumpling wrappers** on it, pleat side up, with space between them. Set the steamer over the wok and cover the steamer with its lid. The water should keep boiling, and the lid should drip. If the boil dies, turn the left dial up 10°F. If the boil reaches the basket, turn the left dial down 10°F. Watch the water so the wok does not boil dry.
 9. Steam until the wrappers look glossy and a dumpling feels firm when pressed, about 10 minutes.
 10. Lift that batch onto the plate and cover the plate.
-11. Use the wok ladle to move the **water for the steamer** into a heatproof bowl until the wok is empty. Press on/off.
+11. Use the wok ladle to move the water for the steamer into a heatproof bowl until the wok is empty. Press on/off.
 12. Set the wok on its stand. Eat them hot with Dumpling dipping sauce (饺子蘸料).
 
 ---

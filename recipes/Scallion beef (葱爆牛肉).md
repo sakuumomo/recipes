@@ -2,7 +2,7 @@
 
 Serves 2. About 45 minutes.
 
-The beef marinates in a bowl. Stir-fry on the Mosaic at 500°F. The Mosaic is at 1500 watts.
+Stir-fry on the Mosaic at 500°F. The Mosaic is at 1500 watts.
 
 Marinate the beef first. While it rests, cut the scallions and set the cups. Stir-fry when the beef looks tacky.
 
@@ -133,8 +133,8 @@ These amounts were measured above.
 - 10 oz flank steak, marinated
 
 1. If the beef is not tacky yet, wait. Seat the wok. Press start. Turn the left dial to 500°F. Heat the empty wok until a drop of water flicked into the center vanishes, about 30 seconds.
-2. Add 1 tbsp of the **peanut oil for the stir-fry** and spread it over the bottom. Add half of the **marinated flank steak** in one layer. Leave it still until the underside browns, about 30 seconds. Stir until the red is gone, about 30 seconds more. Scoop it onto a plate.
-3. Add the rest of the **peanut oil for the stir-fry** and spread it over the bottom. Add the rest of the **marinated flank steak** in one layer. Leave it still until the underside browns, about 30 seconds. Stir until the red is gone, about 30 seconds more. Scoop it onto the plate.
+2. Add 1 tbsp of the **peanut oil for the stir-fry** and spread it over the bottom. Add half of the **marinated flank steak** in one layer. Leave it still until the underside browns, about 30 seconds. Stir until the pink is gone, about 30 seconds more. Scoop it onto a plate.
+3. Add the rest of the **peanut oil for the stir-fry** and spread it over the bottom. Add the rest of the **marinated flank steak** in one layer. Leave it still until the underside browns, about 30 seconds. Stir until the pink is gone, about 30 seconds more. Scoop it onto the plate.
 4. Turn the left dial to 300°F. Add the **peanut oil for the scallions**. When it shimmers and has stopped smoking, about 30 seconds, go on.
 5. Add the **ginger**, the **garlic**, and the **Chinese scallion whites** together. Stir until they smell sweet, about 30 seconds.
 6. Add the **Chinese scallion greens**. Stir until they turn bright green and still have bite, about 30 seconds.
